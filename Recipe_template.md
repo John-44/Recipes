@@ -238,7 +238,7 @@ The [Terminology glossary](Terminology_glossary.md) pins the exact words the rec
 
 - Use it for anything the cook must do or know before Step 1, so nothing catches them out halfway through, such as:
   - Other recipes to make first, with their total time: `Make the [Thai Yellow Curry Paste](Thai_yellow_curry_paste.md) first (35 minutes), or use store-bought paste.`
-  - Anything that needs doing hours or a day ahead, such as thawing, soaking or marinating overnight. If every cook has to do it, show how far ahead in **Start ahead** too (see [Summary box](#summary-box)), and start the bullet with when to do it: "The night before, refrigerate the can of full-fat coconut milk…".
+  - Anything that needs doing hours or a day ahead, such as thawing, soaking or marinating overnight. If every cook has to do it, show how far ahead in **Start ahead** too (see [Summary box](#summary-box)), and start the bullet with when to do it: "The night before, refrigerate the cans of full-fat coconut milk…".
   - Buying advice the recipe depends on. Send the cook to the note with the details, as in "(see **Coconut milk**)".
   - Safety advice and protective kit, such as gloves for fresh turmeric.
   - Anything else important that must be known before starting to make the recipe.
@@ -322,7 +322,7 @@ Peel the potatoes and cut them into 1 cm chunks. Peel the onions and cut them in
 
 #### Step 3: Crack the coconut milk.
 
-- Without shaking the can, spoon the thick part from the top of the can (about 150 ml) into a wok or a saucepan at least 24 cm across.
+- Without shaking the cans, spoon the thick part from the top of the cans (about 300 ml) into a wok or a saucepan at least 24 cm across.
 - Bring to boil over medium-high heat, then simmer over medium heat, stirring often, until it's thick and the oil separates out, 7–12 minutes.
 ```
 
