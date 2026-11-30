@@ -14,7 +14,7 @@ A mild, creamy curry of king prawns and potatoes in coconut milk, warm with turm
 - Make the [Tamarind Paste](Tamarind_paste.md) first (1 hour 10 minutes), or use store-bought tamarind paste.
 - If your raw king prawns are frozen, thaw them in the fridge overnight, then drain them well.
 - Buy full-fat coconut milk, ideally with no emulsifiers or stabilisers, or the oil may not separate out in Step 3 (see **Coconut milk**).
-- The night before, refrigerate one of the cans of full-fat coconut milk, so the fat rises to the top and is easy to spoon off in Step 3.
+- The night before, refrigerate the cans of full-fat coconut milk, so the fat rises to the top and is easy to spoon off in Step 3.
 
 ## 🔪 Equipment
 
@@ -66,7 +66,7 @@ Peel the potatoes and cut them into 1 cm chunks. Peel the onions and cut them in
 
 #### Step 3: Crack the coconut milk.
 
-Without shaking the refrigerated can, spoon the thick part from the top of the can (about 150 ml) into a wok or a saucepan at least 24 cm across.
+Without shaking the cans, spoon the thick part from the top of the cans (about 300 ml) into a wok or a saucepan at least 24 cm across.
 
 Bring to boil over medium-high heat, then simmer over medium heat, stirring often, until it's thick and the oil separates out, 7–12 minutes.
 

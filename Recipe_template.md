@@ -322,7 +322,7 @@ Peel the potatoes and cut them into 1 cm chunks. Peel the onions and cut them in
 
 #### Step 3: Crack the coconut milk.
 
-- Without shaking the refrigerated can, spoon the thick part from the top of the can (about 150 ml) into a wok or a saucepan at least 24 cm across.
+- Without shaking the can, spoon the thick part from the top of the can (about 150 ml) into a wok or a saucepan at least 24 cm across.
 - Bring to boil over medium-high heat, then simmer over medium heat, stirring often, until it's thick and the oil separates out, 7–12 minutes.
 ```
 
