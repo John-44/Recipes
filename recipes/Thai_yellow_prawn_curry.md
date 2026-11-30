@@ -62,7 +62,7 @@ Toss the prawns in a bowl with the salt and bicarbonate of soda, but leave out t
 
 #### Step 2: Prep the vegetables.
 
-Peel the potatoes and cut them into 1 cm chunks. Peel the onions and cut them into thick wedges.
+Peel the potatoes and cut them into 1 cm chunks. Peel the onions and cut them into thick wedges. Drain the bamboo shoots.
 
 #### Step 3: Crack the coconut milk.
 
