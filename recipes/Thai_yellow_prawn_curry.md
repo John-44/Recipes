@@ -13,8 +13,8 @@ A mild, creamy curry of king prawns and potatoes in coconut milk, warm with turm
 - Make the [Thai Yellow Curry Paste](Thai_yellow_curry_paste.md) first (35 minutes), or use store-bought paste.
 - Make the [Tamarind Paste](Tamarind_paste.md) first (1 hour 10 minutes), or use store-bought tamarind paste.
 - If your raw king prawns are frozen, thaw them in the fridge overnight, then drain them well.
-- Buy full-fat coconut milk, ideally with no emulsifiers or stabilisers, or the oil may not separate out in Step 2 (see **Coconut milk**).
-- The night before, refrigerate the can of full-fat coconut milk, so the fat rises to the top and is easy to spoon off in Step 2.
+- Buy full-fat coconut milk, ideally with no emulsifiers or stabilisers, or the oil may not separate out in Step 3 (see **Coconut milk**).
+- The night before, refrigerate one of the cans of full-fat coconut milk, so the fat rises to the top and is easy to spoon off in Step 3.
 
 ## 🔪 Equipment
 
@@ -28,19 +28,19 @@ A mild, creamy curry of king prawns and potatoes in coconut milk, warm with turm
 - 800 g whole head-on raw king prawns (thawed if frozen)
 - ½ tsp coarse sea salt
 - ¼ tsp bicarbonate of soda
-- 1 can (400 ml) full-fat coconut milk (used in Steps 2, 4 and 5)
-- 1 tbsp coconut oil (only if needed, see Step 2)
+- 2 cans (400 ml each) full-fat coconut milk (used in Steps 3, 5 and 6)
+- 1 tbsp coconut oil (only if needed, see Step 3)
 - 125 g [Thai Yellow Curry Paste](Thai_yellow_curry_paste.md) (or store-bought, see Notes)
 - 1 metric cup low-salt chicken stock
-- 300 g Charlotte or other waxy potatoes, peeled and cut into 2 cm chunks
-- 1 small onion, cut into thick wedges
+- 300 g Charlotte or other waxy potatoes, peeled and cut into 1 cm chunks
+- 2 small onions, cut into thick wedges
 - 1 can (540 g) bamboo shoots, drained (about 280 g once drained)
-- 4 kaffir lime leaves, crumpled
-- 2 tsp [Tamarind Paste](Tamarind_paste.md) (or store-bought, see Notes) (used in Steps 5 and 7), plus extra to taste
+- 8 kaffir lime leaves, crumpled
+- 2 tsp [Tamarind Paste](Tamarind_paste.md) (or store-bought, see Notes) (used in Steps 6 and 8), plus extra to taste
 - 1½ tbsp fish sauce, plus extra to taste
-- 1 tbsp grated palm sugar (about ¼ of a palm sugar block), plus extra to taste
+- 2 tbsp grated palm sugar (about ½ of a palm sugar block), plus extra to taste
 - ¼ tsp MSG
-- 1 small can (160 ml) coconut cream (used in Steps 6 and 10)
+- 1 small can (160 ml) coconut cream (used in Steps 7 and 11)
 
 #### To serve
 
@@ -54,25 +54,29 @@ A mild, creamy curry of king prawns and potatoes in coconut milk, warm with turm
 
 #### Step 1: Prep the prawns.
 
-Peel and devein the prawns, keeping the heads for Step 3.
+Peel and devein the prawns, keeping the heads for Step 4.
 
-Toss the prawns in a bowl with the salt and bicarbonate of soda, but leave out the salt if the label on the prawns lists salt, and the bicarbonate of soda if it lists a stabiliser. Refrigerate them until Step 9.
+Toss the prawns in a bowl with the salt and bicarbonate of soda, but leave out the salt if the label on the prawns lists salt, and the bicarbonate of soda if it lists a stabiliser. Refrigerate them until Step 10.
 
 > **Tip:** The salt seasons the prawns, and the bicarbonate of soda helps them hold on to their juices, so they stay plump and snappy and are slower to turn rubbery. Some prawns are sold with salt, or a stabiliser that does the bicarbonate of soda's job, already added.
 
-#### Step 2: Crack the coconut milk.
+#### Step 2: Prep the vegetables.
 
-Without shaking the can, spoon the thick part from the top of the can (about 150 ml) into a wok or a saucepan at least 24 cm across.
+Peel the potatoes and cut them into 1 cm chunks. Peel the onions and cut them into thick wedges.
+
+#### Step 3: Crack the coconut milk.
+
+Without shaking the refrigerated can, spoon the thick part from the top of the can (about 150 ml) into a wok or a saucepan at least 24 cm across.
 
 Bring to boil over medium-high heat, then simmer over medium heat, stirring often, until it's thick and the oil separates out, 7–12 minutes.
 
 If the oil hasn't separated out after 12 minutes, stir in the coconut oil.
 
-#### Step 3: Fry the prawn heads.
+#### Step 4: Fry the prawn heads.
 
 Fry the heads in the oil over medium heat, pressing them with the back of a spoon to squeeze out the rich hepatopancreas (head fat) and juices, until the oil turns orange, 2–3 minutes. Lift out the heads and any bits of hard shell.
 
-#### Step 4: Fry the paste.
+#### Step 5: Fry the paste.
 
 Stir in the curry paste and fry it in the oil over medium heat, stirring often, until it darkens a shade, the raw shallot and garlic smell has gone and the oil separates out again, 5–8 minutes (3–5 minutes for store-bought paste).
 
@@ -80,53 +84,53 @@ If it starts to stick, stir in 1 tbsp of the rest of the coconut milk.
 
 > **Tip:** Under-fried paste is a common reason homemade curry tastes raw. Homemade paste is wetter than store-bought, and the wetter it is the longer it takes to fry.
 
-#### Step 5: Simmer the potatoes.
+#### Step 6: Simmer the potatoes.
 
 Add the rest of the coconut milk, the stock, potatoes, onion, bamboo shoots, lime leaves, fish sauce, palm sugar, MSG and half the tamarind paste (1 tsp).
 
 Bring to a gentle simmer over medium heat, then cook, uncovered, over medium-low heat until a knife slides easily into the potatoes, 15–20 minutes. While it simmers, cook the jasmine rice.
 
-> **Tip:** Tamarind paste varies a lot in sourness from brand to brand, which is why half of it waits until Step 7.
+> **Tip:** Tamarind paste varies a lot in sourness from brand to brand, which is why half of it waits until Step 8.
 
-#### Step 6: Add the coconut cream.
+#### Step 7: Add the coconut cream.
 
-Stir in the coconut cream, keeping back 3 tbsp for Step 10, and bring to a gentle simmer over medium heat, 2–3 minutes.
+Stir in the coconut cream, keeping back 3 tbsp for Step 11, and bring to a gentle simmer over medium heat, 2–3 minutes.
 
-#### Step 7: Taste and adjust.
+#### Step 8: Taste and adjust.
 
 Taste the sauce. It's eaten with plain rice, so it should be strongly seasoned: rich, savoury and slightly sweet, with a hint of sourness.
 
 Adjust it ½ tsp at a time: more fish sauce if it needs salt, more palm sugar if it needs sweetness, or more tamarind paste if it isn't sour enough.
 
-#### Step 8: Toast the crispy fried shallots.
+#### Step 9: Toast the crispy fried shallots.
 
 Toast the crispy fried shallots in a dry frying pan over medium-low heat, stirring often, until fragrant, 2–3 minutes.
 
-#### Step 9: Cook the prawns.
+#### Step 10: Cook the prawns.
 
-Pat the prawns dry with kitchen roll, then add them to the curry sauce and simmer over medium heat until they turn pink and curl into a loose C, 2–3 minutes. Take the curry off the heat straight away.
+Pat the prawns dry with kitchen roll, then add them to the curry sauce and simmer over medium heat until they turn pink and curl into a loose C, 3–4 minutes. Take the curry off the heat straight away.
 
 > **Tip:** The prawns keep cooking in the hot sauce, and overcooked prawns go rubbery. If they curl into a tight O, they've gone too far.
 
-#### Step 10: Serve the curry.
+#### Step 11: Serve the curry.
 
 Spoon the curry over the rice, then drizzle the rest of the coconut cream on top in a spiral. Scatter with the crispy fried shallots, then the coriander leaves and chilli. Optionally serve prik nam pla on the side.
 
 ## 📝 Notes and substitutions
 
-- **Prawns:** Instead of whole head-on prawns, you can use about 500 g of shell-on prawns without heads, or 400 g peeled raw king prawns: peel and devein them as needed in Step 1, and skip Step 3.
+- **Prawns:** Instead of whole head-on prawns, you can use about 500 g of shell-on prawns without heads, or 400 g peeled raw king prawns: peel and devein them as needed in Step 1, and skip Step 4.
 - **Coconut milk:** For the coconut milk to separate, buy one that isn't homogenised and has no emulsifiers or stabilisers, such as guar gum or carboxymethylcellulose. [Biona Organic coconut milk](https://biona.co.uk/products/biona-organic-coconut-milk-400ml) has neither; the Thai brands Aroy-D and Chaokoh contain an emulsifier, but you can use them if you can't find one without.
-- **Store-bought Thai yellow curry paste:** Use 4–5 tbsp. It's saltier than homemade, so add only half the fish sauce in Step 5, then more to taste in Step 7.
+- **Store-bought Thai yellow curry paste:** Use 4–5 tbsp. It's saltier than homemade, so add only half the fish sauce in Step 6, then more to taste in Step 8.
 - **Buying paste:** Thai yellow curry paste is sometimes labelled "karee" or "kari" curry paste. Don't buy "yellow sour curry paste": that's for *gaeng leuang*, a different, sour and very spicy curry from Southern Thailand.
 - **Tamarind paste:** Thai tamarind paste is brown and fairly runny. If yours is a thick, dark concentrate, use half the amount.
-- **Chicken instead:** Use 500 g boneless, skinless chicken thighs, cut into bite-size pieces. Add them with the potatoes in Step 5, and skip Steps 1, 3 and 9.
+- **Chicken instead:** Use 500 g boneless, skinless chicken thighs, cut into bite-size pieces. Add them with the potatoes in Step 6, and skip Steps 1, 4 and 10.
 - **More heat:** This curry is mild. For more heat, add 1 or 2 sliced bird's eye chillies with the potatoes.
 
 ## 🫙 Storage and make-ahead
 
 - 🧊 **Fridge:** Up to 2 days in an airtight container. Store leftover rice separately, eat it within 24 hours, and reheat it only once.
 - ❄️ **Freezer:** Not recommended. The potatoes go grainy and the prawns turn rubbery.
-- 📅 **Make ahead:** Make the curry up to the end of Step 5, but don't toss the prawns with the salt and bicarbonate of soda in Step 1, and leave the rice until the day you serve it. Cool it, and refrigerate for up to 2 days. On the day, toss the prawns as in Step 1 and refrigerate them for 15 minutes, then reheat the curry until simmering and carry on from Step 6.
+- 📅 **Make ahead:** Make the curry up to the end of Step 6, but don't toss the prawns with the salt and bicarbonate of soda in Step 1, and leave the rice until the day you serve it. Cool it, and refrigerate for up to 2 days. On the day, toss the prawns as in Step 1 and refrigerate them for 15 minutes, then reheat the curry until simmering and carry on from Step 7.
 - ♨️ **Reheat:** Take out the prawns, then reheat the curry on the hob over medium-low heat until steaming hot all the way through. Stir the prawns back in and simmer for 1–2 minutes, so they don't become rubbery.
 
 ## 🗺️ Origin
