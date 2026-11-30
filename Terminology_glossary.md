@@ -212,7 +212,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Seasonings | granulated sugar | sugar | white sugar, table sugar | Caster sugar is finer, and would need its own term. |
 | Seasonings | honey | honey | | Runny or set honey both work. |
 | Seasonings | light brown soft sugar | brown sugar | light soft brown sugar, soft light brown sugar | Moist, fine brown sugar, sold under this name in UK supermarkets. Dark brown soft sugar and light muscovado sugar would need their own terms. |
-| Seasonings | palm sugar | palm sugar | | Usually sold in hard blocks, so it's measured after grating, as in "1 tbsp grated palm sugar". |
+| Seasonings | palm sugar | palm sugar | | Usually sold in hard blocks, so it's measured after grating, as in "2 tbsp grated palm sugar". |
 | Oils and fats | coconut oil | oil | coconut fat | Solid when cool, and melts as soon as it's heated. Not creamed coconut, which is made from the whole flesh. Keep "coconut oil" when the recipe also talks about the oil that separates out of coconut milk. |
 | Oils and fats | extra virgin olive oil | oil | extra-virgin olive oil, EVOO | The top grade of olive oil, unrefined and full of flavour. Virgin olive oil is a lower grade, and oil sold as just "olive oil" is mostly refined. |
 | Oils and fats | ghee | ghee | desi ghee, butter ghee | Butter with the water and milk solids removed, so it can take the high heat of searing without burning. |
@@ -303,7 +303,7 @@ Kit, appliances and storage items the recipes mention, wherever they mention the
 | Hob and pans | saucepan | | Not a pot, which is larger and deeper. |
 | Hob and pans | preserving pan | maslin pan, jam pan | A wide, deep pan for jam and chutney, whose width helps liquid evaporate. For chutney, it must be stainless steel or enamelled, not aluminium or copper, which react with vinegar. Say how much it holds, as in "holding at least 9 L". |
 | Hob and pans | Dutch oven | cast iron casserole, French oven, cocotte | A heavy pot with a lid, usually enamelled cast iron, that can go on the hob and in the oven. Say how much it holds, as in "Dutch oven holding at least 6 L". Not a pot, which may not be ovenproof. |
-| Hob and pans | pot | stockpot, stock pot, pasta pot | A large, deep pan with two handles, for boiling pasta or simmering a stew, as in "Put 3 L water in the large pot". Not a saucepan, which is smaller, with one long handle. |
+| Hob and pans | pot | stockpot, stock pot, pasta pot | A large, deep pan with two handles, for boiling pasta or simmering a stew, as in "Put 3.5 L water in the large pot". Not a saucepan, which is smaller, with one long handle. |
 | Hob and pans | pasta strainer insert | pasta insert, pasta basket, strainer basket | A perforated basket that sits inside a large pot, so you can lift pasta out of the water to drain it. |
 | Oven and bakeware | oven | | |
 | Oven and bakeware | baking dish | ovenproof dish, lasagne dish | A deep, ovenproof dish in glass, ceramic or metal, for baked dishes such as moussaka. Give its size and depth, as in "Baking dish, about 20 × 30 cm and at least 7 cm deep". Not a baking tray, which is shallow. |
@@ -402,7 +402,7 @@ Dishes the recipes mention, from any cuisine, with their English names and their
 
 ## Preparation terms
 
-How ingredients are prepared, mostly written after the comma in an ingredient line. Join two with "and", as in "peeled and finely chopped". When the amount is measured after preparing, write the term before the ingredient instead, as in "400 g peeled raw king prawns" or "1 tbsp grated palm sugar".
+How ingredients are prepared, mostly written after the comma in an ingredient line. Join two with "and", as in "peeled and finely chopped". When the amount is measured after preparing, write the term before the ingredient instead, as in "400 g peeled raw king prawns" or "2 tbsp grated palm sugar".
 
 **Families**, from cleaning and removing parts, through cutting and bruising, to measuring and seasoning:
 
@@ -442,7 +442,7 @@ How ingredients are prepared, mostly written after the comma in an ingredient li
 | Slicing | lengthways | lengthwise | Along the length of something, as in "Finely slice each quarter lengthways (from the stalk end to the base)". |
 | Cutting | cut into wedges | | For limes, to squeeze over food at the table, as in "1 lime, cut into wedges". Not cut into thick wedges, which is for onions. |
 | Cutting | cut into thick wedges | sliced into wedges | For onions, so they hold their shape as they simmer. |
-| Cutting | cut into {size} cm chunks | cubed | As in "cut into 2 cm chunks". |
+| Cutting | cut into {size} cm chunks | cubed | As in "cut into 1 cm chunks". |
 | Cutting | cut into bite-size pieces | cut into bite-sized pieces | |
 | Grating | zest | rind, grated peel | Finely grated citrus peel, as in "the zest of 1 lime". |
 | Grating | finely grated | microplaned | Grated on the fine holes of a grater, as in "Finely grate the Parmesan". |
@@ -652,7 +652,7 @@ The level 4 (`####`) subheadings in **Ingredients**.
 
 ### Ingredient-line labels
 
-The short notes in brackets near the end of an ingredient line, after any preparation. Only "plus extra to taste" comes after them, as in "1 tbsp grated palm sugar (about ¼ of a palm sugar block), plus extra to taste".
+The short notes in brackets near the end of an ingredient line, after any preparation. Only "plus extra to taste" comes after them, as in "2 tbsp grated palm sugar (about ½ of a palm sugar block), plus extra to taste".
 
 **Order:** amounts, then swaps, then other notes; A to Z within each.
 
@@ -661,17 +661,17 @@ The short notes in brackets near the end of an ingredient line, after any prepar
 | (1 batch) | (whole recipe), (all of it) | For a linked recipe when the dish uses all of one batch, after its amount, as in "1.2 L Greek Béchamel Sauce (1 batch)". |
 | (about a {size} cm piece) | (thumb-sized piece) | A rough size for roots, as in "12 g ginger, peeled and finely chopped (about a 3 cm piece)". |
 | (about {count}) | (approx. {count}), (around {count}) | A rough count after a weight, as in "75 g Thai shallots, roughly chopped (about 8)". |
-| (about {fraction} of a palm sugar block) | (about {fraction} of a block of palm sugar), (about {fraction} of a palm sugar cake) | A rough guide to how much of the block to grate, as in "1 tbsp grated palm sugar (about ¼ of a palm sugar block)". |
+| (about {fraction} of a palm sugar block) | (about {fraction} of a block of palm sugar), (about {fraction} of a palm sugar cake) | A rough guide to how much of the block to grate, as in "2 tbsp grated palm sugar (about ½ of a palm sugar block)". |
 | (about {weight} once drained) | | For a drained can: the drained weight on its label, as in "1 can (540 g) bamboo shoots, drained (about 280 g once drained)". Use it instead of (about {weight} once prepared). |
 | (about {weight} once prepared) | | A rough weight after a count, once the preparation is done, as in "2 lemongrass stalks, top half and tough outer layers removed, finely sliced (about 20 g once prepared)". |
 | (or {ingredient}) | (or use {ingredient}), (alternatively {ingredient}) | A quick swap, with its amount if that's different, as in "1 large or 2 small banana shallots (or twice as many shallots)". |
 | (or store-bought, see Notes) | (or shop-bought), (or ready-made) | For a linked recipe that cooks can buy instead. Give the details in **Notes and substitutions**. |
 | (at room temperature) | (room temperature), (room temp) | For eggs and other ingredients from the fridge that should warm up before you use them. Say in a step when to take them out, as in "While it bakes, take the eggs out of the fridge". |
 | (not fresh) | | For a ground spice that's easy to confuse with its fresh form, as in "¾ tsp ground ginger (not fresh)". |
-| (only if needed, see Step {number}) | (optional), (just in case), (if needed) | For a fallback the cook only needs if something goes wrong, so they still have it to hand, as in "1 tbsp coconut oil (only if needed, see Step 2)". |
+| (only if needed, see Step {number}) | (optional), (just in case), (if needed) | For a fallback the cook only needs if something goes wrong, so they still have it to hand, as in "1 tbsp coconut oil (only if needed, see Step 3)". |
 | (optional) | (if you like), (if using) | For something the cook can leave out. In the directions, it also goes after the title of a step the cook can leave out, and after what that step cooked when a later step adds it, as in "add the kidney beans and the mushrooms (optional)". An ingredient that's only used with an optional one doesn't get it: say what it's for after a comma instead, as in "30 g unsalted butter, for the mushrooms". |
 | (thawed if frozen) | (defrosted if frozen) | |
-| (used in Steps {number} and {number}) | (divided), (split), (half now, half later) | For an ingredient added in more than one step, as in "2 tsp tamarind paste (used in Steps 5 and 7)". For three steps, write "(used in Steps 2, 4 and 5)". |
+| (used in Steps {number} and {number}) | (divided), (split), (half now, half later) | For an ingredient added in more than one step, as in "2 tsp tamarind paste (used in Steps 6 and 8)". For three steps, write "(used in Steps 3, 5 and 6)". |
 
 ### Step titles
 
@@ -683,6 +683,8 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | --- | --- | --- |
 | Prep the ingredients | Prepare the ingredients, Mise en place | Getting everything ready before the cooking starts, such as mixing a spice blend, soaking dried chillies and chopping vegetables. |
 | Prep the prawns | Prepare the prawns, Clean the prawns | Getting prawns ready to cook, such as peeling and deveining them and tossing them with salt and bicarbonate of soda. |
+| Prep the chicken | Prepare the chicken, Chop the chicken | Getting chicken ready to cook, such as cutting it into bite-size pieces. |
+| Prep the vegetables | Prepare the vegetables, Chop the vegetables | Getting vegetables ready to cook, such as peeling them, cutting them into chunks or wedges, removing their stalks or draining canned ones. |
 | Prep the aromatics | Prepare the aromatics, Chop the aromatics | Peeling and chopping aromatics, such as shallots and garlic, and washing and chopping herbs, often while something else cooks. |
 | Rip the tamarind into chunks | Break up the tamarind, Tear the tamarind | |
 | Soak the tamarind | | |
@@ -789,7 +791,7 @@ Phrases that send the cook to another step or note, or to instructions outside t
 
 | Term | Don't use | Notes |
 | --- | --- | --- |
-| Step {number} | step 2, Step Two, the second step | A capital S and a digit, as in "in Step 5" or "carry on from Step 6". For more than one step, write "Steps 5 and 7" or "Steps 2, 4 and 5". |
+| Step {number} | step 2, Step Two, the second step | A capital S and a digit, as in "in Step 6" or "carry on from Step 7". For more than one step, write "Steps 6 and 8" or "Steps 3, 5 and 6". |
 | (see **{topic}**) | (see above), (see below), (see the note above) | Sends the cook to a note in **Notes and substitutions**, using its bold topic, as in "(see **Ground spices**)". Use it in other notes and in **Before you start**. |
 
 ### Note topics
