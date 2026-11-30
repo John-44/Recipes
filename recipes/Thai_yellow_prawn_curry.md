@@ -86,7 +86,7 @@ If it starts to stick, stir in 1 tbsp of the rest of the coconut milk.
 
 #### Step 6: Simmer the potatoes.
 
-Add the rest of the coconut milk, the stock, potatoes, onion, bamboo shoots, lime leaves, fish sauce, palm sugar, MSG and half the tamarind paste (1 tsp).
+Add the rest of the coconut milk, the stock, potatoes, onions, bamboo shoots, lime leaves, fish sauce, palm sugar, MSG and half the tamarind paste (1 tsp).
 
 Bring to a gentle simmer over medium heat, then cook, uncovered, over medium-low heat until a knife slides easily into the potatoes, 15–20 minutes. While it simmers, cook the jasmine rice.
 
