@@ -683,7 +683,8 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | --- | --- | --- |
 | Prep the ingredients | Prepare the ingredients, Mise en place | Getting everything ready before the cooking starts, such as mixing a spice blend, soaking dried chillies and chopping vegetables. |
 | Prep the prawns | Prepare the prawns, Clean the prawns | Getting prawns ready to cook, such as peeling and deveining them and tossing them with salt and bicarbonate of soda. |
-| Prep the vegetables | Prepare the vegetables, Chop the vegetables | Peeling vegetables, such as potatoes and onions, and cutting them into chunks or wedges. |
+| Prep the chicken | Prepare the chicken, Chop the chicken | Getting chicken ready to cook, such as cutting it into bite-size pieces. |
+| Prep the vegetables | Prepare the vegetables, Chop the vegetables | Getting vegetables ready to cook, such as peeling them, cutting them into chunks or wedges, removing their stalks or draining canned ones. |
 | Prep the aromatics | Prepare the aromatics, Chop the aromatics | Peeling and chopping aromatics, such as shallots and garlic, and washing and chopping herbs, often while something else cooks. |
 | Rip the tamarind into chunks | Break up the tamarind, Tear the tamarind | |
 | Soak the tamarind | | |
