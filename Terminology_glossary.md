@@ -303,7 +303,7 @@ Kit, appliances and storage items the recipes mention, wherever they mention the
 | Hob and pans | saucepan | | Not a pot, which is larger and deeper. |
 | Hob and pans | preserving pan | maslin pan, jam pan | A wide, deep pan for jam and chutney, whose width helps liquid evaporate. For chutney, it must be stainless steel or enamelled, not aluminium or copper, which react with vinegar. Say how much it holds, as in "holding at least 9 L". |
 | Hob and pans | Dutch oven | cast iron casserole, French oven, cocotte | A heavy pot with a lid, usually enamelled cast iron, that can go on the hob and in the oven. Say how much it holds, as in "Dutch oven holding at least 6 L". Not a pot, which may not be ovenproof. |
-| Hob and pans | pot | stockpot, stock pot, pasta pot | A large, deep pan with two handles, for boiling pasta or simmering a stew, as in "Put 3 L water in the large pot". Not a saucepan, which is smaller, with one long handle. |
+| Hob and pans | pot | stockpot, stock pot, pasta pot | A large, deep pan with two handles, for boiling pasta or simmering a stew, as in "Put 3.5 L water in the large pot". Not a saucepan, which is smaller, with one long handle. |
 | Hob and pans | pasta strainer insert | pasta insert, pasta basket, strainer basket | A perforated basket that sits inside a large pot, so you can lift pasta out of the water to drain it. |
 | Oven and bakeware | oven | | |
 | Oven and bakeware | baking dish | ovenproof dish, lasagne dish | A deep, ovenproof dish in glass, ceramic or metal, for baked dishes such as moussaka. Give its size and depth, as in "Baking dish, about 20 × 30 cm and at least 7 cm deep". Not a baking tray, which is shallow. |

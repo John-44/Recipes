@@ -22,7 +22,7 @@ Spaghetti in a crema sauce made with olive oil, garlic, chilli flakes and starch
 
 #### For the spaghetti
 
-- 1 tbsp fine sea salt
+- ¾ tbsp fine sea salt
 - 1 tsp MSG
 - 500 g dried spaghetti
 
@@ -30,7 +30,7 @@ Spaghetti in a crema sauce made with olive oil, garlic, chilli flakes and starch
 
 - 200 ml extra virgin olive oil
 - 1 large or 2 small smoked garlic bulbs (or ordinary garlic)
-- 1 tbsp chilli flakes
+- ¾ tbsp chilli flakes
 - 60 g pine nuts
 - 45 g flat-leaf parsley leaves and stalks (used in Steps 3 and 4)
 - 30 g basil leaves and stalks
@@ -44,13 +44,13 @@ Spaghetti in a crema sauce made with olive oil, garlic, chilli flakes and starch
 
 #### Step 1: Prep the aromatics.
 
-Put 3 L water in the large pot, add the salt and MSG, stir, and bring to boil over high heat.
+Put 3.5 L water in the large pot, add the salt and MSG, stir, and bring to boil over high heat.
 
 While it heats, break the garlic into cloves, then peel and finely slice them. Wash the parsley leaves and stalks and the basil. Pick off the parsley leaves for serving (about a small handful), and set them aside for Step 5. Finely chop the parsley stalks and basil together, and the rest of the parsley leaves separately. Finely grate the Parmesan, and put 4 plates in the oven at 70°C (50°C fan) to warm.
 
 Once boiling, put the pasta strainer insert in the pot (if it has one).
 
-> **Tip:** Don't use more than 3 L of water. More would dilute the starch, salt and MSG in the pasta water below what the sauce needs.
+> **Tip:** Don't use more than 3.5 L of water. More would dilute the starch, salt and MSG in the pasta water below what the sauce needs.
 
 #### Step 2: Boil the spaghetti.
 
