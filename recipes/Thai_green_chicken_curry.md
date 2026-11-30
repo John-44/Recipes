@@ -12,7 +12,7 @@ A creamy, fragrant curry of chicken thighs, Thai aubergines and mangetout in coc
 
 - Make the [Thai Green Curry Paste](Thai_green_curry_paste.md) first (50 minutes), or use store-bought paste.
 - Buy full-fat coconut milk, ideally with no emulsifiers or stabilisers, or the oil may not separate out in Step 1 (see **Coconut milk**).
-- The night before, refrigerate the can of full-fat coconut milk, so the fat rises to the top and is easy to spoon off in Step 1.
+- The night before, refrigerate the cans of full-fat coconut milk, so the fat rises to the top and is easy to spoon off in Step 1.
 
 ## 🔪 Equipment
 
@@ -22,7 +22,7 @@ A creamy, fragrant curry of chicken thighs, Thai aubergines and mangetout in coc
 
 #### For the curry
 
-- 1 can (400 ml) full-fat coconut milk (used in Steps 1, 2 and 3)
+- 2 cans (400 ml each) full-fat coconut milk (used in Steps 1, 2 and 3)
 - 2 tbsp coconut oil (only if needed, see Step 1)
 - 180 g [Thai Green Curry Paste](Thai_green_curry_paste.md) (or store-bought, see Notes)
 - 750 g boneless, skinless chicken thighs, cut into bite-size pieces
@@ -49,7 +49,7 @@ A creamy, fragrant curry of chicken thighs, Thai aubergines and mangetout in coc
 
 #### Step 1: Crack the coconut milk.
 
-Without shaking the can, spoon the thick part from the top of the can (about 150 ml) into a wok or a saucepan at least 24 cm across.
+Without shaking the cans, spoon the thick part from the top of the cans (about 300 ml) into a wok or a saucepan at least 24 cm across.
 
 Bring to boil over medium-high heat, then simmer over medium heat, stirring often, until it's thick and the oil separates out, 7–12 minutes.
 
