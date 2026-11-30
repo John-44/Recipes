@@ -6,7 +6,7 @@ A creamy, fragrant curry of chicken thighs, Thai aubergines and mangetout in coc
 
 | Start ahead | Prep time | Cook time | Total time | Servings |
 | --- | --- | --- | --- | --- |
-| The night before | 15 min | 50 min | 1 hr | 6 |
+| The night before | 15 min | 50 min | 1 hr 5 min | 6 |
 
 ## 📌 Before you start
 
@@ -54,7 +54,7 @@ Cut the chicken into bite-size pieces.
 
 #### Step 2: Prep the vegetables.
 
-Drain the bamboo shoots, and remove the stalks from the mangetout.
+Drain the bamboo shoots, and remove the stalks from the aubergines and mangetout. Cut the aubergines into bite-size pieces and put in a bowl of water, so they don't turn brown.
 
 #### Step 3: Crack the coconut milk.
 
@@ -78,7 +78,7 @@ Stir in the chicken until it's coated in the paste. Add the rest of the coconut 
 
 Bring to a gentle simmer over medium heat, then cook, uncovered, over medium-low heat until the chicken is no longer pink in the middle when you cut the biggest piece open, 10–15 minutes.
 
-While it simmers, cook the jasmine rice. Cut the aubergines into bite-size pieces and put in a bowl of water, so they don't turn brown.
+While it simmers, cook the jasmine rice.
 
 #### Step 6: Add the coconut cream.
 
@@ -118,7 +118,7 @@ Spoon the curry over the rice, then drizzle the rest of the coconut cream on top
 
 - 🧊 **Fridge:** Up to 2 days in an airtight container. Store leftover rice separately, eat it within 24 hours, and reheat it only once.
 - ❄️ **Freezer:** Up to 3 months in a freezer bag, or up to 1 year if vacuum packed. Freeze only the curry made up to the end of Step 5, as the aubergines and mangetout go soft in the freezer. Thaw it in the fridge overnight, then finish it as in **Make ahead** and eat it within 24 hours.
-- 📅 **Make ahead:** Make the curry up to the end of Step 5, but leave the aubergines whole, and the rice until the day you serve it. Cool it, and refrigerate for up to 2 days. On the day, reheat the curry until simmering, cut the aubergines as in Step 5, cook the rice, and carry on from Step 6.
+- 📅 **Make ahead:** Make the curry up to the end of Step 5, but leave the aubergines whole, and the rice until the day you serve it. Cool it, and refrigerate for up to 2 days. On the day, reheat the curry until simmering, cut the aubergines as in Step 2, cook the rice, and carry on from Step 6.
 - ♨️ **Reheat:** Reheat on the hob over medium-low heat until steaming hot all the way through.
 
 ## 🗺️ Origin
