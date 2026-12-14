@@ -33,14 +33,14 @@ A rich, smoky chilli con carne of seared beef mince and red kidney beans, slow c
 - 1 tbsp dried oregano
 - 1 tbsp dried thyme
 - 1 tsp dried marjoram
-- 1 tsp medium curry powder
+- 2 tsp medium curry powder
 
 #### For the chilli
 
 - 5 dried bird's eye chillies
 - 4 medium onions, finely chopped
 - 2 large carrots, peeled and finely sliced
-- 12 garlic cloves, peeled and finely chopped (about 1 bulb)
+- 24 garlic cloves, peeled and finely chopped (about 2 bulbs)
 - 300 g shiitake mushrooms, stalks removed, cut into bite-size pieces and washed (optional)
 - 4 tbsp ghee
 - 1 kg lean beef mince (10% fat is ideal, or use 5% fat)
