@@ -73,6 +73,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Liquids | Milks, stocks, wine, soft drinks and water | Richest to thinnest |
 | Dried fruit | Dried fruit, such as raisins | A to Z |
 | Nuts | Nuts, such as pine nuts | A to Z |
+| Seeds | Seeds, and pastes made from them, such as tahini | A to Z |
 | Pulses | Beans, lentils and chickpeas | A to Z |
 | Grains | Rice and other grains | A to Z |
 | Flours and starches | Flours, and starches that thicken liquids | A to Z |
@@ -148,6 +149,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Fruit | blackberries | blackberries | brambles | Fresh, and sold in 150 g punnets. Say "frozen blackberries" when you mean frozen ones. |
 | Fruit | Bramley apples | apples | Bramleys, Bramley's Seedling | Large, sharp, green cooking apples, which cook down into a soft purée. Bramley is a variety, so it takes a capital B. Eating apples would need their own term. |
 | Fruit | lemon | lemon | | When you squeeze it, keep out the seeds and the bitter white pith, as in "making sure no seeds or pith get into the lemon juice". For its finely grated peel, write "the zest of the lemon", taking just the yellow part. |
+| Fruit | lemon juice | lemon juice | fresh lemon juice, juice of a lemon | Freshly squeezed from lemons, as in "80 ml lemon juice (about 2 lemons)". Bottled lemon juice would need its own term. |
 | Fruit | lime | lime | | For its finely grated peel, write "the zest of 1 lime". |
 | Fruit | rhubarb | rhubarb | rhubarb sticks, rhubarb stalks, rhubarb stems | The pink, red or green stalks, grown as a vegetable but cooked as a fruit. Weigh it without its leaves, which are poisonous, so cut off any that are still on and throw them away. |
 | Fruit | tamarind pods | tamarind pods | | Whole tamarind in their brittle brown shells: the sweet kind, for eating as a snack. Not tamarind pulp, which is sour, for cooking. |
@@ -235,17 +237,20 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Liquids | pasta water | pasta water | pasta cooking water, starchy water, spaghetti water | The salted water pasta has been boiling in, cloudy with starch from the pasta. Not boiling water from the kettle. |
 | Liquids | boiling water | boiling water | just-boiled water, hot water | Water straight from the kettle, as in "Cover with boiling water". |
 | Liquids | cold water | cold water | | Water from the cold tap, as for starting a stock, as in "6 L cold water". Not boiling water. |
-| Liquids | ice water | ice water | iced water | Cold water with plenty of ice in it, for cooling food fast, as in "placing the containers in ice water". |
+| Liquids | ice water | ice water | iced water | Cold water with plenty of ice in it, for cooling food fast, as in "placing the containers in ice water", or for adding to something you're blending, so it stays cold, as in "add ice water 1 tbsp at a time". |
 | Dried fruit | dates | dates | | Dried dates, usually sold with their stones taken out. |
 | Dried fruit | raisins | raisins | | Dark, dried grapes. Not sultanas, which are golden, and would need their own term. |
 | Nuts | chopped hazelnuts | hazelnuts | hazelnut pieces | Sold ready-chopped and usually roasted, in 100 g packs. |
 | Nuts | pine nuts | pine nuts | pine kernels, pignoli, pinoli | Small, soft seeds from pine cones, sold as nuts. Packs may call them pine kernels. |
+| Seeds | tahini | tahini | tahina, tehina, tahini paste, sesame paste | A paste of ground sesame seeds, sold in jars. It ranges from light beige to dark brown, and the darker it is, the more bitter it tastes. The oil separates out in the jar, so stir it before measuring. Not tahini sauce, which is made from it. |
+| Pulses | chickpeas | chickpeas | chick peas, garbanzo beans, garbanzos | Canned and already cooked, and sold in 400 g cans, as in "2 cans (400 g each) chickpeas, drained and rinsed". Their tough skins make hummus grainy, so peel them for it. Dried ones would need their own term. |
 | Pulses | red kidney beans | kidney beans | red beans | Canned and already cooked, and sold in 400 g cans, as in "4 cans (400 g each) red kidney beans, drained and rinsed". Dried ones would need their own term. |
 | Grains | basmati rice | rice | basmati (on its own) | Long-grain rice, weighed before cooking, as in "600 g basmati rice". |
 | Grains | jasmine rice | rice | Thai fragrant rice, Thai jasmine rice, fragrant rice | |
 | Flours and starches | cornflour | cornflour | cornstarch, corn starch, maize starch | A fine white starch that thickens liquids and helps them set. Not cornmeal or polenta. |
 | Flours and starches | plain flour | flour | all-purpose flour, AP flour | Wheat flour with no raising agent, as in "1 tbsp plain flour, for dusting". Self-raising flour would need its own term. |
 | Bread | dried breadcrumbs | breadcrumbs | dry breadcrumbs, bread crumbs | Fine, plain breadcrumbs made from dried bread, sold in tubs and bags. Weigh them, as in "120 g dried breadcrumbs". Not panko, which is coarser. |
+| Bread | pitta bread | pitta | pita bread, pita | Flat, oval bread that opens into a pocket, sold in packs. Warm it before serving. |
 | Pastry | all-butter shortcrust pastry | pastry | all butter shortcrust pastry, pie dough | Ready-made shortcrust pastry made with butter rather than vegetable fat, sold chilled or frozen. |
 | Biscuits | digestive biscuits | biscuits | digestives | Semi-sweet wheatmeal biscuits. They contain wheat, so they aren't gluten-free. |
 | Pasta and noodles | dried spaghetti | spaghetti | dry spaghetti, spaghetti pasta | Weighed before cooking, as in "500 g dried spaghetti". Fresh spaghetti would need its own term. |
@@ -363,6 +368,7 @@ Every recipe in this repository. When you mention one, write its title exactly, 
 | Granny Lea's Rhubarb Chutney | [Granny_leas_rhubarb_chutney.md](recipes/Granny_leas_rhubarb_chutney.md) | chutney |
 | Greek Béchamel Sauce | [Greek_bechamel_sauce.md](recipes/Greek_bechamel_sauce.md) | béchamel |
 | Greek Home-Cooked Moussaka | [Greek_home_cooked_moussaka.md](recipes/Greek_home_cooked_moussaka.md) | moussaka |
+| Hummus | [Hummus.md](recipes/Hummus.md) | hummus |
 | Midnight Spaghetti | [Midnight_spaghetti.md](recipes/Midnight_spaghetti.md) | spaghetti |
 | Pumpkin Pie | [Pumpkin_pie.md](recipes/Pumpkin_pie.md) | pie |
 | Reverse Seared Ribeye with Pan Sauce | [Reverse_seared_ribeye_with_pan_sauce.md](recipes/Reverse_seared_ribeye_with_pan_sauce.md) | steak |
@@ -392,6 +398,8 @@ Dishes the recipes mention, from any cuisine, with their English names and their
 | German | | *Spätzle* | spaetzle, Spaetzle | Small, soft egg noodles, served as a side, as with Viennese goulash. |
 | Greek | moussaka | *mousakás* | mousaka, moussakas | Layers of fried aubergines and a meat sauce made with mince, topped with béchamel and baked. This repository's recipes are Greek Home-Cooked Moussaka and Elevated Greek Moussaka. |
 | Italian | | *spaghetti aglio, olio e peperoncino* | spaghetti aglio e olio, aglio e olio, aglio olio | Spaghetti with garlic, olive oil and chilli. |
+| Middle Eastern | hummus | *hummus bi tahina* | houmous, hommus, humus | Chickpeas blended with tahini, lemon juice and garlic. The full name means "chickpeas with tahini". The major UK supermarkets spell it houmous. This repository's recipe is Hummus. |
+| Middle Eastern | tahini sauce | | tahina sauce, tehina sauce | Tahini blended with lemon juice, garlic and ice water until thick and smooth, as for hummus. Not tahini, the plain paste of sesame seeds it's made from. |
 | Tex-Mex | chilli con carne | | chili con carne, chile con carne | Spelled "chilli" in British English. Once it's clear which dish you mean, "chilli" is enough. |
 | Thai | Thai yellow curry | *gaeng garee* | gaeng karee, gaeng kari, kaeng kari, kaeng karee | Once it's clear the curry is Thai, "yellow curry" is enough. |
 | Thai | Thai yellow curry paste | *prik gaeng garee* | prik gaeng karee, prik kaeng kari, phrik kaeng kari | The paste in general, or a jar from a shop. Jars are sometimes labelled "karee" or "kari" curry paste: use those words only to describe a label, in quotes. This repository's recipe is Thai Yellow Curry Paste. |
@@ -565,6 +573,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | bright green and just tender | | For mangetout: their colour brightens and they soften a little, but still snap, as in "until they're bright green and just tender". |
 | Doneness | catch on the bottom of the {pan} | | Start to stick to the bottom of the pan and brown, as in "starts to catch on the bottom of the pan" or "so it doesn't catch on the bottom of the pot". A sign that fried tomato purée is ready, and that a simmering sauce needs stirring. |
 | Doneness | crema | cremina, cream (for a sauce) | A creamy sauce of oil and starchy pasta water that coats pasta, with no pools of oil or water. The first time, explain it in brackets, as in "making a crema (a creamy sauce that coats the spaghetti, with no pools of oil or water)". |
+| Doneness | fine, fluffy paste | | For chickpeas blended on their own: no whole bits left, and light rather than dense, as in "until they're a fine, fluffy paste with no bits left". |
 | Doneness | glossy | shiny | How a sauce looks once butter has melted into it, as in "until the sauce is glossy". |
 | Doneness | golden brown | golden-brown | The colour of fully baked pastry, or a baked topping, as in "The bottom of the pastry case should be golden brown" or "bake until the top is golden brown". |
 | Doneness | golden, but not brown | | For onions fried slowly: an even golden colour, well short of brown, as in "until the onions are soft and golden, but not brown". |
@@ -643,6 +652,7 @@ The level 4 (`####`) subheadings in **Ingredients**.
 | For the filling | Filling, For the pie filling | |
 | For the glaze | Glaze, For the topping | |
 | For the ham | Ham, For the gammon | |
+| For the hummus | Hummus, For the dip | |
 | For the pastry case | For the pastry, For the crust, Pastry | |
 | For the sauce | Sauce, For the pasta sauce | |
 | For the spaghetti | Spaghetti, For the pasta | |
@@ -701,6 +711,10 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Grind the spices | | |
 | Blend the paste | Blitz the paste, Process the paste | |
 | Blend in the spices | Add the spices, Add the ground spices | Adding ground spices to a paste you've just blended, and blending again. |
+| Blend the garlic and lemon juice | Blend the garlic, Mellow the garlic | Blending garlic with lemon juice and salt, then leaving it for 10 minutes so the lemon juice mellows the garlic. |
+| Blend the chickpeas | Blitz the chickpeas, Purée the chickpeas | Blending chickpeas on their own until they're a fine, fluffy paste, then blending in oil. |
+| Make the tahini sauce | Blend the tahini, Add the tahini | Blending tahini into garlic and lemon juice, with ice water, until thick and smooth. |
+| Blend the hummus | Combine the hummus, Blitz the hummus | Blending tahini sauce into blended chickpeas, with ice water, until very smooth. |
 | Crush the biscuits | Bash the biscuits, Smash the biscuits | Crushing biscuits to fine crumbs in freezer bags, with a rubber mallet. |
 | Mix the dry ingredients | Combine the dry ingredients | |
 | Mix in the butter | Add the butter | Mixing very soft butter into a crumble topping with your fingers. Rubbing cold butter into flour would need its own title. |
@@ -778,6 +792,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Finish the spaghetti | Toss the spaghetti, Finish the pasta | Stirring drained spaghetti and pasta water into its sauce until the sauce is a crema. |
 | Cool the pie | Chill the pie, Let the pie cool | Leaving a baked pie to cool, then refrigerating it until it sets. |
 | Refrigerate the goulash | Chill the goulash, Rest the goulash | Dividing a cooked stew between containers, flash cooling them in ice water and refrigerating it overnight before it's reheated. |
+| Refrigerate the hummus | Chill the hummus, Rest the hummus | Refrigerating blended hummus until it has firmed up enough to hold a swirl. |
 | Sterilise the jars | Sterilize the jars, Prepare the jars | Washing jars and their lids, then boiling the jars for 10 minutes. |
 | Jar the chutney | Pot the chutney, Bottle the chutney, Fill the jars | Ladling hot chutney into sterilised jars and screwing the lids on straight away. |
 | Serve the {dish} | Serve, Plate up | The last step of a dish, as in "Serve the curry". |
@@ -815,6 +830,7 @@ The bold topic at the start of each note in **Notes and substitutions**. A note 
 | Variations | Vegetarian | Veggie, Vegetarian version, Meat-free | How to make the recipe vegetarian. |
 | Equipment | Non-stick frying pan | Nonstick pan, Non-stick pans | Why not to use a non-stick frying pan. |
 | Equipment | Pie dish | Pie tin, Choosing a pie dish | Which pie dish to use for blind baking. |
+| Equipment | Small jar | One jar, Single jar | How to make the recipe if the blender has only a full-size jar. |
 | Equipment | Stick blender | Hand blender, Immersion blender | How to make the recipe with a stick blender instead. |
 
 ### Storage entries
@@ -946,7 +962,7 @@ Each tag has an emoji, which goes before it in a recipe, as in `- **Type:** 🍛
 | Group | Tags |
 | --- | --- |
 | Course | 🥐 Breakfasts, 🥟 Starters, 🍽️ Mains, 🥔 Sides, 🍨 Desserts, 🍿 Snacks, 🥤 Drinks, 🥄 Condiments, 🧩 Ingredient |
-| Type | 🥘 Bakes, 🍞 Breads, 🍰 Cakes, 🫙 Chutneys, 🍮 Crumbles, 🍛 Curries, 🫒 Dressings, 🧄 Marinades, 🍝 Pasta dishes, 🌿 Pastes, 🥒 Pickles, 🥧 Pies, 🍖 Roasts, 🥗 Salads, 🫗 Sauces, 🥣 Soups, 🧂 Spice mixes, 🥩 Steaks, 🍲 Stews, 🥢 Stir-fries, 🦴 Stocks |
+| Type | 🥘 Bakes, 🍞 Breads, 🍰 Cakes, 🫙 Chutneys, 🍮 Crumbles, 🍛 Curries, 🫓 Dips, 🫒 Dressings, 🧄 Marinades, 🍝 Pasta dishes, 🌿 Pastes, 🥒 Pickles, 🥧 Pies, 🍖 Roasts, 🥗 Salads, 🫗 Sauces, 🥣 Soups, 🧂 Spice mixes, 🥩 Steaks, 🍲 Stews, 🥢 Stir-fries, 🦴 Stocks |
 | Main ingredient | 🐄 Beef, 🐑 Lamb, 🐖 Pork, 🐔 Chicken, 🐟 Fish, 🦐 Seafood, 🥚 Eggs, 🫘 Pulses, 🫛 Tofu, 🥦 Vegetables, 🍎 Fruit, 🍚 Rice, 🍜 Noodles, 🍝 Pasta |
 | Diet | 🥥 Dairy-free, 🌽 Gluten-free, 🫑 Vegetarian, 🌱 Vegan |
 | Allergens | 🥬 Celery, 🌾 Cereals containing gluten, 🦀 Crustaceans, 🥚 Eggs, 🐟 Fish, 🪻 Lupin, 🥛 Milk, 🦪 Molluscs, 🌭 Mustard, 🥜 Peanuts, 🍔 Sesame, 🫛 Soya, 🍷 Sulphites, 🌰 Tree nuts |
@@ -995,6 +1011,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | Maximum Fun | maximumfun.org | MaxFun |
 | McVitie's | mcvities.com | McVities, McVitie |
 | My Greek Dish | mygreekdish.com | MyGreekDish |
+| My Jewish Learning | myjewishlearning.com | The Nosher, MyJewishLearning |
 | National Center for Home Food Preservation | nchfp.uga.edu | NCHFP, National Centre for Home Food Preservation |
 | Nicky's Kitchen Sanctuary | kitchensanctuary.com | Kitchen Sanctuary (on its own), Nickys Kitchen Sanctuary |
 | Nigella Lawson | nigella.com | Nigella (on its own), Nigella's Recipes, Nigella.com |

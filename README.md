@@ -54,6 +54,7 @@ Every recipe is a Markdown file in [`recipes/`](recipes/).
 | 🫙 | [Granny Lea's Rhubarb Chutney](recipes/Granny_leas_rhubarb_chutney.md) | Condiments | Chutneys |
 | 🫕 | [Greek Béchamel Sauce](recipes/Greek_bechamel_sauce.md) | Ingredient | Sauces |
 | 🍆 | [Greek Home-Cooked Moussaka](recipes/Greek_home_cooked_moussaka.md) | Mains | Bakes |
+| 🧆 | [Hummus](recipes/Hummus.md) | Starters, Snacks | Dips |
 | 🍝 | [Midnight Spaghetti](recipes/Midnight_spaghetti.md) | Mains | Pasta dishes |
 | 🥧 | [Pumpkin Pie](recipes/Pumpkin_pie.md) | Desserts | Pies |
 | 🥩 | [Reverse Seared Ribeye with Pan Sauce](recipes/Reverse_seared_ribeye_with_pan_sauce.md) | Mains | Steaks |
