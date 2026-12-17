@@ -401,7 +401,7 @@ Add the prawns and simmer until they turn pink and curl into a loose C, 3–4 mi
 - Never give a vacuum-packed time in the **Fridge** entry. Vacuum packing slows the bacteria that make food look and smell off, but not *Listeria* or non-proteolytic *C. botulinum*, which can both grow in a vacuum-packed bag at fridge temperatures (see the FSA's [vacuum packaging guidance](https://www.gov.uk/government/publications/vacuum-packaging/vacuum-packaging)). Vacuum-packed food can seem fine after it has stopped being safe, so give the same fridge time whether or not it's vacuum packed.
 - Take the time from the closest entry in OutOfAir's [Food Expiration Chart](https://outofair.com/blog/food-expiration-chart-shelf-life-of-your-vacuum-sealed-food), such as "Sauces" for a curry paste. Where it has nothing close, use [Turbovac's shelf life table](https://turbovac.nl/shelf-life-table/). List the source in **Sources**, and use the shortest time if more than one entry fits or the entry gives a range.
 - Leave vacuum packing out where neither source has anything close, where it doesn't make the food keep any longer, and from a **Freezer** entry that says `Not recommended`.
-- Don't include instructions for vacuum packing the food.
+- Don't include instructions for vacuum packing the food in **Storage and make-ahead**. When vacuum packing is part of the method, as in [Blanched Wild Garlic](recipes/Blanched_wild_garlic.md), put it in the step where the cook does it, and give the vacuum-packed time on its own in the **Freezer** entry instead: `Up to 2 years in the vacuum packing bags.`
 
 ### Used in
 

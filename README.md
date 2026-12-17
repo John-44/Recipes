@@ -47,6 +47,7 @@ Every recipe is a Markdown file in [`recipes/`](recipes/).
 | | Recipe | Course | Type |
 | :-: | --- | --- | --- |
 | 🍏 | [Apple and Blackberry Crumble](recipes/Apple_and_blackberry_crumble.md) | Desserts | Crumbles |
+| 🥬 | [Blanched Wild Garlic](recipes/Blanched_wild_garlic.md) | Ingredient | Preserves |
 | 🌶️ | [Chilli con Carne](recipes/Chilli_con_carne.md) | Mains | Stews |
 | 🍖 | [Coca-Cola Ham](recipes/Coca_cola_ham.md) | Mains | Roasts |
 | 🫗 | [Demi-Glace](recipes/Demi_glace.md) | Ingredient | Sauces |
@@ -64,6 +65,7 @@ Every recipe is a Markdown file in [`recipes/`](recipes/).
 | 🌿 | [Thai Yellow Curry Paste](recipes/Thai_yellow_curry_paste.md) | Ingredient | Pastes |
 | 🍤 | [Thai Yellow Prawn Curry](recipes/Thai_yellow_prawn_curry.md) | Mains | Curries |
 | 🍲 | [Viennese Beef Goulash](recipes/Viennese_beef_goulash.md) | Mains | Stews |
+| 🫕 | [Wild Garlic Dip](recipes/Wild_garlic_dip.md) | Starters, Snacks | Dips |
 
 ## How the recipes are written
 

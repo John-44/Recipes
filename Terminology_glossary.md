@@ -104,6 +104,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Seafood | raw king prawns | prawns | shrimp, jumbo prawns | Raw, not cooked. "Shrimp" is right only in Thai fermented shrimp paste and dried shrimp paste. When the amount is their weight after peeling, write "peeled raw king prawns". For prawns bought whole, with their heads and shells on, write "whole head-on prawns", and for prawns with shells but no heads, "shell-on prawns". |
 | Eggs | egg yolks | yolks | | The yolks of hen's eggs, separated from the whites. Give the egg size, as in "3 medium egg yolks". |
 | Eggs | eggs | eggs | | Hen's eggs. Give the size, as in "3 medium eggs". |
+| Cheese | feta | feta | feta cheese, fetta | A salty, crumbly white cheese from Greece, made from sheep's milk or a mix of sheep's and goat's milk, and sold in blocks. Some brands are made with animal rennet, so if it needs to be vegetarian, check that the pack says it's suitable for vegetarians. |
 | Cheese | kefalotyri | kefalotyri | kefalotiri, kefalotyri cheese | A hard, salty Greek cheese for grating, made from sheep's or goat's milk, or both. It isn't vegetarian. Sold in Greek delis and online. |
 | Cheese | Parmesan | Parmesan | parmesan cheese, Parmigiano, Parmigiano Reggiano | An Italian hard cheese for grating, made with calf rennet, so it isn't vegetarian. Packs may call it Parmigiano Reggiano. |
 | Cheese | Pecorino Romano | Pecorino | Romano, pecorino romano | A hard, salty Italian cheese for grating, made from sheep's milk. It isn't vegetarian. A swap for kefalotyri. |
@@ -135,10 +136,13 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Roots | ginger | ginger | root ginger, fresh ginger, ginger root | Means fresh root ginger. Ground ginger would be a separate term. |
 | Herbs | basil leaves | basil leaves | fresh basil, sweet basil | The fresh herb's leaves, picked off the stalks. Not basil leaves and stalks, or Thai basil leaves, which taste more of aniseed. |
 | Herbs | basil leaves and stalks | basil | fresh basil, sweet basil, basil bunch | The whole fresh herb, with its tender stalks chopped in with the leaves, as from a 30 g supermarket pack. Not basil leaves or Thai basil leaves. |
+| Herbs | Blanched Wild Garlic | wild garlic | | The recipe in this repository: wild garlic leaves, blanched and frozen in portions. Link it wherever you name it, as `[Blanched Wild Garlic](Blanched_wild_garlic.md)`. |
+| Herbs | chives | chives | fresh chives | The fresh herb's thin, hollow leaves, as sold in supermarket packs. Not garlic chives, which are flat and taste of garlic, and would need their own term. |
 | Herbs | coriander leaves | coriander leaves | cilantro, fresh coriander, Chinese parsley | The fresh herb. Always add "leaves", so it can't be mistaken for coriander seeds or ground coriander. |
 | Herbs | coriander leaves and stalks | coriander leaves and stalks | fresh coriander, coriander bunch | The whole fresh herb, with its tender stalks chopped in with the leaves, as from a 30 g supermarket pack. Not coriander roots. |
 | Herbs | coriander roots | coriander roots | cilantro roots | The roots of the coriander plant. Always add "roots", so they can't be mistaken for coriander leaves or coriander stalks. |
 | Herbs | coriander stalks | coriander stalks | coriander stems, cilantro stems | The stalks of the coriander plant. Keep "coriander", so they can't be mistaken for lemongrass stalks. |
+| Herbs | dill | dill | dill weed, fresh dill | The fresh herb's feathery fronds, with their thin stalks, as sold in supermarket packs. Give a rough count of sprigs after the weight, as in "1 g dill (about 5 sprigs)". Dried dill and dill seeds would need their own terms. |
 | Herbs | flat-leaf parsley leaves | parsley leaves | flat leaf parsley, Italian parsley, continental parsley | The fresh herb's flat leaves, picked off the stalks. Curly parsley would need its own term. |
 | Herbs | flat-leaf parsley leaves and stalks | parsley leaves and stalks | fresh parsley, parsley bunch | The whole fresh herb, leaves and tender stalks, as from a supermarket pack. Curly parsley would need its own term. |
 | Herbs | flat-leaf parsley stalks | parsley stalks | parsley stems | The stalks of flat-leaf parsley. They stand up to cooking better than the leaves. |
@@ -146,6 +150,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Herbs | lemongrass stalks | lemongrass | lemon grass, lemongrass sticks | Count in stalks: "2 lemongrass stalks". |
 | Herbs | Thai basil leaves | Thai basil | horapa, Asian basil, sweet basil | The leaves of Thai basil, picked off its purple stalks. It tastes like basil, with more aniseed. Sold in Asian supermarkets. Not basil leaves, basil leaves and stalks, or holy basil, which would need its own term. |
 | Herbs | thyme sprigs | thyme sprigs | fresh thyme, thyme stems | Fresh thyme, counted in sprigs, as in "6 thyme sprigs". Not dried thyme. |
+| Herbs | wild garlic leaves | wild garlic | ramsons, bear's garlic, wood garlic | The long, pointed leaves of wild garlic, with their thin stalks, picked in woods in spring. Not lily of the valley, whose leaves look similar but grow 2 or 3 to a stem, and are poisonous. Not ramps, a North American wild leek, or garlic chives. |
 | Fruit | blackberries | blackberries | brambles | Fresh, and sold in 150 g punnets. Say "frozen blackberries" when you mean frozen ones. |
 | Fruit | Bramley apples | apples | Bramleys, Bramley's Seedling | Large, sharp, green cooking apples, which cook down into a soft purée. Bramley is a variety, so it takes a capital B. Eating apples would need their own term. |
 | Fruit | lemon | lemon | | When you squeeze it, keep out the seeds and the bitter white pith, as in "making sure no seeds or pith get into the lemon juice". For its finely grated peel, write "the zest of the lemon", taking just the yellow part. |
@@ -226,6 +231,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Liquids | whipping cream | cream | heavy cream, heavy whipping cream | Cream with at least 35% fat, sold in pots. It's the nearest UK match to US heavy cream. Double cream is richer, and would need its own term. |
 | Liquids | coconut cream | coconut cream | | Thicker and richer than coconut milk, and sold in cartons and cans. Not the thick part from the top of a can of coconut milk, or creamed coconut, which is a hard block. |
 | Liquids | soured cream | soured cream | sour cream | Thick, tangy cream, sold in pots. |
+| Liquids | Greek yogurt | yogurt | Greek yoghurt, strained yogurt | Thick, strained yogurt, made in Greece and sold in pots. Over 4 tbsp, weigh it, as in "100 g Greek yogurt". Yogurt from a Greek brand that's made elsewhere, and Greek-style yogurt, would need their own terms. |
 | Liquids | full-fat coconut milk | coconut milk | full fat coconut milk | The canned kind, not the coconut drinks sold in cartons. Reduced-fat (light) coconut milk won't crack. Coconut cream and creamed coconut are different products. Its thick top layer is "the thick part from the top of the can". |
 | Liquids | evaporated milk | evaporated milk | evap, unsweetened condensed milk | Unsweetened canned milk, with some of its water removed. Not condensed milk, which is sweetened. UK cans usually hold 410 g. |
 | Liquids | milk | milk | | Whole or semi-skimmed cow's milk, as in "1 tbsp milk". Say "whole milk" when it needs to be whole, as in "1 L whole milk". Not evaporated milk, which has some of its water removed. |
@@ -337,17 +343,20 @@ Kit, appliances and storage items the recipes mention, wherever they mention the
 | Utensils | probe thermometer | meat thermometer, food thermometer, digital thermometer, instant-read thermometer | A digital thermometer with a metal probe you push into the food, as in "measure the centre of the filling with a probe thermometer". |
 | Utensils | rolling pin | | |
 | Utensils | rubber mallet | mallet (on its own) | A mallet with a rubber head, sold for DIY. Its soft, flat face crushes biscuits in freezer bags without tearing them. |
+| Utensils | slotted spoon | perforated spoon, draining spoon | A large spoon with holes or slots, for lifting food out of boiling water, as in "Push 1 bunch of the wild garlic under the boiling water with a slotted spoon". |
 | Utensils | spoon | | Its back is handy for pressing food into a pan, as in "with the back of a spoon". |
 | Utensils | tongs | kitchen tongs | For turning meat, and holding it on its edges in a pan. |
 | Utensils | whisk | | A hand whisk, such as a balloon whisk. An electric whisk would need its own term. |
 | Storage | freezer | deep freeze, deep freezer | |
 | Storage | fridge | refrigerator | The verb is "refrigerate". |
+| Storage | vacuum packing machine | vacuum sealer | A machine that sucks the air out of a vacuum packing bag and seals it. The recipes assume a chamber vacuum packer, as the [vacuum packing rules](Recipe_template.md#vacuum-packing) say. |
 | Storage | cupboard | larder, pantry, kitchen cabinet | For keeping unopened jars of chutney, as in "a cool, dark cupboard". |
 | Storage | mason jar | canning jar, preserving jar | A glass jar with a screw-on lid that seals, for keeping preserves such as tamarind paste. Boil it for 10 minutes to sterilise it before filling it with hot food. |
 | Storage | vinegar-proof lids | plastic-coated lids, lacquered lids | Jar lids with a plastic coating on the inside, so the vinegar in chutney can't react with the metal. |
 | Storage | airtight container | sealed container, storage container, Tupperware | |
 | Storage | ice cube tray | ice tray, ice cube mould | For freezing small portions, such as tamarind paste or demi-glace, so you can take out a little at a time. Move the frozen cubes to a freezer bag. |
 | Storage | silicone muffin tin | silicone muffin tray, silicone muffin mould | A flexible muffin tin, for freezing liquids in portions that pop out easily, as in "12-hole silicone muffin tin". |
+| Storage | vacuum packing bag | vacuum bag, vacuum sealer bag | A bag for a vacuum packing machine, as in "Lay each bunch flat in its own vacuum packing bag". |
 | Storage | freezer bag | ziplock bag, zip-lock bag, sandwich bag | |
 | Storage | cling film | clingfilm, plastic wrap, food wrap | |
 | Protective kit | gloves | | Worn when handling fresh turmeric, which stains, and fresh chillies, which can burn your skin and eyes. |
@@ -363,6 +372,7 @@ Every recipe in this repository. When you mention one, write its title exactly, 
 | Title | File | Short name |
 | --- | --- | --- |
 | Apple and Blackberry Crumble | [Apple_and_blackberry_crumble.md](recipes/Apple_and_blackberry_crumble.md) | crumble |
+| Blanched Wild Garlic | [Blanched_wild_garlic.md](recipes/Blanched_wild_garlic.md) | wild garlic |
 | Chilli con Carne | [Chilli_con_carne.md](recipes/Chilli_con_carne.md) | chilli |
 | Coca-Cola Ham | [Coca_cola_ham.md](recipes/Coca_cola_ham.md) | ham |
 | Demi-Glace | [Demi_glace.md](recipes/Demi_glace.md) | demi-glace |
@@ -380,6 +390,7 @@ Every recipe in this repository. When you mention one, write its title exactly, 
 | Thai Yellow Curry Paste | [Thai_yellow_curry_paste.md](recipes/Thai_yellow_curry_paste.md) | paste |
 | Thai Yellow Prawn Curry | [Thai_yellow_prawn_curry.md](recipes/Thai_yellow_prawn_curry.md) | curry |
 | Viennese Beef Goulash | [Viennese_beef_goulash.md](recipes/Viennese_beef_goulash.md) | goulash |
+| Wild Garlic Dip | [Wild_garlic_dip.md](recipes/Wild_garlic_dip.md) | dip |
 
 ### Dishes
 
@@ -459,7 +470,7 @@ How ingredients are prepared, mostly written after the comma in an ingredient li
 | Grating | grated | | |
 | Bruising | crumpled | crumpled up, scrunched | Squeezed in your hand to release the flavour, but left whole: not chopped or torn. For kaffir lime leaves. |
 | Bruising | crushed | pressed | For garlic: pushed through a garlic crusher, as in "crush the garlic into the Dutch oven with the garlic crusher". For biscuits, crush means hitting them into crumbs. |
-| Measuring | crumbled | | Broken into small pieces with your fingers, so a hard block fills a measuring spoon, as in "the same amount of crumbled dried shrimp paste". |
+| Measuring | crumbled | | Broken into small pieces with your fingers, so a hard block fills a measuring spoon, as in "the same amount of crumbled dried shrimp paste". Also for feta, so it blends evenly, as in "100 g feta, crumbled". |
 | Seasoning | plus extra to taste | plus more to taste | For a seasoning you adjust at the end, as in "1½ tbsp fish sauce, plus extra to taste". It ends the line, after any note in brackets. |
 
 ## Cooking terms
@@ -502,7 +513,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Before cooking | separate | | Divide eggs into yolks and whites, as in "separate the eggs, putting the yolks in a small heatproof bowl". Not separate out, which is what the oil does in cracked coconut milk. |
 | Before cooking | soak | steep, rehydrate | As in "Cover with boiling water and soak until soft". |
 | Before cooking | soaking water | soaking liquid | The water something has soaked in. |
-| Before cooking | blanch | | Bring food up to almost a boil in cold water, then drain it and throw away the water, to take away some of its acidity, as in "Blanch the rhubarb". |
+| Before cooking | blanch | | Bring food up to almost a boil in cold water, then drain it and throw away the water, to take away some of its acidity, as in "Blanch the rhubarb". Also dip leaves briefly in boiling water, then cool them in ice water, to help clean them and keep them bright green, as in "Blanch the wild garlic". |
 | Before cooking | strain | sieve (as a verb), pass, filter | Push a mixture, or pour a liquid, through a sieve or chinois, keeping what goes through and leaving the fibres or solids behind, as in "Strain the tamarind through the fine-mesh sieve" or "Strain the stock". |
 | Before cooking | toss | mix, combine | Turn food over in a bowl until it's evenly covered, as in "Toss the prawns in a bowl with the salt and bicarbonate of soda". |
 | Before cooking | salt | degorge | Sprinkle salt over sliced vegetables and leave them, so it draws out their water, as in "Salt the aubergines". Not season, which is for flavour. |
@@ -594,7 +605,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until it's thick and jammy | to a chutney consistency, until jam-like | For chutney: there's no liquid on the surface, and when you drag a spoon across the bottom of the pan, it leaves a clear trail that doesn't fill with liquid. The first time, explain it in brackets. |
 | Doneness | until lightly golden | until pale golden, until light golden | For garlic, pine nuts and aubergines fried in oil: pale gold, well short of brown, as in "until the garlic is soft and the garlic and pine nuts are lightly golden". |
 | Doneness | until only the centre wobbles | until just set, until it jiggles | The test for a baked custard filling, such as in a pumpkin pie: when you gently shake the dish, the edge is set and only the middle still wobbles. |
-| Doneness | until smooth | until combined, until well combined | For a whisked mixture, such as a pie filling, with no lumps or streaks. For a blended paste, use until very smooth. |
+| Doneness | until smooth | until combined, until well combined | For a whisked mixture, such as a pie filling, or a dip blended with a stick blender, with no lumps or streaks. For a blended paste, use until very smooth. |
 | Doneness | until the fat stops smoking | until the smoke dies down, until it's no longer smoking | For hot fat left to cool a little after searing, before something that burns easily goes in, such as tomato purée, as in "wait until the fat stops smoking". |
 | Doneness | until the fruit is bubbling in the centre | until bubbly, bubbling in the middle | For a baked fruit filling under a topping: the juices bubble up in the middle of the dish, not just at the edges. |
 | Doneness | until the glaze is sticky and bubbling | until caramelised, until burnished | For a sugary glaze roasted on meat: thick and tacky, and bubbling all over. |
@@ -609,6 +620,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until a knife goes into them with a little resistance | | The test for cooked Thai aubergines: cooked through, but still slightly crunchy. |
 | Doneness | until a knife slides easily into the potatoes | until fork-tender | The test for cooked potatoes. |
 | Doneness | cool enough to touch | cool enough to handle | For soaking water that started out boiling, as in "Soak until the water is cool enough to touch, at least 20 minutes". |
+| Doneness | until cold | until chilled, until cool | For food cooled in ice water: cold all the way through, as in "leave it until cold, about 1 minute". |
 | Doneness | until crisp | until crispy | For dried chillies left to cool after they've been warmed in a microwave: they snap rather than bend, as in "Leave them to cool until crisp, about 1 minute". |
 | Doneness | until soft | until softened | |
 | Doneness | tender enough to break apart with a spoon | falling apart | The test for slow-cooked beef, as in "until the beef is tender enough to break apart with a spoon". |
@@ -683,6 +695,7 @@ The short notes in brackets near the end of an ingredient line, after any prepar
 | (not fresh) | | For a ground spice that's easy to confuse with its fresh form, as in "¾ tsp ground ginger (not fresh)". |
 | (only if needed, see Step {number}) | (optional), (just in case), (if needed) | For a fallback the cook only needs if something goes wrong, so they still have it to hand, as in "1 tbsp coconut oil (only if needed, see Step 3)". |
 | (optional) | (if you like), (if using) | For something the cook can leave out. In the directions, it also goes after the title of a step the cook can leave out, and after what that step cooked when a later step adds it, as in "add the kidney beans and the mushrooms (optional)". An ingredient that's only used with an optional one doesn't get it: say what it's for after a comma instead, as in "30 g unsalted butter, for the mushrooms". |
+| (thawed) | (defrosted) | For an ingredient that's always frozen, thawed before you start, as in "1 portion Blanched Wild Garlic (thawed)". For one that may not be frozen, use (thawed if frozen). |
 | (thawed if frozen) | (defrosted if frozen) | |
 | (used in Steps {number} and {number}) | (divided), (split), (half now, half later) | For an ingredient added in more than one step, as in "2 tsp tamarind paste (used in Steps 6 and 8)". For three steps, write "(used in Steps 3, 5 and 6)". |
 
@@ -707,6 +720,8 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Prep the apples | Prepare the apples | Peeling, coring and slicing apples, and tossing them in lemon juice so they don't go brown. |
 | Prep the rhubarb | Prepare the rhubarb, Chop the rhubarb | Cutting off any leaves, then washing rhubarb, cutting off the ends and cutting it into chunks. |
 | Blanch the rhubarb | Parboil the rhubarb, Boil the rhubarb | Bringing rhubarb up to almost a boil in water, then draining it and throwing away the water, to take away some of its acidity. |
+| Prep the wild garlic | Prepare the wild garlic, Wash the wild garlic | Picking through wild garlic leaves, washing them and dividing them into bunches. |
+| Blanch the wild garlic | Parboil the wild garlic, Scald the wild garlic | Dipping wild garlic leaves briefly in boiling water, then cooling them in ice water and squeezing out the water. |
 | Salt the aubergines | Sweat the aubergines, Degorge the aubergines | Layering sliced aubergines in a colander with salt, to draw out their water before frying. |
 | Prep the chillies | Prepare the chillies, Deseed the chillies | Getting fresh chillies ready for a paste: splitting them, scraping out the seeds and pith, and chopping them. |
 | Toast and soak the chillies | | |
@@ -719,6 +734,8 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Make the tahini sauce | Blend the tahini, Add the tahini | Blending tahini into garlic and lemon juice, with ice water, until thick and smooth. |
 | Blend the hummus | Combine the hummus, Blitz the hummus | Blending tahini sauce into blended chickpeas, with ice water, until very smooth. |
 | Blend in the olive oil | Add the olive oil, Add the oil | Blending extra virgin olive oil into a dip on the lowest speed, just until it's mixed in, so it doesn't turn bitter. |
+| Blend the herbs | Blitz the herbs, Purée the herbs | Blending herbs on their own in a high-speed blender until very smooth, before the rest of a dip goes in. |
+| Blend the dip | Blitz the dip, Mix the dip | Blending the herbs with the rest of a dip's ingredients with a stick blender until smooth. |
 | Crush the biscuits | Bash the biscuits, Smash the biscuits | Crushing biscuits to fine crumbs in freezer bags, with a rubber mallet. |
 | Mix the dry ingredients | Combine the dry ingredients | |
 | Mix in the butter | Add the butter | Mixing very soft butter into a crumble topping with your fingers. Rubbing cold butter into flour would need its own title. |
@@ -799,6 +816,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Refrigerate the hummus | Chill the hummus, Rest the hummus | Refrigerating blended hummus until it has firmed up enough to hold a swirl. |
 | Sterilise the jars | Sterilize the jars, Prepare the jars | Washing jars and their lids, then boiling the jars for 10 minutes. |
 | Jar the chutney | Pot the chutney, Bottle the chutney, Fill the jars | Ladling hot chutney into sterilised jars and screwing the lids on straight away. |
+| Freeze the wild garlic | Store the wild garlic, Bag the wild garlic | Laying portions of blanched wild garlic flat in vacuum packing bags, vacuum packing them, then labelling and freezing them. |
 | Serve the {dish} | Serve, Plate up | The last step of a dish, as in "Serve the curry". |
 | Use or store | Store the paste | The last step of a component recipe. |
 
@@ -846,7 +864,7 @@ Fixed wording for the **Cupboard**, **Fridge** and **Freezer** entries in **Stor
 | Term | Don't use | Notes |
 | --- | --- | --- |
 | Up to {time} | Keeps for {time}, Will keep for {time} | How long something keeps, as in "Up to 2 days" or "Up to 3 months". |
-| or up to {time} if vacuum packed | or {time} vacuum sealed, ({time} vacuum packed) | How long it keeps vacuum packed, at the end of the first sentence of a **Freezer** entry: "Up to 3 months in a freezer bag, or up to 1 year if vacuum packed." Never use it in a **Fridge** entry. The [vacuum packing rules](Recipe_template.md#vacuum-packing) say why, and where the times come from. |
+| or up to {time} if vacuum packed | or {time} vacuum sealed, ({time} vacuum packed) | How long it keeps vacuum packed, at the end of the first sentence of a **Freezer** entry: "Up to 3 months in a freezer bag, or up to 1 year if vacuum packed." Never use it in a **Fridge** entry. The [vacuum packing rules](Recipe_template.md#vacuum-packing) say why, and where the times come from. When vacuum packing is part of the method, use Up to {time} on its own instead, as in "Up to 2 years in the vacuum packing bags". |
 | Not recommended | Don't freeze, Not suitable for freezing | The **Freezer** entry for food that doesn't freeze well, followed by the reason: "Not recommended. The potatoes go grainy and the prawns turn rubbery." |
 
 ## Shops
@@ -968,12 +986,12 @@ Each tag has an emoji, which goes before it in a recipe, as in `- **Type:** 🍛
 | Group | Tags |
 | --- | --- |
 | Course | 🥐 Breakfasts, 🥟 Starters, 🍽️ Mains, 🥔 Sides, 🍨 Desserts, 🍿 Snacks, 🥤 Drinks, 🥄 Condiments, 🧩 Ingredient |
-| Type | 🥘 Bakes, 🍞 Breads, 🍰 Cakes, 🫙 Chutneys, 🍮 Crumbles, 🍛 Curries, 🫓 Dips, 🫒 Dressings, 🧄 Marinades, 🍝 Pasta dishes, 🌿 Pastes, 🥒 Pickles, 🥧 Pies, 🍖 Roasts, 🥗 Salads, 🫗 Sauces, 🥣 Soups, 🧂 Spice mixes, 🥩 Steaks, 🍲 Stews, 🥢 Stir-fries, 🦴 Stocks |
+| Type | 🥘 Bakes, 🍞 Breads, 🍰 Cakes, 🫙 Chutneys, 🍮 Crumbles, 🍛 Curries, 🫓 Dips, 🫒 Dressings, 🧄 Marinades, 🍝 Pasta dishes, 🌿 Pastes, 🥒 Pickles, 🥧 Pies, 🥫 Preserves, 🍖 Roasts, 🥗 Salads, 🫗 Sauces, 🥣 Soups, 🧂 Spice mixes, 🥩 Steaks, 🍲 Stews, 🥢 Stir-fries, 🦴 Stocks |
 | Main ingredient | 🐄 Beef, 🐑 Lamb, 🐖 Pork, 🐔 Chicken, 🐟 Fish, 🦐 Seafood, 🥚 Eggs, 🫘 Pulses, 🫛 Tofu, 🥦 Vegetables, 🍎 Fruit, 🍚 Rice, 🍜 Noodles, 🍝 Pasta |
 | Diet | 🥥 Dairy-free, 🌽 Gluten-free, 🫑 Vegetarian, 🌱 Vegan |
 | Allergens | 🥬 Celery, 🌾 Cereals containing gluten, 🦀 Crustaceans, 🥚 Eggs, 🐟 Fish, 🪻 Lupin, 🥛 Milk, 🦪 Molluscs, 🌭 Mustard, 🥜 Peanuts, 🍔 Sesame, 🫛 Soya, 🍷 Sulphites, 🌰 Tree nuts |
 
-Prawns and other shellfish are **Seafood**, not **Fish**. Layered dishes baked in a deep dish, such as moussaka, are **Bakes**. Dishes in a pastry case are **Pies**. Fruit or vegetables simmered with vinegar and sugar until thick, then kept in jars, are **Chutneys**, not **Pickles**.
+Prawns and other shellfish are **Seafood**, not **Fish**. Layered dishes baked in a deep dish, such as moussaka, are **Bakes**. Dishes in a pastry case are **Pies**. Fruit or vegetables simmered with vinegar and sugar until thick, then kept in jars, are **Chutneys**, not **Pickles**. Food prepared so it keeps, such as wild garlic blanched and frozen in portions, is **Preserves**, unless a more specific tag fits, such as **Chutneys**.
 
 The **Allergens** tags are the UK's 14 main allergens, as the [Food Standards Agency](https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers/food-allergy-and-intolerance-advice-for-consumers) lists them. **Cereals containing gluten** means wheat, rye, barley and oats. **Soya** is the FSA's "soybeans", and **Sulphites** covers sulphur dioxide too. Prawns are **Crustaceans**, and mussels and oysters are **Molluscs**. Coconut isn't on the list.
 
@@ -1002,6 +1020,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | Food Standards Agency | food.gov.uk | FSA |
 | Foods of England | foodsofengland.info | Foods of England Project, FoodsofEngland |
 | From The Larder | fromthelarder.co.uk | From the Larder, FromTheLarder |
+| German Federal Institute for Risk Assessment | bfr.bund.de | BfR, Bundesinstitut für Risikobewertung |
 | Good Food | bbcgoodfood.com | BBC Good Food |
 | Grantourismo Travels | grantourismotravels.com | Grantourismo (on its own) |
 | Great British Chefs | greatbritishchefs.com | GBC |
@@ -1042,10 +1061,12 @@ The website names at the start of each line in **Sources**, before the colon.
 | The Takeout | thetakeout.com | Takeout (on its own), TheTakeout |
 | TODAY | today.com | Today, TODAY.com |
 | Tom Cannavan's wine-pages.com | wine-pages.com | wine-pages (on its own), Wine Pages |
+| USDA FoodData Central | fdc.nal.usda.gov | FoodData Central (on its own), FDC, USDA (on its own) |
 | Vialii Gardens | vialiigardens.co.uk | Vialii (on its own), Viallii Gardens |
 | Vienna Tourist Board | wien.info | WienTourismus, Wien Tourismus |
 | Waitrose | waitrose.com | Waitrose & Partners |
 | Wikipedia | wikipedia.org | Wiki |
+| Woodland Trust | woodlandtrust.org.uk | The Woodland Trust |
 | YouTube | youtube.com | Youtube, YT |
 
 ---
