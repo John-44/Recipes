@@ -1,6 +1,6 @@
 # 🥬 Blanched Wild Garlic
 
-Wild garlic leaves, blanched in boiling water for 15 seconds, cooled in ice water and frozen in portions, ready for [Wild Garlic Dip](Wild_garlic_dip.md). Blanching helps remove dirt and germs from leaves picked in the wild, and keeps them bright green. Freezing them means you can use wild garlic long after its short spring season.
+Wild garlic leaves, blanched in boiling water for 15–30 seconds, cooled in ice water, then vacuum packed and frozen in portions, ready for [Wild Garlic Dip](Wild_garlic_dip.md). Blanching helps remove dirt and germs from leaves picked in the wild, and keeps them bright green. Freezing them means you can use wild garlic long after its short spring season.
 
 | Prep time | Cook time | Total time | Makes |
 | --- | --- | --- | --- |
@@ -15,7 +15,8 @@ Wild garlic leaves, blanched in boiling water for 15 seconds, cooled in ice wate
 
 ## 🔪 Equipment
 
-- 4 small freezer bags
+- Vacuum packing machine
+- Vacuum packing bags
 
 ## 🥕 Ingredients
 
@@ -30,15 +31,15 @@ Pick through the wild garlic, throwing away any leaves that are yellow or damage
 #### Step 2: Blanch the wild garlic.
 
 - Bring 2 L water to boil in a large saucepan over high heat. Fill a large bowl with 1 L cold water, and add the ice.
-- Push 1 bunch of the wild garlic under the boiling water with a slotted spoon, and blanch it for 15 seconds. Lift it straight into the ice water, and leave it until cold, about 1 minute.
-- Lift it out, squeeze out as much water as you can, and press it into a ball.
+- Push 1 bunch of the wild garlic under the boiling water with a slotted spoon, and blanch it for 15–30 seconds, longer for a milder flavour. Lift it straight into the ice water, and leave it until cold, about 1 minute.
+- Lift it out, and squeeze out as much water as you can.
 - Blanch the other bunches the same way, one at a time, letting the water come back to boil before each one.
 
-> **Tip:** Wild garlic leaves are as delicate as spinach, so 15 seconds is enough. Blanching them for longer dulls their colour and flavour.
+> **Tip:** Wild garlic leaves are as delicate as spinach, so they need only a short time. Blanching them for too long dulls their colour.
 
 #### Step 3: Freeze the wild garlic.
 
-Put each ball in its own freezer bag, press out the air and seal it. Label the bags with the date, and freeze them.
+Lay each bunch flat in its own vacuum packing bag, and vacuum pack it. Label the bags with the date, and freeze them.
 
 ## 📝 Notes and substitutions
 
@@ -46,7 +47,7 @@ Put each ball in its own freezer bag, press out the air and seal it. Label the b
 
 ## 🫙 Storage and make-ahead
 
-- ❄️ **Freezer:** Up to 3 months in the freezer bags, or up to 2 years if vacuum packed. Thaw a portion in the fridge for 24 hours, and use it within 24 hours.
+- ❄️ **Freezer:** Up to 2 years in the vacuum packing bags. Thaw a portion in the fridge for 24 hours, and use it within 24 hours.
 
 ## 🔗 Used in
 
@@ -73,12 +74,12 @@ Wild garlic is native to the UK, where it's common in woods and hedgerows, espec
 ## 📚 Sources
 
 - Larder Love: [Wild Garlic Dip](https://larderlove.com/wild-garlic-dip/). Washing the wild garlic, picking it away from roads, taking only a few leaves from each plant, and the 50 g of wild garlic in each portion, the amount its dip uses.
-- Great British Chefs: [How to Blanch Wild Garlic](https://www.greatbritishchefs.com/how-to-cook/how-to-blanch-wild-garlic). Blanching the leaves for 10–15 seconds, lifting them into iced water with a slotted spoon, and that their delicate leaves need only a short time, which keeps them bright green.
-- National Center for Home Food Preservation: [Blanching Vegetables](https://nchfp.uga.edu/how/freeze/freeze-general-information/blanching-vegetables). That blanching helps remove dirt and germs, how much water to blanch in and how much ice to cool with, letting the water come back to boil, that blanching for too long costs colour and flavour, and getting rid of the water before freezing, as it spoils vegetables in the freezer.
+- Great British Chefs: [How to Blanch Wild Garlic](https://www.greatbritishchefs.com/how-to-cook/how-to-blanch-wild-garlic). Lifting the leaves into iced water with a slotted spoon, and that they're delicate and need only a short time in the water, which keeps them bright green.
+- National Center for Home Food Preservation: [Blanching Vegetables](https://nchfp.uga.edu/how/freeze/freeze-general-information/blanching-vegetables). That blanching helps remove dirt and germs, how much water to blanch in and how much ice to cool with, letting the water come back to boil, that blanching for too long dulls the colour, and getting rid of the water before freezing, as it spoils vegetables in the freezer.
 - Woodland Trust: [Wild garlic (Allium ursinum)](https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/wild-garlic). Telling wild garlic from poisonous lily of the valley by its leaves, that the leaves are at their best before the flowers appear, and that wild garlic is native and common across the UK, for the **Origin**.
 - Woodland Trust: [How to forage wild garlic and make wild garlic pesto](https://www.woodlandtrust.org.uk/blog/wild-garlic-pesto-and-foraging). Rubbing a leaf to check it smells of garlic, and leaving the bulbs in the ground.
 - German Federal Institute for Risk Assessment: [Wild garlic: confusion often leads to poisoning](https://www.bfr.bund.de/en/press-release/wild-garlic-confusion-often-leads-to-poisoning/). That the smell test can fool you once your hands smell of garlic, and leaving any plant you're not sure of.
-- Food Standards Agency: [How to chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). That frozen vegetables are best within 3–4 months, labelling food you freeze, thawing it in the fridge, and using it within 24 hours of thawing.
+- Food Standards Agency: [How to chill, freeze and defrost food safely](https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely). Labelling food you freeze, thawing it in the fridge, and using it within 24 hours of thawing.
 - OutOfAir: [Food Expiration Chart: The Shelf Life of Your Vacuum Sealed Food](https://outofair.com/blog/food-expiration-chart-shelf-life-of-your-vacuum-sealed-food). How long the wild garlic keeps in the freezer when vacuum packed, from its entries for vegetables.
 
 ---

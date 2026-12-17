@@ -229,7 +229,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Liquids | whipping cream | cream | heavy cream, heavy whipping cream | Cream with at least 35% fat, sold in pots. It's the nearest UK match to US heavy cream. Double cream is richer, and would need its own term. |
 | Liquids | coconut cream | coconut cream | | Thicker and richer than coconut milk, and sold in cartons and cans. Not the thick part from the top of a can of coconut milk, or creamed coconut, which is a hard block. |
 | Liquids | soured cream | soured cream | sour cream | Thick, tangy cream, sold in pots. |
-| Liquids | Greek yogurt | yogurt | Greek yoghurt, strained yogurt | Thick, strained yogurt, sold in pots. Over 4 tbsp, weigh it, as in "100 g Greek yogurt". Greek-style yogurt would need its own term. |
+| Liquids | Greek yogurt | yogurt | Greek yoghurt, strained yogurt | Thick, strained yogurt, made in Greece and sold in pots. Over 4 tbsp, weigh it, as in "100 g Greek yogurt". Yogurt from a Greek brand that's made elsewhere, and Greek-style yogurt, would need their own terms. |
 | Liquids | full-fat coconut milk | coconut milk | full fat coconut milk | The canned kind, not the coconut drinks sold in cartons. Reduced-fat (light) coconut milk won't crack. Coconut cream and creamed coconut are different products. Its thick top layer is "the thick part from the top of the can". |
 | Liquids | evaporated milk | evaporated milk | evap, unsweetened condensed milk | Unsweetened canned milk, with some of its water removed. Not condensed milk, which is sweetened. UK cans usually hold 410 g. |
 | Liquids | milk | milk | | Whole or semi-skimmed cow's milk, as in "1 tbsp milk". Say "whole milk" when it needs to be whole, as in "1 L whole milk". Not evaporated milk, which has some of its water removed. |
@@ -342,12 +342,14 @@ Kit, appliances and storage items the recipes mention, wherever they mention the
 | Utensils | whisk | | A hand whisk, such as a balloon whisk. An electric whisk would need its own term. |
 | Storage | freezer | deep freeze, deep freezer | |
 | Storage | fridge | refrigerator | The verb is "refrigerate". |
+| Storage | vacuum packing machine | vacuum sealer | A machine that sucks the air out of a vacuum packing bag and seals it. The recipes assume a chamber vacuum packer, as the [vacuum packing rules](Recipe_template.md#vacuum-packing) say. |
 | Storage | cupboard | larder, pantry, kitchen cabinet | For keeping unopened jars of chutney, as in "a cool, dark cupboard". |
 | Storage | mason jar | canning jar, preserving jar | A glass jar with a screw-on lid that seals, for keeping preserves such as tamarind paste. Boil it for 10 minutes to sterilise it before filling it with hot food. |
 | Storage | vinegar-proof lids | plastic-coated lids, lacquered lids | Jar lids with a plastic coating on the inside, so the vinegar in chutney can't react with the metal. |
 | Storage | airtight container | sealed container, storage container, Tupperware | |
 | Storage | ice cube tray | ice tray, ice cube mould | For freezing small portions, such as tamarind paste or demi-glace, so you can take out a little at a time. Move the frozen cubes to a freezer bag. |
 | Storage | silicone muffin tin | silicone muffin tray, silicone muffin mould | A flexible muffin tin, for freezing liquids in portions that pop out easily, as in "12-hole silicone muffin tin". |
+| Storage | vacuum packing bag | vacuum bag, vacuum sealer bag | A bag for a vacuum packing machine, as in "Lay each bunch flat in its own vacuum packing bag". |
 | Storage | freezer bag | ziplock bag, zip-lock bag, sandwich bag | |
 | Storage | cling film | clingfilm, plastic wrap, food wrap | |
 | Protective kit | gloves | | Worn when handling fresh turmeric, which stains, and fresh chillies, which can burn your skin and eyes. |
@@ -501,7 +503,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Before cooking | separate | | Divide eggs into yolks and whites, as in "separate the eggs, putting the yolks in a small heatproof bowl". Not separate out, which is what the oil does in cracked coconut milk. |
 | Before cooking | soak | steep, rehydrate | As in "Cover with boiling water and soak until soft". |
 | Before cooking | soaking water | soaking liquid | The water something has soaked in. |
-| Before cooking | blanch | | Bring food up to almost a boil in cold water, then drain it and throw away the water, to take away some of its acidity, as in "Blanch the rhubarb". Also dip leaves in boiling water for a few seconds, then cool them in ice water, to help clean them and keep them bright green, as in "Blanch the wild garlic". |
+| Before cooking | blanch | | Bring food up to almost a boil in cold water, then drain it and throw away the water, to take away some of its acidity, as in "Blanch the rhubarb". Also dip leaves briefly in boiling water, then cool them in ice water, to help clean them and keep them bright green, as in "Blanch the wild garlic". |
 | Before cooking | strain | sieve (as a verb), pass, filter | Push a mixture, or pour a liquid, through a sieve or chinois, keeping what goes through and leaving the fibres or solids behind, as in "Strain the tamarind through the fine-mesh sieve" or "Strain the stock". |
 | Before cooking | toss | mix, combine | Turn food over in a bowl until it's evenly covered, as in "Toss the prawns in a bowl with the salt and bicarbonate of soda". |
 | Before cooking | salt | degorge | Sprinkle salt over sliced vegetables and leave them, so it draws out their water, as in "Salt the aubergines". Not season, which is for flavour. |
@@ -706,7 +708,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Prep the rhubarb | Prepare the rhubarb, Chop the rhubarb | Cutting off any leaves, then washing rhubarb, cutting off the ends and cutting it into chunks. |
 | Blanch the rhubarb | Parboil the rhubarb, Boil the rhubarb | Bringing rhubarb up to almost a boil in water, then draining it and throwing away the water, to take away some of its acidity. |
 | Prep the wild garlic | Prepare the wild garlic, Wash the wild garlic | Picking through wild garlic leaves, washing them and dividing them into bunches. |
-| Blanch the wild garlic | Parboil the wild garlic, Scald the wild garlic | Dipping wild garlic leaves in boiling water for a few seconds, then cooling them in ice water and squeezing out the water. |
+| Blanch the wild garlic | Parboil the wild garlic, Scald the wild garlic | Dipping wild garlic leaves briefly in boiling water, then cooling them in ice water and squeezing out the water. |
 | Salt the aubergines | Sweat the aubergines, Degorge the aubergines | Layering sliced aubergines in a colander with salt, to draw out their water before frying. |
 | Prep the chillies | Prepare the chillies, Deseed the chillies | Getting fresh chillies ready for a paste: splitting them, scraping out the seeds and pith, and chopping them. |
 | Toast and soak the chillies | | |
@@ -795,7 +797,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Refrigerate the goulash | Chill the goulash, Rest the goulash | Dividing a cooked stew between containers, flash cooling them in ice water and refrigerating it overnight before it's reheated. |
 | Sterilise the jars | Sterilize the jars, Prepare the jars | Washing jars and their lids, then boiling the jars for 10 minutes. |
 | Jar the chutney | Pot the chutney, Bottle the chutney, Fill the jars | Ladling hot chutney into sterilised jars and screwing the lids on straight away. |
-| Freeze the wild garlic | Store the wild garlic, Bag the wild garlic | Sealing portions of blanched wild garlic in freezer bags, labelling them and freezing them. |
+| Freeze the wild garlic | Store the wild garlic, Bag the wild garlic | Laying portions of blanched wild garlic flat in vacuum packing bags, vacuum packing them, then labelling and freezing them. |
 | Serve the {dish} | Serve, Plate up | The last step of a dish, as in "Serve the curry". |
 | Use or store | Store the paste | The last step of a component recipe. |
 

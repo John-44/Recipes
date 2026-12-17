@@ -14,7 +14,7 @@ A thick, creamy dip of wild garlic, feta and Greek yogurt, with dill, chives and
 ## 🔪 Equipment
 
 - High-speed blender, such as a Blendtec with a Twister jar
-- Stick blender and a tall, narrow jug
+- Stick blender
 
 ## 🥕 Ingredients
 
@@ -29,24 +29,29 @@ A thick, creamy dip of wild garlic, feta and Greek yogurt, with dill, chives and
 
 ## 🍳 Directions
 
-#### Step 1: Blend the herbs.
+#### Step 1: Prep the ingredients.
 
-Put the wild garlic in the Twister jar, with any liquid from its bag, then add the dill and chives. Blend on the highest speed until very smooth, with no pieces of leaf left, and keep turning the lid anticlockwise the whole time it's blending. If it stops moving, add water 1 tsp at a time, just until it moves again.
+Grate the zest of the lemon into a small bowl, just the yellow part, not the bitter white pith.
 
-#### Step 2: Blend the dip.
+#### Step 2: Blend the herbs.
 
-Scrape the herb paste into the tall, narrow jug. Add the feta and yogurt, grate in the zest of the lemon, just the yellow part, not the bitter white pith, and add the pepper. Blend with the stick blender, lifting and moving it around, until smooth and evenly green, with no lumps of feta.
+Put the wild garlic in the Twister jar, then add the dill and chives. Blend on the highest speed until very smooth, with no pieces of leaf left, and keep turning the lid anticlockwise the whole time it's blending. If it stops moving, add water 1 tsp at a time, just until it moves again.
 
-#### Step 3: Taste and adjust.
+#### Step 3: Blend the dip.
+
+Scrape the herb paste into a large bowl. Add the feta and yogurt, then the zest of the lemon and the pepper. Blend with the stick blender, lifting and moving it around, until smooth and evenly green, with no lumps of feta.
+
+#### Step 4: Taste and adjust.
 
 It should taste fresh and garlicky, and salty and tangy from the feta. The feta is already salty, so taste before you add any salt. Adjust it ⅛ tsp at a time: more salt if it tastes flat, and more pepper if it needs more bite.
 
-#### Step 4: Serve the dip.
+#### Step 5: Serve the dip.
 
 Spoon the dip into a bowl, and serve it with crusty bread, crisps or crackers.
 
 ## 📝 Notes and substitutions
 
+- **Greek yogurt:** The quality of the yogurt matters, so use one that's made in Greece, not just one from a Greek brand. Check the pack to see where it was made.
 - **Vegetarian:** Some feta is made with animal rennet, so check that the pack says it's suitable for vegetarians.
 
 ## 🫙 Storage and make-ahead
