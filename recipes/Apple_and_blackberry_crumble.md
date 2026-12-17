@@ -16,6 +16,7 @@ A crumble of sharp Bramley apples and blackberries under a crunchy topping of cr
 
 - 3 large freezer bags, for crushing the digestive biscuits
 - Rubber mallet
+- Citrus squeezer
 - 26 cm metal or glass pie dish, at least 5 cm deep
 - Baking tray
 - Foil
@@ -64,7 +65,7 @@ Put an oven shelf in the middle of the oven, and preheat the oven to 180°C (160
 
 #### Step 4: Squeeze the lemons.
 
-Squeeze the lemons into a large bowl, making sure no seeds or pith get into the lemon juice.
+Squeeze the lemons into a large bowl using a citrus squeezer, making sure no seeds or pith get into the lemon juice.
 
 #### Step 5: Prep the apples.
 
