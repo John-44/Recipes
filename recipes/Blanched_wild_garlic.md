@@ -1,5 +1,7 @@
 # 🥬 Blanched Wild Garlic
 
+![Oil painting of a woman picking wild garlic leaves in a sunlit wood carpeted with wild garlic, with a basket of leaves beside her and a stream beyond](../images/Blanched_wild_garlic.webp)
+
 Wild garlic leaves, blanched in boiling water for 15–30 seconds, cooled in ice water, then vacuum packed and frozen in portions, ready for [Wild Garlic Dip](Wild_garlic_dip.md). Blanching helps remove dirt and germs from leaves picked in the wild, and keeps them bright green. Freezing them means you can use wild garlic long after its short spring season.
 
 | Prep time | Cook time | Total time | Makes |
