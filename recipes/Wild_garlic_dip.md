@@ -13,7 +13,7 @@ A thick, creamy dip of wild garlic, feta and Greek yogurt, with dill, chives and
 
 ## 🔪 Equipment
 
-- High-speed blender, such as a Blendtec with a Twister jar
+- High-speed blender with a small jar, such as a Blendtec Twister jar
 - Stick blender
 
 ## 🥕 Ingredients
@@ -35,7 +35,7 @@ Grate the zest of the lemon into a small bowl, just the yellow part, not the bit
 
 #### Step 2: Blend the herbs.
 
-Put the wild garlic in the Twister jar, then add the dill and chives. Blend on the highest speed until very smooth, with no pieces of leaf left, and keep turning the lid anticlockwise the whole time it's blending. If it stops moving, add water 1 tsp at a time, just until it moves again.
+Put the wild garlic in the small jar, then add the dill and chives. Blend on the highest speed until very smooth, with no pieces of leaf left. If it stops moving, add water 1 tsp at a time, just until it moves again. If you're using a Twister jar, keep turning the lid anticlockwise the whole time it's blending.
 
 #### Step 3: Blend the dip.
 
