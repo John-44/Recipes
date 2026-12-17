@@ -68,7 +68,7 @@ Wild garlic is native to the UK, where it's a popular foraged ingredient in spri
 ## 🏷️ Tags
 
 - **Course:** 🥟 Starters, 🍿 Snacks
-- **Type:** 🫕 Dips
+- **Type:** 🫓 Dips
 - **Main ingredient:** 🥦 Vegetables
 - **Diet:** 🌽 Gluten-free
 - **Allergens:** 🥛 Milk
