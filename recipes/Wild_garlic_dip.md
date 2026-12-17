@@ -1,5 +1,7 @@
 # 🫕 Wild Garlic Dip
 
+![Oil painting of a bowl of wild garlic dip on a wooden table, with torn crusty bread beside it and a woodland path through flowering wild garlic beyond](../images/Wild_garlic_dip.webp)
+
 A thick, creamy dip of wild garlic, feta and Greek yogurt, with dill, chives and lemon zest. It's salty and tangy from the feta, and fresh and garlicky from the wild garlic, which is blanched and frozen in spring, so you can make the dip long after the season ends. Blending the herbs on their own first makes them very smooth, so the dip is evenly green. Serve it with crusty bread, crisps or crackers.
 
 | Start ahead | Prep time | Cook time | Total time | Servings |
