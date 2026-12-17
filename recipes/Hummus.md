@@ -1,5 +1,7 @@
 # 🧆 Hummus
 
+![Oil painting of a plate of hummus swirled with olive oil and topped with chickpeas, beside a basket of pitta bread, on a table overlooking olive groves and a walled hilltop city](../images/Hummus.webp)
+
 A smooth, creamy dip of chickpeas blended with plenty of tahini, lemon juice and garlic. Its full name in Arabic is *hummus bi tahina*, chickpeas with tahini. This recipe makes a super-smooth, restaurant-style hummus that's extra light and fluffy. It uses canned chickpeas, and gets there by peeling them, mellowing the garlic in the lemon juice, and blending the chickpeas and the tahini sauce separately before blending them together. Serve it as a dip with warm pitta bread.
 
 | Prep time | Cook time | Total time | Servings |
