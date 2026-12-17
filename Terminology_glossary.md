@@ -864,7 +864,7 @@ Fixed wording for the **Cupboard**, **Fridge** and **Freezer** entries in **Stor
 | Term | Don't use | Notes |
 | --- | --- | --- |
 | Up to {time} | Keeps for {time}, Will keep for {time} | How long something keeps, as in "Up to 2 days" or "Up to 3 months". |
-| or up to {time} if vacuum packed | or {time} vacuum sealed, ({time} vacuum packed) | How long it keeps vacuum packed, at the end of the first sentence of a **Freezer** entry: "Up to 3 months in a freezer bag, or up to 1 year if vacuum packed." Never use it in a **Fridge** entry. The [vacuum packing rules](Recipe_template.md#vacuum-packing) say why, and where the times come from. |
+| or up to {time} if vacuum packed | or {time} vacuum sealed, ({time} vacuum packed) | How long it keeps vacuum packed, at the end of the first sentence of a **Freezer** entry: "Up to 3 months in a freezer bag, or up to 1 year if vacuum packed." Never use it in a **Fridge** entry. The [vacuum packing rules](Recipe_template.md#vacuum-packing) say why, and where the times come from. When vacuum packing is part of the method, use Up to {time} on its own instead, as in "Up to 2 years in the vacuum packing bags". |
 | Not recommended | Don't freeze, Not suitable for freezing | The **Freezer** entry for food that doesn't freeze well, followed by the reason: "Not recommended. The potatoes go grainy and the prawns turn rubbery." |
 
 ## Shops
