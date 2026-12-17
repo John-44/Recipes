@@ -242,7 +242,8 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Dried fruit | raisins | raisins | | Dark, dried grapes. Not sultanas, which are golden, and would need their own term. |
 | Nuts | chopped hazelnuts | hazelnuts | hazelnut pieces | Sold ready-chopped and usually roasted, in 100 g packs. |
 | Nuts | pine nuts | pine nuts | pine kernels, pignoli, pinoli | Small, soft seeds from pine cones, sold as nuts. Packs may call them pine kernels. |
-| Seeds | tahini | tahini | tahina, tehina, tahini paste, sesame paste | A paste of ground sesame seeds, sold in jars. It ranges from light beige to dark brown, and the darker it is, the more bitter it tastes. The oil separates out in the jar, so stir it before measuring. Not tahini sauce, which is made from it. |
+| Seeds | tahini | tahini | tahina, tehina, tahini paste, sesame paste | A paste of ground sesame seeds, sold in jars. It ranges from light beige to dark brown, and the darker it is, the more bitter it tastes. The oil separates out in the jar, so stir it before measuring. Not whole sesame seed tahini, which is darker, or tahini sauce, which is made from it. |
+| Seeds | whole sesame seed tahini | whole sesame seed tahini | wholemeal tahini, whole tahini, dark tahini | Tahini made from whole sesame seeds, darker and bigger in flavour than tahini. Ottolenghi prefers it for sweet dishes, and light tahini for savoury sauces. Not tahini. |
 | Pulses | chickpeas | chickpeas | chick peas, garbanzo beans, garbanzos | Canned and already cooked, and sold in 400 g cans, as in "2 cans (400 g each) chickpeas, drained and rinsed". Their tough skins make hummus grainy, so peel them for it. Dried ones would need their own term. |
 | Pulses | red kidney beans | kidney beans | red beans | Canned and already cooked, and sold in 400 g cans, as in "4 cans (400 g each) red kidney beans, drained and rinsed". Dried ones would need their own term. |
 | Grains | basmati rice | rice | basmati (on its own) | Long-grain rice, weighed before cooking, as in "600 g basmati rice". |
@@ -323,6 +324,7 @@ Kit, appliances and storage items the recipes mention, wherever they mention the
 | Appliances | microwave | microwave oven | Use it on high power, as in "microwave on high power 15 seconds at a time". |
 | Appliances | sous-vide machine | sous vide machine, immersion circulator | Cooks food sealed in a bag, in a water bath held at an exact temperature. |
 | Utensils | box grater | four-sided grater | A grater with four sides, each with different holes. Use the coarse holes for tomatoes and the fine holes for hard cheese, as in "Grate the cut side of each half on the coarse holes of the box grater". |
+| Utensils | citrus squeezer | lemon squeezer, citrus juicer, citrus press, juicer (on its own) | A hand tool for squeezing the juice out of lemons and limes, as in "Squeeze the lemons using a citrus squeezer". |
 | Utensils | cloth | dishcloth, J-cloth | A clean kitchen cloth. "A damp cloth" has been wetted and wrung out, as for wiping dust off dried chillies. |
 | Utensils | garlic crusher | garlic press | Squeezes peeled garlic cloves through small holes, crushing them, as in "crush the garlic into the Dutch oven with the garlic crusher". |
 | Utensils | jam funnel | canning funnel, preserving funnel, wide-mouth funnel | A funnel with a wide neck that sits in the top of a jar, so you can ladle in hot chutney without spilling it on the rim. |
@@ -509,6 +511,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Blending and grinding | blend | blitz, process | Wet ingredients, to a paste, with a high-speed blender or stick blender. |
 | Blending and grinding | grind | blitz, pulverise | Dry ingredients, such as toasted spices, to a powder, as in "grind to a fine powder". |
 | Blending and grinding | on the highest speed | on high, at full speed, on full power | For a high-speed blender, as in "Blend on the highest speed for 30 seconds". |
+| Blending and grinding | on the lowest speed | on low, at low speed, at the slowest speed | For a high-speed blender, when something should only be lightly blended, such as extra virgin olive oil, as in "blend on the lowest speed just until it's mixed in". |
 | Blending and grinding | scrape down the sides | | While blending, as in "then stop and scrape down the sides". |
 | Blending and grinding | turn the lid anticlockwise | twist the lid, turn the lid counter-clockwise | For a Blendtec Twister jar, whose lid scrapes the sides as it turns, as in "keep turning the lid anticlockwise the whole time it's blending". |
 | Blending and grinding | crush | bash, smash | Break dry food into crumbs by hitting it, as in "hit them repeatedly with the rubber mallet until the biscuits are fine crumbs". |
@@ -712,9 +715,10 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Blend the paste | Blitz the paste, Process the paste | |
 | Blend in the spices | Add the spices, Add the ground spices | Adding ground spices to a paste you've just blended, and blending again. |
 | Blend the garlic and lemon juice | Blend the garlic, Mellow the garlic | Blending garlic with lemon juice and salt, then leaving it for 10 minutes so the lemon juice mellows the garlic. |
-| Blend the chickpeas | Blitz the chickpeas, Purée the chickpeas | Blending chickpeas on their own until they're a fine, fluffy paste, then blending in oil. |
+| Blend the chickpeas | Blitz the chickpeas, Purée the chickpeas | Blending chickpeas on their own until they're a fine, fluffy paste. |
 | Make the tahini sauce | Blend the tahini, Add the tahini | Blending tahini into garlic and lemon juice, with ice water, until thick and smooth. |
 | Blend the hummus | Combine the hummus, Blitz the hummus | Blending tahini sauce into blended chickpeas, with ice water, until very smooth. |
+| Blend in the olive oil | Add the olive oil, Add the oil | Blending extra virgin olive oil into a dip on the lowest speed, just until it's mixed in, so it doesn't turn bitter. |
 | Crush the biscuits | Bash the biscuits, Smash the biscuits | Crushing biscuits to fine crumbs in freezer bags, with a rubber mallet. |
 | Mix the dry ingredients | Combine the dry ingredients | |
 | Mix in the butter | Add the butter | Mixing very soft butter into a crumble topping with your fingers. Rubbing cold butter into flour would need its own title. |
@@ -857,6 +861,7 @@ Where to buy ingredients, as named in **Notes and substitutions**.
 | butchers | butcher's shops, butcher shops | For meat and bones, as in "Ask a butcher for the beef bones". |
 | Greek delis | Greek shops, Greek grocers | For Greek ingredients, such as kefalotyri, as in "Buy kefalotyri from a Greek deli or online". |
 | Indian grocers | Indian shops, Indian supermarkets | For Indian ingredients, such as Kashmiri chillies. |
+| Ottolenghi | Ottolenghi shop | Ottolenghi's online shop, which sells other brands as well as its own, as in "Al Arz tahini, sold by Ottolenghi". |
 | supermarkets | grocery stores | Mainstream UK supermarkets, as in "sold in larger supermarkets and online". |
 | Waitrose | Waitrose & Partners | A UK supermarket, as in "sold at Waitrose". |
 | online | on the internet | As in "in Asian supermarkets or online". |
@@ -869,6 +874,7 @@ Brands named in **Equipment** and **Notes and substitutions**. Write each one as
 
 | Brand | Don't use | Notes |
 | --- | --- | --- |
+| Al Arz | Al-Arz, AlArz, Alarz | A brand of tahini, sold by Ottolenghi. Its ordinary tahini is light, and its whole sesame seed tahini is darker. |
 | Aroy-D | Aroy D, AroyD | A Thai brand. Its coconut milk contains an emulsifier. |
 | Biona Organic | Biona (on its own) | A UK brand of organic food. Its coconut milk has no emulsifiers or stabilisers. |
 | Blendtec | BlendTec, Blend-Tec | A US brand of high-speed blenders. Write its small jar for thick mixtures, which has a lid you turn to scrape the sides, as "Twister jar". |
@@ -1015,6 +1021,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | National Center for Home Food Preservation | nchfp.uga.edu | NCHFP, National Centre for Home Food Preservation |
 | Nicky's Kitchen Sanctuary | kitchensanctuary.com | Kitchen Sanctuary (on its own), Nickys Kitchen Sanctuary |
 | Nigella Lawson | nigella.com | Nigella (on its own), Nigella's Recipes, Nigella.com |
+| Ottolenghi | ottolenghi.co.uk | Ottolenghi Shop, Ottolenghi.co.uk |
 | OutOfAir | outofair.com | Out of Air, Outofair |
 | Preppy Kitchen | preppykitchen.com | PreppyKitchen |
 | Radio Niederösterreich | noe.orf.at | Radio NÖ, ORF (on its own) |
