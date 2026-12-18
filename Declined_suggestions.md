@@ -48,6 +48,11 @@ Suggestions for this repository that have been considered and turned down. Read 
 - Stirring the parsley leaves in at the end of Step 3, as Elevated Greek Moussaka does. The family recipe adds them with the tomatoes.
 - Tossing the kefalotyri and breadcrumbs in the melted butter before sprinkling them on, as Elevated Greek Moussaka does. The family recipe sprinkles them on, then pours the butter over.
 
+## Hummus
+
+- Cutting the **Origin** from 3 sentences to 2, the most the template allows, by dropping the first, and crediting Wikipedia for the places that claim hummus and the 13th-century cookbook from Aleppo as well.
+- Crediting Blendtec's Twister Jar page for turning the lid anticlockwise, as Thai Yellow Curry Paste and Wild Garlic Dip do.
+
 ## Midnight Spaghetti
 
 - Rewording the description to mention the herbs, to say what the smoked garlic and pine nuts add rather than "umami", and to avoid "at night during an evening".

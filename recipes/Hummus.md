@@ -6,14 +6,16 @@ A smooth, creamy dip of chickpeas blended with plenty of tahini, lemon juice and
 
 | Prep time | Cook time | Total time | Servings |
 | --- | --- | --- | --- |
-| 35 min | None | 1 hr 20 min | 6–8 |
+| 20 min | 3 min | 1 hr 5 min | 6–8 |
 
 ## 📌 Before you start
 
 - Buy Al Arz tahini if you can, or another light-coloured one (see **Tahini**).
+- Make or buy about 100 g of ice for the ice water in Step 1.
 
 ## 🔪 Equipment
 
+- Microwave
 - Citrus squeezer
 - High-speed blender with a small jar, such as a Blendtec Twister jar, and a full-size jar
 
@@ -22,6 +24,7 @@ A smooth, creamy dip of chickpeas blended with plenty of tahini, lemon juice and
 #### For the hummus
 
 - 2 cans (400 g each) chickpeas, drained and rinsed (used in Steps 3 and 9)
+- 1 tbsp bicarbonate of soda
 - 4 garlic cloves, peeled
 - 80 ml lemon juice (about 2 lemons), plus extra to taste
 - 1 tsp fine sea salt, plus extra to taste
@@ -36,11 +39,11 @@ A smooth, creamy dip of chickpeas blended with plenty of tahini, lemon juice and
 
 #### Step 1: Prep the ingredients.
 
-Peel the chickpeas by pinching each one between your thumb and finger, so it slips out of its skin. Throw away the skins, and keep 12 of the best-looking peeled chickpeas aside for Step 9.
+Toss the chickpeas with the bicarbonate of soda in a heatproof bowl, and microwave on high power until they're hot, 2–3 minutes. Tip them into a large bowl of cold water and rub them firmly between your hands, so the skins come off and float to the top. Pour off the water and skins, and repeat with fresh cold water 3 or 4 times, until no more skins come off. Pinch off any skins that are left, drain the chickpeas, and keep 12 of the best-looking ones aside for Step 9.
 
-Squeeze the lemons using a citrus squeezer, making sure no seeds or pith get into the lemon juice, and measure 80 ml. Put a handful of ice cubes in a jug of cold water, for the ice water.
+Squeeze the lemons using a citrus squeezer, making sure no seeds or pith get into the lemon juice, and measure 80 ml. Put the ice in a jug of cold water, for the ice water.
 
-> **Tip:** The tough skins are what make hummus from canned chickpeas grainy. Peeling them is slow, but it gives a far creamier hummus.
+> **Tip:** The tough skins are what make hummus from canned chickpeas grainy. The bicarbonate of soda loosens them, so most come off in the water at once. Rinsing it all away matters, as any left behind tastes soapy.
 
 #### Step 2: Blend the garlic and lemon juice.
 
@@ -84,7 +87,7 @@ Scrape the hummus into an airtight container and refrigerate until it's cool and
 
 Stir the hummus well, to knock out the air bubbles from blending. Spoon it onto a large plate and smooth it into a round with the back of a spoon, turning the plate as you go. Then press the tip of the spoon into the middle and turn the plate as you sweep the spoon outwards, to make a swirl with a raised edge.
 
-Pour the extra virgin olive oil into the swirl and scatter the chickpeas you kept aside on top.
+Pour the extra virgin olive oil into the swirl and scatter the chickpeas you kept aside on top. Serve it with warm pitta bread.
 
 ## 📝 Notes and substitutions
 
@@ -115,7 +118,7 @@ Chickpeas, sesame, lemon and garlic have been eaten together in the Levant and E
 
 ## 📚 Sources
 
-- America's Test Kitchen: [For Creamier Hummus, Skin Your Chickpeas](https://www.americastestkitchen.com/how-tos/6634-for-creamier-hummus-skin-your-chickpeas). Peeling the chickpeas, because their tough skins stop the hummus being creamy.
+- America's Test Kitchen: [For Creamier Hummus, Skin Your Chickpeas](https://www.americastestkitchen.com/how-tos/6634-for-creamier-hummus-skin-your-chickpeas). Peeling the chickpeas, because their tough skins stop the hummus being creamy, and loosening the skins by microwaving the chickpeas with bicarbonate of soda, then washing them off in changes of cold water.
 - America's Test Kitchen: [Testing Olive Oil's Bitter End](https://www.americastestkitchen.com/how-tos/5475-testing-olive-oils-bitter-end). Blending making extra virgin olive oil taste bitter, for the tip in Step 6.
 - My Jewish Learning: [Michael Solomonov's Hummus Recipe](https://www.myjewishlearning.com/the-nosher/michael-solomonovs-hummus-recipe/). Blending the garlic with the lemon juice and salt and leaving it for 10 minutes to mellow, then adding the tahini and ice water, which loosens the tahini when it tightens.
 - Ottolenghi: [Tahini, Al Arz](https://ottolenghi.co.uk/products/tahini). The tahini, for the **Tahini** note.
