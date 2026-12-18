@@ -118,6 +118,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Vegetables | chestnut mushrooms | mushrooms | brown mushrooms, cremini mushrooms | Brown mushrooms, firmer and fuller-flavoured than white ones. Not shiitake mushrooms. |
 | Vegetables | finely chopped tomatoes | tomatoes | | Canned tomatoes chopped into small pieces, sold in 400 g cans, as in "3 cans (400 g each) finely chopped tomatoes". Not fresh tomatoes. Ordinary chopped tomatoes are chunkier, and would need their own term. |
 | Vegetables | mangetout | mangetout | snow peas, mange tout | Flat, crisp pea pods, eaten whole. Not sugar snap peas, which are rounder and would need their own term. |
+| Vegetables | Maris Piper or other floury potatoes | potatoes | starchy potatoes, roasting potatoes | Floury potatoes turn soft and fluffy inside when cooked. Maris Piper is a variety, so it takes capitals, as does King Edward, another floury variety. Not Charlotte or other waxy potatoes, which hold their shape. |
 | Vegetables | pumpkin purée | pumpkin | pumpkin puree, canned pumpkin, puréed pumpkin | Canned and unsweetened, and sold in 425 g cans. Not pumpkin pie mix, which is already sweetened and spiced. |
 | Vegetables | shiitake mushrooms | mushrooms | shitake mushrooms | Fresh, not dried. Their stalks are tough, so remove them, as in "300 g shiitake mushrooms, stalks removed". |
 | Vegetables | spinach leaves | spinach | | Fresh, as sold in bags, baby or full-size. A swap for Thai basil leaves where they only add colour, as in green curry paste. Frozen spinach would need its own term. |
@@ -148,6 +149,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Herbs | flat-leaf parsley stalks | parsley stalks | parsley stems | The stalks of flat-leaf parsley. They stand up to cooking better than the leaves. |
 | Herbs | kaffir lime leaves | lime leaves | makrut lime leaves, kafir lime leaves, bai makrut | Sold fresh, frozen or dried. Say "dried" when you mean dried ones. Some packs are labelled "makrut lime leaves": use that name only to describe a label, in quotes. |
 | Herbs | lemongrass stalks | lemongrass | lemon grass, lemongrass sticks | Count in stalks: "2 lemongrass stalks". |
+| Herbs | rosemary sprigs | rosemary | fresh rosemary, rosemary stems | Fresh rosemary, counted in sprigs, as in "4 rosemary sprigs". Dried rosemary would need its own term. |
 | Herbs | Thai basil leaves | Thai basil | horapa, Asian basil, sweet basil | The leaves of Thai basil, picked off its purple stalks. It tastes like basil, with more aniseed. Sold in Asian supermarkets. Not basil leaves, basil leaves and stalks, or holy basil, which would need its own term. |
 | Herbs | thyme sprigs | thyme sprigs | fresh thyme, thyme stems | Fresh thyme, counted in sprigs, as in "6 thyme sprigs". Not dried thyme. |
 | Herbs | wild garlic leaves | wild garlic | ramsons, bear's garlic, wood garlic | The long, pointed leaves of wild garlic, with their thin stalks, picked in woods in spring. Not lily of the valley, whose leaves look similar but grow 2 or 3 to a stem, and are poisonous. Not ramps, a North American wild leek, or garlic chives. |
@@ -203,6 +205,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Seasonings | fish sauce | fish sauce | nam pla, Thai fish sauce | Not vegetarian. |
 | Seasonings | MSG | MSG | monosodium glutamate, umami seasoning | A seasoning that adds savoury depth. Packs may call it umami seasoning or E621. |
 | Seasonings | prik nam pla | prik nam pla | nam pla prik, phrik nam pla, chilli fish sauce | A Thai table condiment of sliced bird's eye chillies in fish sauce, for each person to add heat and salt. Not vegetarian. |
+| Seasonings | sea salt flakes | salt flakes | flaky sea salt, flaked sea salt | Flakes of sea salt, for scattering over food just before serving, where they add crunch. Not fine sea salt, coarse sea salt or smoked sea salt flakes. |
 | Seasonings | smoked sea salt flakes | smoked sea salt flakes | smoked salt | Sea salt flakes smoked over wood, which gives them a smoky flavour. Not fine sea salt or coarse sea salt. |
 | Seasonings | soy sauce | soy sauce | soya sauce, shoyu | Ordinary soy sauce, which is brewed with wheat, so it isn't gluten-free. Dark soy sauce and tamari would need their own terms. |
 | Seasonings | Thai fermented shrimp paste | shrimp paste | Thai prawn paste | "Shrimp" is right here, and in dried shrimp paste, even though the recipes say "prawns" everywhere else. In the ingredient list, follow the term with its Thai names in brackets, as in "Thai fermented shrimp paste (*kapi* or *gapi*)". Softer than dried shrimp paste, and sold in tubs. Not vegetarian. |
@@ -221,8 +224,10 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Seasonings | light brown soft sugar | brown sugar | light soft brown sugar, soft light brown sugar | Moist, fine brown sugar, sold under this name in UK supermarkets. Dark brown soft sugar and light muscovado sugar would need their own terms. |
 | Seasonings | palm sugar | palm sugar | | Usually sold in hard blocks, so it's measured after grating, as in "2 tbsp grated palm sugar". |
 | Oils and fats | coconut oil | oil | coconut fat | Solid when cool, and melts as soon as it's heated. Not creamed coconut, which is made from the whole flesh. Keep "coconut oil" when the recipe also talks about the oil that separates out of coconut milk. |
+| Oils and fats | duck fat | fat | | Fat rendered from ducks, sold in jars. A swap for goose fat that works just as well. It isn't vegetarian. |
 | Oils and fats | extra virgin olive oil | oil | extra-virgin olive oil, EVOO | The top grade of olive oil, unrefined and full of flavour. Virgin olive oil is a lower grade, and oil sold as just "olive oil" is mostly refined. |
 | Oils and fats | ghee | ghee | desi ghee, butter ghee | Butter with the water and milk solids removed, so it can take the high heat of searing without burning. |
+| Oils and fats | goose fat | fat | goose grease | Fat rendered from geese, sold in jars in supermarkets, especially around Christmas. Duck fat works just as well. It isn't vegetarian. |
 | Oils and fats | olive oil | oil | pure olive oil, light olive oil | Oil sold as just "olive oil": mostly refined, with a milder flavour than extra virgin olive oil, so it's good for frying. |
 | Oils and fats | unsalted butter | butter | sweet butter | Salted butter would need its own term. |
 | Oils and fats | vegetable oil | oil | neutral oil, cooking oil | A neutral-tasting oil, usually rapeseed, sold as vegetable oil. |
@@ -256,6 +261,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Grains | jasmine rice | rice | Thai fragrant rice, Thai jasmine rice, fragrant rice | |
 | Flours and starches | cornflour | cornflour | cornstarch, corn starch, maize starch | A fine white starch that thickens liquids and helps them set. Not cornmeal or polenta. |
 | Flours and starches | plain flour | flour | all-purpose flour, AP flour | Wheat flour with no raising agent, as in "1 tbsp plain flour, for dusting". Self-raising flour would need its own term. |
+| Flours and starches | semolina | semolina | durum wheat semolina | Coarse grains of durum wheat, sold in bags in supermarkets. Packs may call it durum wheat semolina. It contains wheat, so it isn't gluten-free. Not cornmeal or polenta. |
 | Bread | dried breadcrumbs | breadcrumbs | dry breadcrumbs, bread crumbs | Fine, plain breadcrumbs made from dried bread, sold in tubs and bags. Weigh them, as in "120 g dried breadcrumbs". Not panko, which is coarser. |
 | Bread | pitta bread | pitta | pita bread, pita | Flat, oval bread that opens into a pocket, sold in packs. Warm it before serving. |
 | Pastry | all-butter shortcrust pastry | pastry | all butter shortcrust pastry, pie dough | Ready-made shortcrust pastry made with butter rather than vegetable fat, sold chilled or frozen. |
@@ -384,6 +390,7 @@ Every recipe in this repository. When you mention one, write its title exactly, 
 | Midnight Spaghetti | [Midnight_spaghetti.md](recipes/Midnight_spaghetti.md) | spaghetti |
 | Pumpkin Pie | [Pumpkin_pie.md](recipes/Pumpkin_pie.md) | pie |
 | Reverse Seared Ribeye with Pan Sauce | [Reverse_seared_ribeye_with_pan_sauce.md](recipes/Reverse_seared_ribeye_with_pan_sauce.md) | steak |
+| Roast Potatoes | [Roast_potatoes.md](recipes/Roast_potatoes.md) | potatoes |
 | Tamarind Paste | [Tamarind_paste.md](recipes/Tamarind_paste.md) | paste |
 | Thai Green Chicken Curry | [Thai_green_chicken_curry.md](recipes/Thai_green_chicken_curry.md) | curry |
 | Thai Green Curry Paste | [Thai_green_curry_paste.md](recipes/Thai_green_curry_paste.md) | paste |
@@ -407,6 +414,8 @@ Dishes the recipes mention, from any cuisine, with their English names and their
 | Austrian | Viennese goulash | *Wiener Saftgulasch* | Saftgulasch (on its own), Wiener Gulasch | Beef slow cooked with as much onion as beef, in a thick paprika sauce. This repository's recipe is Viennese Beef Goulash. |
 | British | chutney | | | Fruit or vegetables simmered with vinegar, sugar and spices until thick, then kept in jars. It comes from the Indian subcontinent. This repository's recipe is Granny Lea's Rhubarb Chutney. |
 | British | jacket potatoes | | baked potatoes, jacket spuds | Potatoes baked whole in their skins until soft inside, then split open to serve. |
+| British | roast potatoes | | roasties, roasted potatoes, roast spuds | Potatoes roasted in hot fat until they're crisp outside and fluffy inside, usually after parboiling. This repository's recipe is Roast Potatoes. |
+| British | Sunday roast | | Sunday lunch, Sunday dinner, roast dinner | Roast meat served with roast potatoes, vegetables and gravy, traditionally eaten on Sundays. Sunday is a name, so it takes a capital S. |
 | French | béchamel sauce | | bechamel sauce, white sauce | A sauce of milk thickened with butter and flour. Once it's clear which sauce you mean, "béchamel" is enough. This repository's recipe, Greek Béchamel Sauce, enriches it with egg yolks and kefalotyri. |
 | German | | *Spätzle* | spaetzle, Spaetzle | Small, soft egg noodles, served as a side, as with Viennese goulash. |
 | Greek | moussaka | *mousakás* | mousaka, moussakas | Layers of fried aubergines and a meat sauce made with mince, topped with béchamel and baked. This repository's recipes are Greek Home-Cooked Moussaka and Elevated Greek Moussaka. |
@@ -454,6 +463,7 @@ How ingredients are prepared, mostly written after the comma in an ingredient li
 | Trimming | cored | | With the core and seeds cut out. For apples, cut them into quarters, then cut the core out of each quarter. |
 | Trimming | top half and tough outer layers removed | white part only, trimmed | For lemongrass. |
 | Trimming | meat cut off the bone | boned, deboned | For meat bought on the bone, as in "1 Thor's hammer beef shin (about 3 kg), meat cut off the bone". |
+| Peeling | unpeeled | skin on, skin-on | With the skin left on, as for garlic cloves roasted whole, as in "3 garlic cloves, unpeeled and bruised". |
 | Peeling | peeled | shelled | For prawns too, as in "400 g peeled raw king prawns". |
 | Chopping | finely chopped | minced | Chopped into very small pieces. In the UK, "minced" means put through a mincer. |
 | Chopping | roughly chopped | coarsely chopped | |
@@ -469,6 +479,7 @@ How ingredients are prepared, mostly written after the comma in an ingredient li
 | Grating | finely grated | microplaned | Grated on the fine holes of a grater, as in "Finely grate the Parmesan". |
 | Grating | grated | | |
 | Bruising | crumpled | crumpled up, scrunched | Squeezed in your hand to release the flavour, but left whole: not chopped or torn. For kaffir lime leaves. |
+| Bruising | bruised | smashed, lightly crushed | Pressed with the flat of a knife until the skin splits, but left whole, to release the flavour. For garlic cloves roasted whole, as in "3 garlic cloves, unpeeled and bruised". Not crushed, which is pushed through a garlic crusher. |
 | Bruising | crushed | pressed | For garlic: pushed through a garlic crusher, as in "crush the garlic into the Dutch oven with the garlic crusher". For biscuits, crush means hitting them into crumbs. |
 | Measuring | crumbled | | Broken into small pieces with your fingers, so a hard block fills a measuring spoon, as in "the same amount of crumbled dried shrimp paste". Also for feta, so it blends evenly, as in "100 g feta, crumbled". |
 | Seasoning | plus extra to taste | plus more to taste | For a seasoning you adjust at the end, as in "1½ tbsp fish sauce, plus extra to taste". It ends the line, after any note in brackets. |
@@ -514,10 +525,13 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Before cooking | soak | steep, rehydrate | As in "Cover with boiling water and soak until soft". |
 | Before cooking | soaking water | soaking liquid | The water something has soaked in. |
 | Before cooking | blanch | | Bring food up to almost a boil in cold water, then drain it and throw away the water, to take away some of its acidity, as in "Blanch the rhubarb". Also dip leaves briefly in boiling water, then cool them in ice water, to help clean them and keep them bright green, as in "Blanch the wild garlic". |
+| Before cooking | parboil | half-boil, part-boil, par-boil | Boil food until it's soft at the edges but still firm in the middle, so it can finish cooking another way, as in "Parboil the potatoes". |
 | Before cooking | strain | sieve (as a verb), pass, filter | Push a mixture, or pour a liquid, through a sieve or chinois, keeping what goes through and leaving the fibres or solids behind, as in "Strain the tamarind through the fine-mesh sieve" or "Strain the stock". |
 | Before cooking | toss | mix, combine | Turn food over in a bowl until it's evenly covered, as in "Toss the prawns in a bowl with the salt and bicarbonate of soda". |
 | Before cooking | salt | degorge | Sprinkle salt over sliced vegetables and leave them, so it draws out their water, as in "Salt the aubergines". Not season, which is for flavour. |
 | Before cooking | pat dry | blot, dab dry | Press kitchen roll onto food to soak up the water on its surface, as in "Pat the prawns dry with kitchen roll". |
+| Before cooking | steam dry | air dry, steam off | Leave drained food in the hot, empty pot, uncovered, so the water on its surface rises off as steam, as in "Leave them to steam dry, uncovered, for 5 minutes". |
+| Before cooking | rough up | fluff up, chuff up, bash | Shake parboiled potatoes hard in the pot with the lid on, so their surface breaks up and turns fluffy, as in "Rough up the potatoes". |
 | Before cooking | season | | Sprinkle food all over with salt and pepper before cooking, as in "season it all over (including the edges) to taste, with the salt and 1 tsp of the pepper". |
 | Blending and grinding | blend | blitz, process | Wet ingredients, to a paste, with a high-speed blender or stick blender. |
 | Blending and grinding | grind | blitz, pulverise | Dry ingredients, such as toasted spices, to a powder, as in "grind to a fine powder". |
@@ -555,7 +569,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Covering | uncovered | lid off, without a lid | With no lid on the pan, so the liquid reduces as it simmers, as in "cook, uncovered, over medium-low heat". For food in the freezer, with nothing wrapped round it, as in "Freeze it uncovered until firm". |
 | Covering | with the lid ajar | lid askew, partly covered, half-covered | With the lid on but slightly open, so steam escapes slowly and the liquid barely reduces, as in "simmer with the lid ajar for 24 hours". |
 | Covering | with the lid on | lid on, lidded | With the lid on the pan, so little liquid escapes, as in "Cook for 1½ hours at this low temperature with the lid on". |
-| Frying and toasting | roast | | Cook shallots or garlic, usually whole and in their skins, with no oil, until soft and golden, as in "Many recipes call for roasting the shallots and garlic". Also cook meat or bones in a hot oven until deep brown, as in "Roast the chicken carcasses". For spices, dried chillies, galangal and ginger, use toast. |
+| Frying and toasting | roast | | Cook shallots or garlic, usually whole and in their skins, with no oil, until soft and golden, as in "Many recipes call for roasting the shallots and garlic". Also cook meat or bones in a hot oven until deep brown, as in "Roast the chicken carcasses", or potatoes in hot fat until deep golden and crisp, as in "Roast the potatoes". For spices, dried chillies, galangal and ginger, use toast. |
 | Frying and toasting | toast | dry-roast, dry-fry | Cook whole spices, dried chillies, crispy fried shallots, galangal or ginger in a dry frying pan, with no oil, until fragrant. |
 | Frying and toasting | bloom | | Fry dried herbs or ground spices briefly in hot fat, so their flavour passes into it. The first time, explain it in brackets, as in "bloom them (fry them briefly in the fat, so their flavour passes into it)". |
 | Frying and toasting | crack | break, split | Simmer the thick part from the top of a can of coconut milk until the oil separates out, so you can fry curry paste in it, as in "Crack the coconut milk". Coconut milk with emulsifiers or stabilisers may not crack. |
@@ -587,6 +601,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | bright green and just tender | | For mangetout: their colour brightens and they soften a little, but still snap, as in "until they're bright green and just tender". |
 | Doneness | catch on the bottom of the {pan} | | Start to stick to the bottom of the pan and brown, as in "starts to catch on the bottom of the pan" or "so it doesn't catch on the bottom of the pot". A sign that fried tomato purée is ready, and that a simmering sauce needs stirring. |
 | Doneness | crema | cremina, cream (for a sauce) | A creamy sauce of oil and starchy pasta water that coats pasta, with no pools of oil or water. The first time, explain it in brackets, as in "making a crema (a creamy sauce that coats the spaghetti, with no pools of oil or water)". |
+| Doneness | deep golden and crisp | darkly golden, golden and crispy | For roast potatoes: an even, deep golden colour all over, with a hard, crunchy crust, as in "until the potatoes are deep golden and crisp all over". Not golden brown, which is for pastry and baked toppings. |
 | Doneness | fine, fluffy paste | | For chickpeas blended on their own: no whole bits left, and light rather than dense, as in "until they're a fine, fluffy paste with no bits left". |
 | Doneness | glossy | shiny | How a sauce looks once butter has melted into it, as in "until the sauce is glossy". |
 | Doneness | golden brown | golden-brown | The colour of fully baked pastry, or a baked topping, as in "The bottom of the pastry case should be golden brown" or "bake until the top is golden brown". |
@@ -619,6 +634,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | soft, squidgy and slightly translucent | | For fried onions: soft enough to squash, and starting to turn see-through, as in "until the onions are soft, squidgy and slightly translucent". |
 | Doneness | until a knife goes into them with a little resistance | | The test for cooked Thai aubergines: cooked through, but still slightly crunchy. |
 | Doneness | until a knife slides easily into the potatoes | until fork-tender | The test for cooked potatoes. |
+| Doneness | soft at the edges but still firm in the middle | half-cooked, part-cooked | The test for parboiled potatoes: a knife goes easily into the outside, but meets resistance in the middle, as in "until they're soft at the edges but still firm in the middle when you push in a knife". |
 | Doneness | cool enough to touch | cool enough to handle | For soaking water that started out boiling, as in "Soak until the water is cool enough to touch, at least 20 minutes". |
 | Doneness | until cold | until chilled, until cool | For food cooled in ice water: cold all the way through, as in "leave it until cold, about 1 minute". |
 | Doneness | until crisp | until crispy | For dried chillies left to cool after they've been warmed in a microwave: they snap rather than bend, as in "Leave them to cool until crisp, about 1 minute". |
@@ -722,6 +738,9 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Blanch the rhubarb | Parboil the rhubarb, Boil the rhubarb | Bringing rhubarb up to almost a boil in water, then draining it and throwing away the water, to take away some of its acidity. |
 | Prep the wild garlic | Prepare the wild garlic, Wash the wild garlic | Picking through wild garlic leaves, washing them and dividing them into bunches. |
 | Blanch the wild garlic | Parboil the wild garlic, Scald the wild garlic | Dipping wild garlic leaves briefly in boiling water, then cooling them in ice water and squeezing out the water. |
+| Prep the potatoes | Prepare the potatoes, Chop the potatoes | Peeling potatoes and cutting them into chunks. |
+| Parboil the potatoes | Par-boil the potatoes, Boil the potatoes, Blanch the potatoes | Boiling potatoes until they're soft at the edges but still firm in the middle, before they're roasted. |
+| Rough up the potatoes | Fluff up the potatoes, Bash the potatoes | Draining parboiled potatoes, leaving them to steam dry, then shaking them in the pot with semolina until their edges are rough and fluffy. |
 | Salt the aubergines | Sweat the aubergines, Degorge the aubergines | Layering sliced aubergines in a colander with salt, to draw out their water before frying. |
 | Prep the chillies | Prepare the chillies, Deseed the chillies | Getting fresh chillies ready for a paste: splitting them, scraping out the seeds and pith, and chopping them. |
 | Toast and soak the chillies | | |
@@ -759,6 +778,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Roast the chicken carcasses | Brown the chicken carcasses, Roast the bones | Roasting raw chicken carcasses in a hot oven until deep brown, for a stock. |
 | Roast the meat trim | Brown the meat trim | Roasting meat trim in a hot oven until deep brown, to add to a sauce. |
 | Roast the bone | Brown the bone | Roasting the bone from a Thor's hammer beef shin in a hot oven until deep brown, to add to a stew. |
+| Roast the potatoes | Cook the potatoes, Bake the potatoes | Roasting parboiled potatoes in fat heated until it starts to smoke, turning them twice, until they're deep golden and crisp. |
 | Boil the spaghetti | Cook the spaghetti, Cook the pasta | |
 | Crack the coconut milk | Break the coconut milk, Split the coconut milk | |
 | Fry the prawn heads | | Frying the heads of head-on prawns in oil, to draw out their head fat. |
@@ -852,6 +872,7 @@ The bold topic at the start of each note in **Notes and substitutions**. A note 
 | Variations | Vegetarian | Veggie, Vegetarian version, Meat-free | How to make the recipe vegetarian. |
 | Equipment | Non-stick frying pan | Nonstick pan, Non-stick pans | Why not to use a non-stick frying pan. |
 | Equipment | Pie dish | Pie tin, Choosing a pie dish | Which pie dish to use for blind baking. |
+| Equipment | Roasting tray | Roasting tin, Roasting pan | Which roasting tray to use, and which dishes to avoid. |
 | Equipment | Small jar | One jar, Single jar | How to make the recipe if the blender has only a full-size jar. |
 | Equipment | Stick blender | Hand blender, Immersion blender | How to make the recipe with a stick blender instead. |
 
@@ -1022,6 +1043,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | From The Larder | fromthelarder.co.uk | From the Larder, FromTheLarder |
 | German Federal Institute for Risk Assessment | bfr.bund.de | BfR, Bundesinstitut für Risikobewertung |
 | Good Food | bbcgoodfood.com | BBC Good Food |
+| Gordon Ramsay Restaurants | gordonramsayrestaurants.com | Gordon Ramsay (on its own), Gordon Ramsay Restaurant |
 | Grantourismo Travels | grantourismotravels.com | Grantourismo (on its own) |
 | Great British Chefs | greatbritishchefs.com | GBC |
 | Hairy Bikers | hairybikers.com | The Hairy Bikers, HairyBikers.com |
