@@ -244,6 +244,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Liquids | boiling water | boiling water | just-boiled water, hot water | Water straight from the kettle, as in "Cover with boiling water". |
 | Liquids | cold water | cold water | | Water from the cold tap, as for starting a stock, as in "6 L cold water". Not boiling water. |
 | Liquids | ice water | ice water | iced water | Cold water with plenty of ice in it, for cooling food fast, as in "placing the containers in ice water", or for adding to something you're blending, so it stays cold, as in "add ice water 1 tbsp at a time". |
+| Liquids | ice | ice | ice cubes | Frozen water, made in the freezer or bought in bags, for making ice water, as in "Make or buy about 250 g of ice for the ice water in Step 2". |
 | Dried fruit | dates | dates | | Dried dates, usually sold with their stones taken out. |
 | Dried fruit | raisins | raisins | | Dark, dried grapes. Not sultanas, which are golden, and would need their own term. |
 | Nuts | chopped hazelnuts | hazelnuts | hazelnut pieces | Sold ready-chopped and usually roasted, in 100 g packs. |
