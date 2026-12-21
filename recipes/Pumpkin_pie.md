@@ -10,7 +10,7 @@ The classic American Thanksgiving dessert: a smooth pumpkin filling, set with eg
 
 ## 📌 Before you start
 
-- Make the [Shortcrust Pastry](Shortcrust_pastry.md) first (1 hour 15 minutes), or use all-butter shortcrust pastry (see **Store-bought pastry**). If it's frozen, thaw it in the fridge overnight.
+- Make the [Shortcrust Pastry](Shortcrust_pastry.md) first (45 minutes, plus 2 hours in the fridge), or use all-butter shortcrust pastry (see **Store-bought pastry**). If it's frozen, thaw it in the fridge overnight.
 
 ## 🔪 Equipment
 
