@@ -66,7 +66,6 @@ Suggestions for this repository that have been considered and turned down. Read 
 ## Pumpkin Pie
 
 - Saying in **Equipment** that the measuring cup should be metal, and what it's for.
-- A homemade shortcrust pastry recipe instead of the store-bought all-butter shortcrust pastry.
 - A size and thickness to roll the pastry to in Step 1.
 - Keeping the pastry trimmings to patch any cracks in the pastry case before the filling goes in.
 - Reusing the Step 2 pie guard in Step 5, or leaving the pie guard out of the blind bake, as Serious Eats says the foil folded over the edge already protects it.
