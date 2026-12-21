@@ -768,7 +768,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Mix the dry ingredients | Combine the dry ingredients | |
 | Mix in the butter | Add the butter | Mixing very soft butter into a crumble topping with your fingers. Rubbing cold butter into flour would need its own title. |
 | Blend in the butter | Add the butter, Cut in the butter | Blending very cold butter into flour in a high-speed blender, until it looks like fine breadcrumbs. |
-| Blend in the egg yolk | Add the egg yolk, Add the liquid | Blending an egg yolk, whisked with ice water, into flour and butter, until the pastry starts to clump together. |
+| Blend in the egg yolk | Add the egg yolk, Add the liquid | Blending an egg yolk and ice water into flour and butter, until the pastry starts to clump together. |
 | Line the pie dish | Line the tin, Line the dish | Rolling out pastry, lining a pie dish with it and crimping the edge. |
 | Blind bake the pastry case | Bake blind, Blind-bake the crust, Prebake the pastry | |
 | Make the filling | Mix the filling, Prepare the filling | |
@@ -1040,6 +1040,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | America's Test Kitchen | americastestkitchen.com | Americas Test Kitchen, ATK |
 | Ana's Baking Chronicles | anasbakingchronicles.com | Anas Baking Chronicles |
 | Argiro Barbarigou | argiro.gr | Argiro (on its own), Argiro.gr |
+| BBC Bitesize | bbc.co.uk/bitesize | Bitesize (on its own), BBC (on its own) |
 | BBC Food | bbc.co.uk/food | BBC (on its own) |
 | Bidfood | bidfood.co.uk | Bidfood UK |
 | Biona Organic | biona.co.uk | Biona (on its own) |
@@ -1054,6 +1055,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | Food Standards Agency | food.gov.uk | FSA |
 | Foods of England | foodsofengland.info | Foods of England Project, FoodsofEngland |
 | From The Larder | fromthelarder.co.uk | From the Larder, FromTheLarder |
+| Gambero Rosso International | gamberorossointernational.com | Gambero Rosso (on its own), GamberoRosso |
 | German Federal Institute for Risk Assessment | bfr.bund.de | BfR, Bundesinstitut für Risikobewertung |
 | Good Food | bbcgoodfood.com | BBC Good Food |
 | Gordon Ramsay Restaurants | gordonramsayrestaurants.com | Gordon Ramsay (on its own), Gordon Ramsay Restaurant |
@@ -1095,6 +1097,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | The Delectable Garden | thedelectablegarden.co.uk | Delectable Garden (on its own), The Delectable Garden Food Blog |
 | The Floured Table | theflouredtable.com | Floured Table (on its own) |
 | The Takeout | thetakeout.com | Takeout (on its own), TheTakeout |
+| The Vintage Cookbook Trials | vintagecookbooktrials.wordpress.com | Vintage Cookbook Trials (on its own), VintageCookbookTrials |
 | TODAY | today.com | Today, TODAY.com |
 | Tom Cannavan's wine-pages.com | wine-pages.com | wine-pages (on its own), Wine Pages |
 | Top With Cinnamon | topwithcinnamon.com | Top with Cinnamon, TopWithCinnamon |

@@ -91,6 +91,10 @@ Suggestions for this repository that have been considered and turned down. Read 
 - Naming example wines, such as Côtes du Rhône, Merlot or Grenache, in the **Red wine** note.
 - Rewording the **Origin** to say several cooks seem to have developed the reverse sear independently, J. Kenji López-Alt among them, instead of "test cooks like J. Kenji López-Alt".
 
+## Shortcrust Pastry
+
+- Whisking the egg yolk with the ice water before they go into the Twister jar in Step 3. It's too small an amount to whisk, and the blender mixes them anyway.
+
 ## Thai Green Chicken Curry
 
 - A swap for the Thai aubergines, such as the large purple kind cut into 2 cm chunks and added with the coconut cream. The old 5 cm swap was removed instead.

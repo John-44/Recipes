@@ -1,6 +1,6 @@
 # 🥧 Shortcrust Pastry
 
-A rich, crumbly pastry of plain flour and butter, bound with an egg yolk and ice water, for lining a pie dish. There's no sugar in it, so it suits sweet and savoury fillings alike. It's made in a Blendtec Twister jar, which blends the butter into the flour in seconds. The flour, butter, egg yolk and jar all start cold, so the butter stays firm and the pastry bakes up crumbly rather than tough.
+A rich, crumbly pastry of plain flour and butter, bound with an egg yolk and ice water. There's no sugar in it, so it suits sweet and savoury fillings alike. It's made in a Blendtec Twister jar, which blends the butter into the flour in seconds. The flour, butter, egg yolk and jar all start cold, so the butter stays firm and the pastry bakes up crumbly rather than tough.
 
 | Prep time | Cook time | Total time | Makes |
 | --- | --- | --- | --- |
@@ -10,7 +10,6 @@ A rich, crumbly pastry of plain flour and butter, bound with an egg yolk and ice
 
 - High-speed blender with a Blendtec Twister jar
 - Fine-mesh sieve
-- Whisk
 
 ## 🥕 Ingredients
 
@@ -40,7 +39,7 @@ Put the flour and salt in the cold Twister jar, then add the butter. Put the lid
 
 #### Step 3: Blend in the egg yolk.
 
-Whisk the yolk with 1 tbsp of the ice water, then pour it evenly over the flour and butter. Put the lid back on and pulse until it starts to clump together, about 8–10 times, turning the lid anticlockwise as before. Don't blend it any more than that.
+Add the yolk and 1 tbsp of the ice water to the jar. Put the lid back on and pulse until it starts to clump together, about 8–10 times, turning the lid anticlockwise as before. Don't blend it any more than that.
 
 Press a handful of the pastry together in your hand: it should hold together. If it's too dry and crumbly to hold together, add the extra 1 tbsp of ice water and pulse 2–3 times more.
 
@@ -71,9 +70,9 @@ Or store it for another day. Before you roll it out, leave it at room temperatur
 
 ## 🗺️ Origin
 
-- **Country:** ❓ Unknown
+- **Country:** 🇬🇧 United Kingdom (disputed)
 
-Wikipedia gives its region as Western countries in general, rather than any one country.
+Shortcrust pastry grew out of the paste of flour, oil and water that the Romans wrapped around meat, which wasn't meant to be eaten. British food writers trace today's version to the Middle Ages, when cooks enriched the paste with fat, milk and egg yolks for pastry cases like those in *The Forme of Cury*, the earliest known cookbook in English, from the late 14th century. Gambero Rosso International traces sweet shortcrust pastry to around the year 1000 instead, and says the French chef Guillaume Tirel was the first to describe how to make it, in *Le Viandier*.
 
 ## 🏷️ Tags
 
@@ -92,7 +91,10 @@ Wikipedia gives its region as Western countries in general, rather than any one 
 - Top With Cinnamon: [Shortcrust Pastry Recipe](https://topwithcinnamon.com/shortcrust-pastry-recipe/). The amounts of flour, butter and salt, using just the egg yolk for a richer, more crumbly pastry, adding it with 1 tbsp ice water and 1 tbsp more only if the pastry won't hold together when pressed, refrigerating it for at least 30 minutes so the gluten relaxes and it doesn't shrink, letting it soften until it's pliable but still cool before rolling it out, that it cracks if it's too cold, wrapping it tightly so it doesn't turn grey, and freezing it for up to 3 months.
 - Katy Carr: [my grandma's shortcrust pastry recipe](https://katycarr.com/2009/08/01/how-to-make-the-perfect-shortcrust-pastry/). Sifting the flour with the salt, keeping everything cold, using twice as much flour as butter, an egg yolk for a richer pastry, ice water, and that too much water makes the pastry sticky while too little makes it crumble.
 - Good Food: [How to make shortcrust pastry](https://www.bbcgoodfood.com/videos/techniques/how-make-shortcrust-pastry-video). Pulsing the flour and butter until they look like fine breadcrumbs, pressing the pastry into a disc, refrigerating it for at least 30 minutes, keeping it for up to 2 days in the fridge, and that warm butter makes the pastry greasy, too much liquid stops it being light and crumbly, and overworking it makes it tough.
-- Wikipedia: [Shortcrust pastry](https://en.wikipedia.org/wiki/Shortcrust_pastry). Its region being Western countries in general, for the **Origin**.
+- Great British Chefs: [The history of pastry](https://www.greatbritishchefs.com/features/history-of-pastry). The Romans' paste of flour, oil and water, which wasn't meant to be eaten, medieval cooks adding egg yolks to their pastry, and the pastry cases in *The Forme of Cury*, the earliest known cookbook in English, for the **Origin**.
+- The Vintage Cookbook Trials: [A short history of pastry](https://vintagecookbooktrials.wordpress.com/2011/02/27/a-short-history-of-pastry/). Quoting *The Reader's Digest Cookery Year* (1976). Pastry growing out of the Romans' paste and being enriched with fat and milk by medieval times, until it resembled today's shortcrust, for the **Origin**.
+- BBC Bitesize: [A shortcrust history of pies](https://www.bbc.co.uk/bitesize/articles/zmtn2sg). The Romans' paste of flour, oil and water for covering meat, which wasn't meant to be eaten, for the **Origin**.
+- Gambero Rosso International: [Shortcrust pastry: history, recipes, variations and confection tips](https://www.gamberorossointernational.com/news/food-news/shortcrust-pastry-history-recipes-variations-and-confection-tips/). Sweet shortcrust pastry being known by the year 1000, and Guillaume Tirel being the first to describe how to make it, in *Le Viandier*, for the **Origin**.
 - OutOfAir: [Food Expiration Chart: The Shelf Life of Your Vacuum Sealed Food](https://outofair.com/blog/food-expiration-chart-shelf-life-of-your-vacuum-sealed-food). How long the pastry keeps in the freezer when vacuum packed, from its entry for cookie dough.
 
 ---
