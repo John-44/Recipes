@@ -1,5 +1,7 @@
 # 🥔 Roast Potatoes
 
+![Oil painting of a dish of roast potatoes, deep golden and crisp, one broken open to show its fluffy middle, with rosemary sprigs and garlic cloves, on a table by a window overlooking a snowy village of stone cottages](../images/Roast_potatoes.webp)
+
 Roast potatoes with a thick, crunchy, deep golden crust and a soft, fluffy middle, for a Sunday roast. Floury potatoes are parboiled, roughed up in the pot with semolina, then roasted in goose fat heated until it starts to smoke, so they sizzle as if they were frying. Goose fat gives them a richer flavour than oil, and a thicker crust that stays crunchy for longer.
 
 | Prep time | Cook time | Total time | Servings |
