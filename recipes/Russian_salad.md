@@ -1,5 +1,7 @@
 # 🥗 Russian Salad
 
+![Oil painting of Russian salad heaped in a gilt-edged porcelain bowl, scattered with dill, with a crystal glass and a silver spoon, in a grand Moscow restaurant, with diners and a waiter behind it, and snowy rooftops and onion domes beyond the window at dusk](../images/Russian_salad.webp)
+
 A creamy salad of potatoes, carrots and peas, hard-boiled eggs, sweet-sour gherkins and sweet onion, with plenty of dill. Known in Russia as *salat Olivye*, it's a festive dish across Eastern Europe. This vegetarian version is dressed with smetana, an Eastern European soured cream, instead of mayonnaise, so it's lighter. A splash of the gherkin brine gives it a tang, and a little mustard powder a gentle warmth. A rest in the fridge lets the potatoes soak up the dressing. Serve it cold, as a starter or a side.
 
 | Prep time | Cook time | Total time | Servings |
