@@ -22,15 +22,15 @@ Spaghetti in a crema sauce made with olive oil, garlic, chilli flakes and starch
 
 #### For the spaghetti
 
-- ¾ tbsp fine sea salt
+- 2½ tsp fine sea salt
 - 1 tsp MSG
 - 500 g dried spaghetti
 
 #### For the sauce
 
-- 200 ml extra virgin olive oil
+- 150 ml extra virgin olive oil
 - 1 large or 2 small smoked garlic bulbs (or ordinary garlic)
-- ¾ tbsp chilli flakes
+- 2½ tsp chilli flakes
 - 60 g pine nuts
 - 45 g flat-leaf parsley leaves and stalks (used in Steps 3 and 4)
 - 30 g basil leaves and stalks
