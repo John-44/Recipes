@@ -78,7 +78,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Grains | Rice and other grains | A to Z |
 | Flours and starches | Flours, and starches that thicken liquids | A to Z |
 | Bread | Ready-made bread and breadcrumbs | A to Z |
-| Pastry | Ready-made pastry | A to Z |
+| Pastry | Pastry, homemade and ready-made | A to Z, with each recipe followed by its ready-made version |
 | Biscuits | Ready-made biscuits, such as digestive biscuits | A to Z |
 | Pasta and noodles | Pasta and noodles | A to Z |
 | Raising agents | Bicarbonate of soda, baking powder and yeast | A to Z |
@@ -273,6 +273,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Flours and starches | semolina | semolina | durum wheat semolina | Coarse grains of durum wheat, sold in bags in supermarkets. Packs may call it durum wheat semolina. It contains wheat, so it isn't gluten-free. Not cornmeal or polenta. |
 | Bread | dried breadcrumbs | breadcrumbs | dry breadcrumbs, bread crumbs | Fine, plain breadcrumbs made from dried bread, sold in tubs and bags. Weigh them, as in "120 g dried breadcrumbs". Not panko, which is coarser. |
 | Bread | pitta bread | pitta | pita bread, pita | Flat, oval bread that opens into a pocket, sold in packs. Warm it before serving. |
+| Pastry | Shortcrust Pastry | pastry | | The recipe in this repository: pastry made with butter and an egg yolk, in a Blendtec Twister jar. Link it wherever you name it, as `[Shortcrust Pastry](Shortcrust_pastry.md)`. Its store-bought swap is all-butter shortcrust pastry. |
 | Pastry | all-butter shortcrust pastry | pastry | all butter shortcrust pastry, pie dough | Ready-made shortcrust pastry made with butter rather than vegetable fat, sold chilled or frozen. |
 | Biscuits | digestive biscuits | biscuits | digestives | Semi-sweet wheatmeal biscuits. They contain wheat, so they aren't gluten-free. |
 | Pasta and noodles | dried spaghetti | spaghetti | dry spaghetti, spaghetti pasta | Weighed before cooking, as in "500 g dried spaghetti". Fresh spaghetti would need its own term. |
@@ -312,7 +313,7 @@ Kit, appliances and storage items the recipes mention, wherever they mention the
 | Bowls and jugs | bowl | | As in "a small bowl". Use a heatproof bowl for anything hot. |
 | Bowls and jugs | chinois | chinoise, conical strainer | A cone-shaped sieve with a very fine mesh, for straining stocks and sauces until they're smooth. |
 | Bowls and jugs | colander | strainer | A bowl with holes, for draining, as in "place it in a colander on top of a plate so it can drain". |
-| Bowls and jugs | fine-mesh sieve | fine mesh sieve, fine strainer, fine sieve, fine-mesh strainer | A sieve with a fine wire mesh, for straining out fibres, as in "Strain the tamarind through the fine-mesh sieve". Thick mixtures are slow to push through it. It can stand in for a chinois. |
+| Bowls and jugs | fine-mesh sieve | fine mesh sieve, fine strainer, fine sieve, fine-mesh strainer | A sieve with a fine wire mesh, for straining out fibres, as in "Strain the tamarind through the fine-mesh sieve", or sifting flour. Thick mixtures are slow to push through it. It can stand in for a chinois. |
 | Bowls and jugs | heatproof bowl | heat-proof bowl, heat-resistant bowl | |
 | Bowls and jugs | heatproof jug | heat-proof jug, heat-resistant jug | For scooping hot liquid, such as pasta water, out of a pan. |
 | Bowls and jugs | jug | pitcher, beaker | For a stick blender, ask for "a tall, narrow jug". |
@@ -401,6 +402,7 @@ Every recipe in this repository. When you mention one, write its title exactly, 
 | Reverse Seared Ribeye with Pan Sauce | [Reverse_seared_ribeye_with_pan_sauce.md](recipes/Reverse_seared_ribeye_with_pan_sauce.md) | steak |
 | Roast Potatoes | [Roast_potatoes.md](recipes/Roast_potatoes.md) | potatoes |
 | Russian Salad | [Russian_salad.md](recipes/Russian_salad.md) | salad |
+| Shortcrust Pastry | [Shortcrust_pastry.md](recipes/Shortcrust_pastry.md) | pastry |
 | Tamarind Paste | [Tamarind_paste.md](recipes/Tamarind_paste.md) | paste |
 | Thai Green Chicken Curry | [Thai_green_chicken_curry.md](recipes/Thai_green_chicken_curry.md) | curry |
 | Thai Green Curry Paste | [Thai_green_curry_paste.md](recipes/Thai_green_curry_paste.md) | paste |
@@ -517,7 +519,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Joints | How a joint of meat lies in the pan, and skinning, scoring, glazing and basting it | In the order you'd do them |
 | Doneness | How to tell when something is ready | By the sense you check with: smell, then sight, then touch; A to Z within each |
 | Steak doneness | How well cooked a steak is in the middle | Least cooked to most |
-| Texture problems | What goes wrong when food is overcooked or frozen | A to Z |
+| Texture problems | What goes wrong when food is overcooked, overworked or frozen | A to Z |
 | Cooling | Cooling food down | A to Z |
 | Finishing | Last touches before serving | In the order you'd do them |
 | Storing and reheating | Keeping food, and heating it up again | In the order they happen |
@@ -532,6 +534,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Before cooking | snip | | Cut with scissors, as in "Snip the chillies into 2 cm pieces". |
 | Before cooking | rip | pull apart | Pull apart with your fingers, as in "Rip the tamarind into the smallest chunks you can". |
 | Before cooking | squeeze | juice (as a verb) | Press the juice out of something, as in "squeeze the limes". |
+| Before cooking | sift | sieve (as a verb) | Shake flour through a sieve, to break up any lumps and add air, as in "Sift the flour and salt through the fine-mesh sieve". Not strain, which is for liquids and wet mixtures. |
 | Before cooking | separate | | Divide eggs into yolks and whites, as in "separate the eggs, putting the yolks in a small heatproof bowl". Not separate out, which is what the oil does in cracked coconut milk. |
 | Before cooking | soak | steep, rehydrate | As in "Cover with boiling water and soak until soft". |
 | Before cooking | soaking water | soaking liquid | The water something has soaked in. |
@@ -548,6 +551,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Blending and grinding | grind | blitz, pulverise | Dry ingredients, such as toasted spices, to a powder, as in "grind to a fine powder". |
 | Blending and grinding | on the highest speed | on high, at full speed, on full power | For a high-speed blender, as in "Blend on the highest speed for 30 seconds". |
 | Blending and grinding | on the lowest speed | on low, at low speed, at the slowest speed | For a high-speed blender, when something should only be lightly blended, such as extra virgin olive oil, as in "blend on the lowest speed just until it's mixed in". |
+| Blending and grinding | pulse | | Run a blender in short bursts, using its pulse button, as in "pulse 2–3 times more". |
 | Blending and grinding | scrape down the sides | | While blending, as in "then stop and scrape down the sides". |
 | Blending and grinding | turn the lid anticlockwise | twist the lid, turn the lid counter-clockwise | For a Blendtec Twister jar, whose lid scrapes the sides as it turns, as in "keep turning the lid anticlockwise the whole time it's blending". |
 | Blending and grinding | crush | bash, smash | Break dry food into crumbs by hitting it, as in "hit them repeatedly with the rubber mallet until the biscuits are fine crumbs". |
@@ -618,6 +622,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | golden brown | golden-brown | The colour of fully baked pastry, or a baked topping, as in "The bottom of the pastry case should be golden brown" or "bake until the top is golden brown". |
 | Doneness | golden, but not brown | | For onions fried slowly: an even golden colour, well short of brown, as in "until the onions are soft and golden, but not brown". |
 | Doneness | hard-boiled | hard boiled, hardboiled, hard-cooked | For eggs simmered in their shells until the white and the yolk are both set, as in "simmer for 10 minutes, until hard-boiled". |
+| Doneness | looks like fine breadcrumbs | resembles breadcrumbs, sandy, like coarse meal | For butter blended into flour for pastry: fine and even, with no lumps of butter left, as in "until it looks like fine breadcrumbs, with no lumps of butter left". |
 | Doneness | looks like thick custard | custard-thick, custard consistency, like custard (on its own) | For a thick béchamel: it bubbles slowly and is smooth and thick, but still pourable, as in "until the sauce bubbles and looks like thick custard". Any thinner, and it soaks into the layer below as it bakes. |
 | Doneness | no longer pink in the middle | | The test for cooked chicken pieces, as in "until the chicken is no longer pink in the middle when you cut the biggest piece open". |
 | Doneness | separate out | split | What the oil does when you crack coconut milk, as in "until it's thick and the oil separates out", and again when you fry curry paste in it. |
@@ -626,6 +631,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until it coats the back of a spoon | until nappe, until syrupy | For a reduced sauce, such as demi-glace. For a thick sauce, such as béchamel, write "thickly coats". The first time, explain it in brackets, as in "until it coats the back of a spoon (when you draw a finger through it, the line stays clear)". |
 | Doneness | until it darkens a shade | until it deepens in colour, a shade darker | For frying curry paste: its colour deepens slightly as it cooks. Also for toasting whole spices and dried chillies, as in "until they're fragrant and darken a shade". |
 | Doneness | until it holds soft peaks | to soft peaks, until soft peaks form | For whipped cream: when you lift out the whisk, the cream forms a peak that flops over at the tip. The first time, explain it in brackets. |
+| Doneness | until it starts to clump together | until it forms a dough, until it comes together | For pastry blended with its liquid: the crumbs start to stick together in small clumps, but haven't formed a ball. |
 | Doneness | until it starts to smoke | until smoking, smoking hot | For heating fat in a pan before searing. |
 | Doneness | until it steams | until steaming, until scalding | For heating milk without letting it boil: steam rises from it, with small bubbles at the edge, as in "until it steams, with small bubbles at the edge". |
 | Doneness | until it wilts | until wilted | For leaves stirred into hot food, such as Thai basil: they go soft and limp, as in "stir in the Thai basil until it wilts". |
@@ -648,6 +654,8 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until a knife slides easily into the potatoes | until fork-tender | The test for cooked potatoes. |
 | Doneness | soft at the edges but still firm in the middle | half-cooked, part-cooked | The test for parboiled potatoes: a knife goes easily into the outside, but meets resistance in the middle, as in "until they're soft at the edges but still firm in the middle when you push in a knife". |
 | Doneness | cool enough to touch | cool enough to handle | For soaking water that started out boiling, as in "Soak until the water is cool enough to touch, at least 20 minutes", and for boiled potatoes before you peel them. |
+| Doneness | holds together when pressed | | For pastry blended with its liquid: a handful pressed together in your hand stays in one piece, rather than crumbling, as in "Press a handful of the pastry together in your hand: it should hold together". |
+| Doneness | pliable but still cool | | For pastry taken out of the fridge: soft enough to roll out without cracking, but still cool to the touch, as in "until it's pliable but still cool". |
 | Doneness | until cold | until chilled, until cool | For food cooled in ice water or cold water: cold all the way through, as in "leave it until cold, about 1 minute". |
 | Doneness | until crisp | until crispy | For dried chillies left to cool after they've been warmed in a microwave: they snap rather than bend, as in "Leave them to cool until crisp, about 1 minute". |
 | Doneness | until soft | until softened | |
@@ -657,6 +665,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Steak doneness | medium | | Pale pink in the middle. For the heat level, write medium heat. |
 | Texture problems | grainy | mealy | What potatoes go when frozen. |
 | Texture problems | rubbery | chewy | What prawns go when overcooked or frozen. |
+| Texture problems | tough | hard | What pastry goes when it's overworked, or made with warm butter or too much water, instead of crumbly. |
 | Cooling | flash cool | crash cool, rapid cool | Cool hot food fast by standing its containers in ice water, as in "flash cool by placing the containers in ice water". |
 | Cooling | leave to cool | let cool, allow to cool | |
 | Finishing | warm | heat (for plates), warm up | Heat plates so the food on them stays hot, as in "put 4 plates in the oven at 70°C (50°C fan) to warm". To heat food again, use reheat. |
@@ -721,7 +730,7 @@ The short notes in brackets near the end of an ingredient line, after any prepar
 | (or store-bought, see Notes) | (or shop-bought), (or ready-made) | For a linked recipe that cooks can buy instead. Give the details in **Notes and substitutions**. |
 | (at room temperature) | (room temperature), (room temp) | For eggs and other ingredients from the fridge that should warm up before you use them. Say in a step when to take them out, as in "While it bakes, take the eggs out of the fridge". |
 | (not fresh) | | For a ground spice that's easy to confuse with its fresh form, as in "¾ tsp ground ginger (not fresh)". |
-| (only if needed, see Step {number}) | (optional), (just in case), (if needed) | For a fallback the cook only needs if something goes wrong, so they still have it to hand, as in "1 tbsp coconut oil (only if needed, see Step 3)". |
+| (only if needed, see Step {number}) | (optional), (just in case), (if needed) | For a fallback the cook only needs if something goes wrong, so they still have it to hand, as in "1 tbsp coconut oil (only if needed, see Step 3)". For a fallback on top of an amount the cook always uses, put "plus {amount} extra" before it, as in "1 tbsp ice water, plus 1 tbsp extra (only if needed, see Step 3)". |
 | (optional) | (if you like), (if using) | For something the cook can leave out. In the directions, it also goes after the title of a step the cook can leave out, and after what that step cooked when a later step adds it, as in "add the kidney beans and the mushrooms (optional)". An ingredient that's only used with an optional one doesn't get it: say what it's for after a comma instead, as in "30 g unsalted butter, for the mushrooms". |
 | (thawed) | (defrosted) | For an ingredient that's always frozen, thawed before you start, as in "1 portion Blanched Wild Garlic (thawed)". For one that may not be frozen, use (thawed if frozen). |
 | (thawed if frozen) | (defrosted if frozen) | |
@@ -770,6 +779,8 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Crush the biscuits | Bash the biscuits, Smash the biscuits | Crushing biscuits to fine crumbs in freezer bags, with a rubber mallet. |
 | Mix the dry ingredients | Combine the dry ingredients | |
 | Mix in the butter | Add the butter | Mixing very soft butter into a crumble topping with your fingers. Rubbing cold butter into flour would need its own title. |
+| Blend in the butter | Add the butter, Cut in the butter | Blending very cold butter into flour in a high-speed blender, until it looks like fine breadcrumbs. |
+| Blend in the egg yolk | Add the egg yolk, Add the liquid | Blending an egg yolk and ice water into flour and butter, until the pastry starts to clump together. |
 | Line the pie dish | Line the tin, Line the dish | Rolling out pastry, lining a pie dish with it and crimping the edge. |
 | Blind bake the pastry case | Bake blind, Blind-bake the crust, Prebake the pastry | |
 | Make the filling | Mix the filling, Prepare the filling | |
@@ -851,6 +862,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Cool the pie | Chill the pie, Let the pie cool | Leaving a baked pie to cool, then refrigerating it until it sets. |
 | Refrigerate the goulash | Chill the goulash, Rest the goulash | Dividing a cooked stew between containers, flash cooling them in ice water and refrigerating it overnight before it's reheated. |
 | Refrigerate the hummus | Chill the hummus, Rest the hummus | Refrigerating blended hummus until it has firmed up enough to hold a swirl. |
+| Refrigerate the pastry | Chill the pastry, Rest the pastry | Pressing freshly made pastry into a disc, wrapping it in cling film and refrigerating it, so the gluten relaxes and the butter firms up. |
 | Refrigerate the salad | Chill the salad, Rest the salad | Refrigerating a dressed salad, so the potatoes soak up the dressing and the flavours blend. |
 | Sterilise the jars | Sterilize the jars, Prepare the jars | Washing jars and their lids, then boiling the jars for 10 minutes. |
 | Jar the chutney | Pot the chutney, Bottle the chutney, Fill the jars | Ladling hot chutney into sterilised jars and screwing the lids on straight away. |
@@ -880,6 +892,7 @@ The bold topic at the start of each note in **Notes and substitutions**. A note 
 | Ingredients | Buying paste | Shopping for paste, Which paste to buy | What to look for, or avoid, when buying a paste. |
 | Ingredients | Ground spices | Ready-ground spices, Pre-ground spices | How to use ground spices instead of toasting and grinding whole ones. |
 | Ingredients | Store-bought paste | Shop-bought paste, Ready-made paste | How much store-bought paste to use, and how it differs from homemade. If the recipe has more than one paste, name the paste, as in **Store-bought Thai yellow curry paste**. |
+| Ingredients | Store-bought pastry | Shop-bought pastry, Ready-made pastry | How much store-bought pastry to use instead of homemade, as in "Use 320 g all-butter shortcrust pastry". |
 | Variations | Bigger batch | Double batch, Larger batch, Scaling up | How to make 2 or more times the amount. |
 | Variations | Chicken instead | Chicken version, Using chicken | How to use chicken in place of the main ingredient. Use the same pattern for other swaps: "{Ingredient} instead". |
 | Variations | Elevated version | Improved version, Upgraded version | Points to the recipe that builds on this one with touches from other cooks, as in "see Elevated Greek Moussaka". |
@@ -1028,12 +1041,12 @@ Each tag has an emoji, which goes before it in a recipe, as in `- **Type:** 🍛
 | Group | Tags |
 | --- | --- |
 | Course | 🥐 Breakfasts, 🥟 Starters, 🍽️ Mains, 🥔 Sides, 🍨 Desserts, 🍿 Snacks, 🥤 Drinks, 🥄 Condiments, 🧩 Ingredient |
-| Type | 🥘 Bakes, 🍞 Breads, 🍰 Cakes, 🫙 Chutneys, 🍮 Crumbles, 🍛 Curries, 🫓 Dips, 🫒 Dressings, 🧄 Marinades, 🍝 Pasta dishes, 🌿 Pastes, 🥒 Pickles, 🥧 Pies, 🥫 Preserves, 🍖 Roasts, 🥗 Salads, 🫗 Sauces, 🥣 Soups, 🧂 Spice mixes, 🥩 Steaks, 🍲 Stews, 🥢 Stir-fries, 🦴 Stocks |
+| Type | 🥘 Bakes, 🍞 Breads, 🍰 Cakes, 🫙 Chutneys, 🍮 Crumbles, 🍛 Curries, 🫓 Dips, 🫒 Dressings, 🧄 Marinades, 🍝 Pasta dishes, 🌿 Pastes, 🧈 Pastry, 🥒 Pickles, 🥧 Pies, 🥫 Preserves, 🍖 Roasts, 🥗 Salads, 🫗 Sauces, 🥣 Soups, 🧂 Spice mixes, 🥩 Steaks, 🍲 Stews, 🥢 Stir-fries, 🦴 Stocks |
 | Main ingredient | 🐄 Beef, 🐑 Lamb, 🐖 Pork, 🐔 Chicken, 🐟 Fish, 🦐 Seafood, 🥚 Eggs, 🫘 Pulses, 🫛 Tofu, 🥦 Vegetables, 🍎 Fruit, 🍚 Rice, 🍜 Noodles, 🍝 Pasta |
 | Diet | 🥥 Dairy-free, 🌽 Gluten-free, 🫑 Vegetarian, 🌱 Vegan |
 | Allergens | 🥬 Celery, 🌾 Cereals containing gluten, 🦀 Crustaceans, 🥚 Eggs, 🐟 Fish, 🪻 Lupin, 🥛 Milk, 🦪 Molluscs, 🌭 Mustard, 🥜 Peanuts, 🍔 Sesame, 🫛 Soya, 🍷 Sulphites, 🌰 Tree nuts |
 
-Prawns and other shellfish are **Seafood**, not **Fish**. Layered dishes baked in a deep dish, such as moussaka, are **Bakes**. Dishes in a pastry case are **Pies**. Fruit or vegetables simmered with vinegar and sugar until thick, then kept in jars, are **Chutneys**, not **Pickles**. Food prepared so it keeps, such as wild garlic blanched and frozen in portions, is **Preserves**, unless a more specific tag fits, such as **Chutneys**.
+Prawns and other shellfish are **Seafood**, not **Fish**. Layered dishes baked in a deep dish, such as moussaka, are **Bakes**. Dishes in a pastry case are **Pies**, and the pastry itself is **Pastry**. Fruit or vegetables simmered with vinegar and sugar until thick, then kept in jars, are **Chutneys**, not **Pickles**. Food prepared so it keeps, such as wild garlic blanched and frozen in portions, is **Preserves**, unless a more specific tag fits, such as **Chutneys**.
 
 The **Allergens** tags are the UK's 14 main allergens, as the [Food Standards Agency](https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers/food-allergy-and-intolerance-advice-for-consumers) lists them. **Cereals containing gluten** means wheat, rye, barley and oats. **Soya** is the FSA's "soybeans", and **Sulphites** covers sulphur dioxide too. Prawns are **Crustaceans**, and mussels and oysters are **Molluscs**. Coconut isn't on the list.
 
@@ -1050,6 +1063,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | America's Test Kitchen | americastestkitchen.com | Americas Test Kitchen, ATK |
 | Ana's Baking Chronicles | anasbakingchronicles.com | Anas Baking Chronicles |
 | Argiro Barbarigou | argiro.gr | Argiro (on its own), Argiro.gr |
+| BBC Bitesize | bbc.co.uk/bitesize | Bitesize (on its own), BBC (on its own) |
 | BBC Food | bbc.co.uk/food | BBC (on its own) |
 | Bidfood | bidfood.co.uk | Bidfood UK |
 | Biona Organic | biona.co.uk | Biona (on its own) |
@@ -1065,6 +1079,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | Food Standards Agency | food.gov.uk | FSA |
 | Foods of England | foodsofengland.info | Foods of England Project, FoodsofEngland |
 | From The Larder | fromthelarder.co.uk | From the Larder, FromTheLarder |
+| Gambero Rosso International | gamberorossointernational.com | Gambero Rosso (on its own), GamberoRosso |
 | German Federal Institute for Risk Assessment | bfr.bund.de | BfR, Bundesinstitut für Risikobewertung |
 | Good Food | bbcgoodfood.com | BBC Good Food |
 | Gordon Ramsay Restaurants | gordonramsayrestaurants.com | Gordon Ramsay (on its own), Gordon Ramsay Restaurant |
@@ -1073,6 +1088,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | Hairy Bikers | hairybikers.com | The Hairy Bikers, HairyBikers.com |
 | Hot Thai Kitchen | hot-thai-kitchen.com | HotThaiKitchen, Hot-Thai-Kitchen |
 | Jamie Oliver Cookery School | jamieolivercookeryschool.com | Jamie Oliver (on its own), Jamie Oliver's Cookery School |
+| Katy Carr | katycarr.com | KatyCarr, Katy Carr's blog |
 | King Arthur Baking | kingarthurbaking.com | King Arthur Flour, King Arthur (on its own) |
 | Larder Love | larderlove.com | LarderLove |
 | Library of Congress | loc.gov | LOC, LoC |
@@ -1107,8 +1123,10 @@ The website names at the start of each line in **Sources**, before the colon.
 | The Delectable Garden | thedelectablegarden.co.uk | Delectable Garden (on its own), The Delectable Garden Food Blog |
 | The Floured Table | theflouredtable.com | Floured Table (on its own) |
 | The Takeout | thetakeout.com | Takeout (on its own), TheTakeout |
+| The Vintage Cookbook Trials | vintagecookbooktrials.wordpress.com | Vintage Cookbook Trials (on its own), VintageCookbookTrials |
 | TODAY | today.com | Today, TODAY.com |
 | Tom Cannavan's wine-pages.com | wine-pages.com | wine-pages (on its own), Wine Pages |
+| Top With Cinnamon | topwithcinnamon.com | Top with Cinnamon, TopWithCinnamon |
 | Toprecepty.cz | toprecepty.cz | TopRecepty, Top recepty |
 | USDA FoodData Central | fdc.nal.usda.gov | FoodData Central (on its own), FDC, USDA (on its own) |
 | Varecha | varecha.pravda.sk | Varecha.sk, Pravda Varecha |
