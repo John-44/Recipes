@@ -59,6 +59,7 @@ Every recipe is a Markdown file in [`recipes/`](recipes/).
 | 🍝 | [Midnight Spaghetti](recipes/Midnight_spaghetti.md) | Mains | Pasta dishes |
 | 🥧 | [Pumpkin Pie](recipes/Pumpkin_pie.md) | Desserts | Pies |
 | 🥩 | [Reverse Seared Ribeye with Pan Sauce](recipes/Reverse_seared_ribeye_with_pan_sauce.md) | Mains | Steaks |
+| 🥔 | [Roast Potatoes](recipes/Roast_potatoes.md) | Sides | Roasts |
 | 🫙 | [Tamarind Paste](recipes/Tamarind_paste.md) | Ingredient | Pastes |
 | 🍗 | [Thai Green Chicken Curry](recipes/Thai_green_chicken_curry.md) | Mains | Curries |
 | 🍃 | [Thai Green Curry Paste](recipes/Thai_green_curry_paste.md) | Ingredient | Pastes |
