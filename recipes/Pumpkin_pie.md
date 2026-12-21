@@ -10,7 +10,7 @@ The classic American Thanksgiving dessert: a smooth pumpkin filling, set with eg
 
 ## 📌 Before you start
 
-- If your all-butter shortcrust pastry is frozen, thaw it in the fridge overnight.
+- Make the [Shortcrust Pastry](Shortcrust_pastry.md) first (45 minutes, plus 2 hours in the fridge), or use all-butter shortcrust pastry (see **Store-bought pastry**). If it's frozen, thaw it in the fridge overnight.
 
 ## 🔪 Equipment
 
@@ -28,7 +28,7 @@ The classic American Thanksgiving dessert: a smooth pumpkin filling, set with eg
 
 #### For the pastry case
 
-- 320 g all-butter shortcrust pastry (thawed if frozen)
+- 350 g [Shortcrust Pastry](Shortcrust_pastry.md) (1 batch) (or store-bought, see Notes) (thawed if frozen)
 - 1 tbsp plain flour, for dusting
 - 1 tsp unsalted butter
 - 1.5 kg granulated sugar, for blind baking
@@ -108,6 +108,7 @@ Just before serving, whip the cream in a large bowl until it holds soft peaks (w
 
 ## 📝 Notes and substitutions
 
+- **Store-bought pastry:** Use 320 g all-butter shortcrust pastry.
 - **Granulated sugar:** It's only there to weigh down the pastry, so it isn't eaten in the pie. Once it's cool, keep it in an airtight container and use it like any other sugar, or for blind baking again until it turns pale tan.
 - **Pumpkin purée:** Look for cans of Libby's, sold in larger supermarkets and online.
 - **Pie dish:** Use a glass (Pyrex) or metal one. A ceramic pie dish heats up too slowly, so it will cause the pastry to come out pale and soft rather than crisp.

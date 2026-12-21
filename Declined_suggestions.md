@@ -66,7 +66,6 @@ Suggestions for this repository that have been considered and turned down. Read 
 ## Pumpkin Pie
 
 - Saying in **Equipment** that the measuring cup should be metal, and what it's for.
-- A homemade shortcrust pastry recipe instead of the store-bought all-butter shortcrust pastry.
 - A size and thickness to roll the pastry to in Step 1.
 - Keeping the pastry trimmings to patch any cracks in the pastry case before the filling goes in.
 - Reusing the Step 2 pie guard in Step 5, or leaving the pie guard out of the blind bake, as Serious Eats says the foil folded over the edge already protects it.
@@ -91,6 +90,10 @@ Suggestions for this repository that have been considered and turned down. Read 
 - A **Ribeye steak** note recommending a steak at least 4 cm thick, shared between 2. The steak is 3.5 cm thick.
 - Naming example wines, such as Côtes du Rhône, Merlot or Grenache, in the **Red wine** note.
 - Rewording the **Origin** to say several cooks seem to have developed the reverse sear independently, J. Kenji López-Alt among them, instead of "test cooks like J. Kenji López-Alt".
+
+## Shortcrust Pastry
+
+- Whisking the egg yolk with the ice water before they go into the Twister jar in Step 3. It's too small an amount to whisk, and the blender mixes them anyway.
 
 ## Thai Green Chicken Curry
 
