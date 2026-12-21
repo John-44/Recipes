@@ -1,5 +1,7 @@
 # 🥧 Shortcrust Pastry
 
+![Oil painting of a cook rolling out shortcrust pastry on a floured wooden table in a village bakery, with loaves on shelves and a brick bread oven behind, and stone cottages and a church tower through the window](../images/Shortcrust_pastry.webp)
+
 A rich, crumbly pastry of plain flour and butter, bound with an egg yolk and ice water. There's no sugar in it, so it suits sweet and savoury fillings alike. The flour, butter and egg yolk all start cold, so the butter stays firm and the pastry bakes up crumbly rather than tough.
 
 | Prep time | Cook time | Total time | Makes |
