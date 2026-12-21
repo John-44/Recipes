@@ -134,7 +134,8 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Aromatics | shallots | shallots | round shallots, French shallots, eschalots | The small, round shallots sold in UK supermarkets. Not Thai shallots, which are smaller, or a banana shallot, which is larger. |
 | Aromatics | smoked garlic bulbs | garlic | bulbs of smoked garlic, smoked garlic heads | Whole bulbs of garlic that have been smoked, which gives the cloves a smoky flavour. Count in bulbs, as in "1 large or 2 small smoked garlic bulbs". For a swap, write "ordinary garlic", meaning garlic cloves. |
 | Aromatics | banana shallot | shallot | echalion, echalion shallot, torpedo shallot | A long shallot, about twice the size of a round one, so 1 can replace 2 shallots. |
-| Aromatics | onion | onion | brown onion | An ordinary onion. Not yellow onions, which have their own term. Red onions and spring onions would need their own terms. |
+| Aromatics | onion | onion | brown onion | An ordinary onion. Not yellow onions or sweet onions, which have their own terms. Red onions and spring onions would need their own terms. |
+| Aromatics | sweet onion | onion | | A mild onion for eating raw, as in salads, sold as sweet onions in larger supermarkets. Not an ordinary onion, which is sharper. |
 | Aromatics | yellow onions | onions | | Onions sold as yellow onions. Not ordinary onions, which are often sold as brown onions or cooking onions. |
 | Roots | fresh turmeric | fresh turmeric | turmeric root, raw turmeric | Keep "fresh" whenever you mean this ingredient, because "turmeric" on its own usually means ground. When you mean the spice in general, "turmeric" is fine, as in "warm with turmeric". |
 | Roots | galangal | galangal | galanga, galangal root, Thai ginger, blue ginger | A root related to ginger, but a different ingredient. |
