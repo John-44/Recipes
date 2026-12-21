@@ -117,11 +117,15 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Vegetables | Charlotte or other waxy potatoes | potatoes | salad potatoes | Waxy potatoes hold their shape when simmered. Charlotte is a variety, so it takes a capital C. |
 | Vegetables | chestnut mushrooms | mushrooms | brown mushrooms, cremini mushrooms | Brown mushrooms, firmer and fuller-flavoured than white ones. Not shiitake mushrooms. |
 | Vegetables | finely chopped tomatoes | tomatoes | | Canned tomatoes chopped into small pieces, sold in 400 g cans, as in "3 cans (400 g each) finely chopped tomatoes". Not fresh tomatoes. Ordinary chopped tomatoes are chunkier, and would need their own term. |
+| Vegetables | frozen carrots and peas | carrots and peas | peas and carrots, carrot and pea mix | A frozen mix of diced carrots and peas, sold in bags. Cook it before eating it, even in a cold salad. Not frozen mixed vegetables, which also have green beans and sweetcorn. |
+| Vegetables | frozen mixed vegetables | mixed vegetables | mixed veg, frozen vegetable mix | A frozen mix of diced carrots, peas, green beans and sweetcorn, sold in bags in supermarkets. Cook them before eating them, even in a cold salad. Not frozen carrots and peas. |
+| Vegetables | frozen peas | peas | green peas | Frozen garden peas, sold in bags. Packs may call them garden peas. Cook them before eating them, even in a cold salad. Petits pois and canned peas would need their own terms. |
 | Vegetables | mangetout | mangetout | snow peas, mange tout | Flat, crisp pea pods, eaten whole. Not sugar snap peas, which are rounder and would need their own term. |
 | Vegetables | Maris Piper or other floury potatoes | potatoes | starchy potatoes, roasting potatoes | Floury potatoes turn soft and fluffy inside when cooked. Maris Piper is a variety, so it takes capitals, as does King Edward, another floury variety. Not Charlotte or other waxy potatoes, which hold their shape. |
 | Vegetables | pumpkin purée | pumpkin | pumpkin puree, canned pumpkin, puréed pumpkin | Canned and unsweetened, and sold in 425 g cans. Not pumpkin pie mix, which is already sweetened and spiced. |
 | Vegetables | shiitake mushrooms | mushrooms | shitake mushrooms | Fresh, not dried. Their stalks are tough, so remove them, as in "300 g shiitake mushrooms, stalks removed". |
 | Vegetables | spinach leaves | spinach | | Fresh, as sold in bags, baby or full-size. A swap for Thai basil leaves where they only add colour, as in green curry paste. Frozen spinach would need its own term. |
+| Vegetables | sweet-sour gherkins | gherkins | pickles, sweet pickles | Small cucumbers pickled in sweetened vinegar, sold in jars. Packs may say sweet, or sweet and sour, so check the ingredients for sugar. Larger cucumbers pickled the same way work too. The liquid in the jar is gherkin brine. Fermented dill pickles, which are salty and sour but not sweet, would need their own term. |
 | Vegetables | Thai aubergines | aubergines | Thai eggplants, Thai apple eggplants, apple aubergines | Small, round, green aubergines, about the size of a golf ball, sold in Asian supermarkets. They're crisper and more bitter than aubergines, the large purple kind, and stay slightly crunchy when cooked. Once cut, they turn brown, so keep them in water until they go in. Tiny Thai pea aubergines would need their own term. |
 | Vegetables | tomato purée | tomato purée | tomato paste, tomato puree | Thick, concentrated tomato, sold in tubes and small cans. Over 4 tbsp, weigh it, as in "100 g tomato purée (about 6 tbsp)". Not passata. |
 | Vegetables | vine tomatoes | tomatoes | tomatoes on the vine, vine-ripened tomatoes | Fresh tomatoes, sold on the vine. Say "ripe" when they need to be, as in "750 g ripe vine tomatoes". Not canned tomatoes, such as finely chopped tomatoes. |
@@ -130,7 +134,8 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Aromatics | shallots | shallots | round shallots, French shallots, eschalots | The small, round shallots sold in UK supermarkets. Not Thai shallots, which are smaller, or a banana shallot, which is larger. |
 | Aromatics | smoked garlic bulbs | garlic | bulbs of smoked garlic, smoked garlic heads | Whole bulbs of garlic that have been smoked, which gives the cloves a smoky flavour. Count in bulbs, as in "1 large or 2 small smoked garlic bulbs". For a swap, write "ordinary garlic", meaning garlic cloves. |
 | Aromatics | banana shallot | shallot | echalion, echalion shallot, torpedo shallot | A long shallot, about twice the size of a round one, so 1 can replace 2 shallots. |
-| Aromatics | onion | onion | brown onion | An ordinary onion. Not yellow onions, which have their own term. Red onions and spring onions would need their own terms. |
+| Aromatics | onion | onion | brown onion | An ordinary onion. Not yellow onions or sweet onions, which have their own terms. Red onions and spring onions would need their own terms. |
+| Aromatics | sweet onion | onion | | A mild onion for eating raw, as in salads, sold as sweet onions in larger supermarkets. Not an ordinary onion, which is sharper. |
 | Aromatics | yellow onions | onions | | Onions sold as yellow onions. Not ordinary onions, which are often sold as brown onions or cooking onions. |
 | Roots | fresh turmeric | fresh turmeric | turmeric root, raw turmeric | Keep "fresh" whenever you mean this ingredient, because "turmeric" on its own usually means ground. When you mean the spice in general, "turmeric" is fine, as in "warm with turmeric". |
 | Roots | galangal | galangal | galanga, galangal root, Thai ginger, blue ginger | A root related to ginger, but a different ingredient. |
@@ -213,7 +218,9 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Seasonings | Worcestershire sauce | Worcestershire sauce | Worcester sauce, Worcestershire (on its own) | A tangy, savoury sauce made with vinegar, molasses, tamarind and anchovies. UK brands usually contain barley malt vinegar, so it isn't gluten-free, and the anchovies mean it isn't vegetarian. |
 | Seasonings | apple cider vinegar | cider vinegar | ACV | Vinegar made from apples. Packs may call it cider vinegar. |
 | Seasonings | balsamic vinegar | balsamic vinegar | balsamic (on its own), aceto balsamico | Sour and slightly sweet. Not balsamic glaze, which is thicker and sweeter. |
+| Seasonings | gherkin brine | brine | pickle water, pickle juice, gherkin juice, gherkin vinegar | The sweetened vinegar that sweet-sour gherkins are sold in, taken from their jar, as in "3 tbsp gherkin brine". |
 | Seasonings | malt vinegar | vinegar | brown malt vinegar, brown vinegar, chip shop vinegar | Brown vinegar brewed from barley, which is one of the cereals containing gluten. Distilled malt vinegar is clear, and would need its own term. Not non-brewed condiment, a cheaper vinegar substitute for seasoning chips. |
+| Seasonings | mayonnaise | mayonnaise | mayo | Ready-made, sold in jars. It contains eggs. |
 | Seasonings | sherry vinegar | sherry vinegar | Jerez vinegar, vinagre de Jerez | Vinegar made from sherry, with a mellow, nutty flavour. |
 | Seasonings | tamarind paste | tamarind paste | tamarind purée | The brown, fairly runny Thai kind, homemade or store-bought. Tamarind concentrate is a thicker, stronger product. This repository's recipe is Tamarind Paste: link it wherever you name it, as `[Tamarind Paste](Tamarind_paste.md)`. |
 | Seasonings | tamarind pulp | tamarind | tamarind block, tamarind slab, wet tamarind | Compacted tamarind fruit pulp, sold in brown blocks, usually seedless but full of fibres. Packs may call it wet tamarind. Buy the sour kind for cooking, from Thailand. Not tamarind pods, which are sweet, or tamarind paste, which is made from it. |
@@ -233,8 +240,10 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Oils and fats | vegetable oil | oil | neutral oil, cooking oil | A neutral-tasting oil, usually rapeseed, sold as vegetable oil. |
 | Liquids | demi-glace | demi-glace | demi glace, demiglace | A thick, rich sauce base made by reducing beef or veal stock. This repository's recipe, Demi-Glace, uses beef and chicken. Link it wherever you name it, as `[Demi-Glace](Demi_glace.md)`. |
 | Liquids | concentrated beef stock | concentrated stock | beef stock concentrate, stock concentrate | A thick stock concentrate, used by the teaspoon. Not stock cubes, or ready-to-use beef stock. |
-| Liquids | whipping cream | cream | heavy cream, heavy whipping cream | Cream with at least 35% fat, sold in pots. It's the nearest UK match to US heavy cream. Double cream is richer, and would need its own term. |
+| Liquids | double cream | cream | | Cream with at least 48% fat, sold in pots. Richer than whipping cream. |
+| Liquids | whipping cream | cream | heavy cream, heavy whipping cream | Cream with at least 35% fat, sold in pots. It's the nearest UK match to US heavy cream. Double cream is richer. |
 | Liquids | coconut cream | coconut cream | | Thicker and richer than coconut milk, and sold in cartons and cans. Not the thick part from the top of a can of coconut milk, or creamed coconut, which is a hard block. |
+| Liquids | smetana | smetana | śmietana, smitana | Soured cream as it's made in Eastern Europe, sold in pots. Polish brands are sold in larger supermarkets, often labelled "sour cream", with 18% fat. In Czech and Slovak, smetana on its own can mean fresh cream, so look for *zakysaná smetana* or *kyslá smotana*. Soured cream mixed with double cream can stand in for it. |
 | Liquids | soured cream | soured cream | sour cream | Thick, tangy cream, sold in pots. |
 | Liquids | Greek yogurt | yogurt | Greek yoghurt, strained yogurt | Thick, strained yogurt, made in Greece and sold in pots. Over 4 tbsp, weigh it, as in "100 g Greek yogurt". Yogurt from a Greek brand that's made elsewhere, and Greek-style yogurt, would need their own terms. |
 | Liquids | full-fat coconut milk | coconut milk | full fat coconut milk | The canned kind, not the coconut drinks sold in cartons. Reduced-fat (light) coconut milk won't crack. Coconut cream and creamed coconut are different products. Its thick top layer is "the thick part from the top of the can". |
@@ -392,6 +401,7 @@ Every recipe in this repository. When you mention one, write its title exactly, 
 | Pumpkin Pie | [Pumpkin_pie.md](recipes/Pumpkin_pie.md) | pie |
 | Reverse Seared Ribeye with Pan Sauce | [Reverse_seared_ribeye_with_pan_sauce.md](recipes/Reverse_seared_ribeye_with_pan_sauce.md) | steak |
 | Roast Potatoes | [Roast_potatoes.md](recipes/Roast_potatoes.md) | potatoes |
+| Russian Salad | [Russian_salad.md](recipes/Russian_salad.md) | salad |
 | Shortcrust Pastry | [Shortcrust_pastry.md](recipes/Shortcrust_pastry.md) | pastry |
 | Tamarind Paste | [Tamarind_paste.md](recipes/Tamarind_paste.md) | paste |
 | Thai Green Chicken Curry | [Thai_green_chicken_curry.md](recipes/Thai_green_chicken_curry.md) | curry |
@@ -424,6 +434,7 @@ Dishes the recipes mention, from any cuisine, with their English names and their
 | Italian | | *spaghetti aglio, olio e peperoncino* | spaghetti aglio e olio, aglio e olio, aglio olio | Spaghetti with garlic, olive oil and chilli. |
 | Middle Eastern | hummus | *hummus bi tahina* | houmous, hommus, humus | Chickpeas blended with tahini, lemon juice and garlic. The full name means "chickpeas with tahini". The major UK supermarkets spell it houmous. This repository's recipe is Hummus. |
 | Middle Eastern | tahini sauce | | tahina sauce, tehina sauce | Tahini blended with lemon juice, garlic and ice water until thick and smooth, as for hummus. Not tahini, the plain paste of sesame seeds it's made from. |
+| Russian | Russian salad | *salat Olivye* | Olivier salad, salad Olivier, ensalada rusa | Diced boiled potatoes, carrots, peas, eggs and pickled cucumbers in a creamy dressing, usually mayonnaise, and often with meat. It was created in Moscow in the 1860s. This repository's recipe, Russian Salad, is vegetarian and dressed with smetana. |
 | Tex-Mex | chilli con carne | | chili con carne, chile con carne | Spelled "chilli" in British English. Once it's clear which dish you mean, "chilli" is enough. |
 | Thai | Thai yellow curry | *gaeng garee* | gaeng karee, gaeng kari, kaeng kari, kaeng karee | Once it's clear the curry is Thai, "yellow curry" is enough. |
 | Thai | Thai yellow curry paste | *prik gaeng garee* | prik gaeng karee, prik kaeng kari, phrik kaeng kari | The paste in general, or a jar from a shop. Jars are sometimes labelled "karee" or "kari" curry paste: use those words only to describe a label, in quotes. This repository's recipe is Thai Yellow Curry Paste. |
@@ -610,6 +621,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | glossy | shiny | How a sauce looks once butter has melted into it, as in "until the sauce is glossy". |
 | Doneness | golden brown | golden-brown | The colour of fully baked pastry, or a baked topping, as in "The bottom of the pastry case should be golden brown" or "bake until the top is golden brown". |
 | Doneness | golden, but not brown | | For onions fried slowly: an even golden colour, well short of brown, as in "until the onions are soft and golden, but not brown". |
+| Doneness | hard-boiled | hard boiled, hardboiled, hard-cooked | For eggs simmered in their shells until the white and the yolk are both set, as in "simmer for 10 minutes, until hard-boiled". |
 | Doneness | looks like fine breadcrumbs | resembles breadcrumbs, sandy, like coarse meal | For butter blended into flour for pastry: fine and even, with no lumps of butter left, as in "until it looks like fine breadcrumbs, with no lumps of butter left". |
 | Doneness | looks like thick custard | custard-thick, custard consistency, like custard (on its own) | For a thick béchamel: it bubbles slowly and is smooth and thick, but still pourable, as in "until the sauce bubbles and looks like thick custard". Any thinner, and it soaks into the layer below as it bakes. |
 | Doneness | no longer pink in the middle | | The test for cooked chicken pieces, as in "until the chicken is no longer pink in the middle when you cut the biggest piece open". |
@@ -641,10 +653,10 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until a knife goes into them with a little resistance | | The test for cooked Thai aubergines: cooked through, but still slightly crunchy. |
 | Doneness | until a knife slides easily into the potatoes | until fork-tender | The test for cooked potatoes. |
 | Doneness | soft at the edges but still firm in the middle | half-cooked, part-cooked | The test for parboiled potatoes: a knife goes easily into the outside, but meets resistance in the middle, as in "until they're soft at the edges but still firm in the middle when you push in a knife". |
-| Doneness | cool enough to touch | cool enough to handle | For soaking water that started out boiling, as in "Soak until the water is cool enough to touch, at least 20 minutes". |
+| Doneness | cool enough to touch | cool enough to handle | For soaking water that started out boiling, as in "Soak until the water is cool enough to touch, at least 20 minutes", and for boiled potatoes before you peel them. |
 | Doneness | holds together when pressed | | For pastry blended with its liquid: a handful pressed together in your hand stays in one piece, rather than crumbling, as in "Press a handful of the pastry together in your hand: it should hold together". |
 | Doneness | pliable but still cool | | For pastry taken out of the fridge: soft enough to roll out without cracking, but still cool to the touch, as in "until it's pliable but still cool". |
-| Doneness | until cold | until chilled, until cool | For food cooled in ice water: cold all the way through, as in "leave it until cold, about 1 minute". |
+| Doneness | until cold | until chilled, until cool | For food cooled in ice water or cold water: cold all the way through, as in "leave it until cold, about 1 minute". |
 | Doneness | until crisp | until crispy | For dried chillies left to cool after they've been warmed in a microwave: they snap rather than bend, as in "Leave them to cool until crisp, about 1 minute". |
 | Doneness | until soft | until softened | |
 | Doneness | tender enough to break apart with a spoon | falling apart | The test for slow-cooked beef, as in "until the beef is tender enough to break apart with a spoon". |
@@ -827,6 +839,9 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Simmer the stock | Cook the stock, Boil the stock | |
 | Strain the stock | Sieve the stock | |
 | Simmer the potatoes | | |
+| Boil the eggs | Cook the eggs, Hard-boil the eggs | Simmering eggs in their shells until hard-boiled, then cooling them in cold water. |
+| Cook the carrots and peas | Boil the carrots and peas, Blanch the carrots and peas | Simmering frozen carrots and peas until tender, then cooling them under the cold tap and drying them, for a salad. |
+| Steam dry the potatoes | Dry the potatoes | Draining boiled potatoes and leaving them to steam dry in the hot, empty pan, then cooling them until they're cool enough to touch. |
 | Simmer the chicken | Cook the chicken, Poach the chicken | Simmering pieces of chicken in a curry sauce until they're cooked. |
 | Reduce the sauce | Boil down the sauce | |
 | Reduce the demi-glace | Boil down the demi-glace | |
@@ -842,10 +857,13 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Dust the goulash | Thicken the goulash, Flour the goulash | Dusting the layer of fat on top of a stew with flour near the end of cooking, then stirring it in, to thicken the sauce. |
 | Finish the chilli | Final touches | Lifting out the whole spices, then stirring in fresh herbs and lime juice off the heat. |
 | Finish the spaghetti | Toss the spaghetti, Finish the pasta | Stirring drained spaghetti and pasta water into its sauce until the sauce is a crema. |
+| Make the dressing | Mix the dressing, Prepare the dressing | Stirring together a salad's dressing, such as smetana with gherkin brine and seasonings. |
+| Dress the salad | Toss the salad, Mix the salad | Tossing a salad's ingredients in its dressing until they're evenly coated. |
 | Cool the pie | Chill the pie, Let the pie cool | Leaving a baked pie to cool, then refrigerating it until it sets. |
 | Refrigerate the goulash | Chill the goulash, Rest the goulash | Dividing a cooked stew between containers, flash cooling them in ice water and refrigerating it overnight before it's reheated. |
 | Refrigerate the hummus | Chill the hummus, Rest the hummus | Refrigerating blended hummus until it has firmed up enough to hold a swirl. |
 | Refrigerate the pastry | Chill the pastry, Rest the pastry | Pressing freshly made pastry into a disc, wrapping it in cling film and refrigerating it, so the gluten relaxes and the butter firms up. |
+| Refrigerate the salad | Chill the salad, Rest the salad | Refrigerating a dressed salad, so the potatoes soak up the dressing and the flavours blend. |
 | Sterilise the jars | Sterilize the jars, Prepare the jars | Washing jars and their lids, then boiling the jars for 10 minutes. |
 | Jar the chutney | Pot the chutney, Bottle the chutney, Fill the jars | Ladling hot chutney into sterilised jars and screwing the lids on straight away. |
 | Freeze the wild garlic | Store the wild garlic, Bag the wild garlic | Laying portions of blanched wild garlic flat in vacuum packing bags, vacuum packing them, then labelling and freezing them. |
@@ -984,6 +1002,8 @@ The values in **Origin**, and places mentioned elsewhere in a recipe.
 | Hungary | 🇭🇺 | Magyarország | |
 | Italy | 🇮🇹 | Italia | |
 | Mexico | 🇲🇽 | México | |
+| Poland | 🇵🇱 | Polska | |
+| Russia | 🇷🇺 | Russian Federation, Rossiya | |
 | Thailand | 🇹🇭 | Siam | |
 | United Kingdom | 🇬🇧 | UK, Britain, Great Britain | Made up of England, Scotland, Wales and Northern Ireland. Give the one a dish comes from as its **Region**, as in England. |
 | United States | 🇺🇸 | USA, US, America, United States of America | |
@@ -996,6 +1016,7 @@ The values in **Origin**, and places mentioned elsewhere in a recipe.
 | --- | --- | --- | --- |
 | Austria | Vienna | Wien | The capital of Austria. |
 | Italy | Naples | Napoli | A city in Campania, in southern Italy. |
+| Russia | Moscow | Moskva | The capital of Russia. |
 | Thailand | Central Thailand | central Thailand, the central plains | A capital C, because it's the name of a region. It includes Bangkok. |
 | Thailand | Southern Thailand | southern Thailand, South Thailand, the south of Thailand | A capital S, because it's the name of a region. |
 | United Kingdom | England | | One of the four countries of the United Kingdom. |
@@ -1037,6 +1058,8 @@ The website names at the start of each line in **Sources**, before the colon.
 
 | Website | Address | Don't use |
 | --- | --- | --- |
+| A Canadian Foodie | acanadianfoodie.com | Canadian Foodie (on its own), ACanadianFoodie |
+| Alice Zaslavsky | alicezaslavsky.com | Alice (on its own), Zaslavsky (on its own) |
 | America's Test Kitchen | americastestkitchen.com | Americas Test Kitchen, ATK |
 | Ana's Baking Chronicles | anasbakingchronicles.com | Anas Baking Chronicles |
 | Argiro Barbarigou | argiro.gr | Argiro (on its own), Argiro.gr |
@@ -1050,6 +1073,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | Costco UK | costco.co.uk | Costco (on its own) |
 | Delia Smith Recipes | deliasmithcooks.co.uk | Delia Smith (on its own), Delia Smith Cooks |
 | Don't Go Bacon My Heart | dontgobaconmyheart.co.uk | Dont Go Bacon My Heart |
+| Eating European | eatingeuropean.com | EatingEuropean |
 | Family recipe | | Handwritten recipe, Family's recipe |
 | Farmersgirl Kitchen | farmersgirlkitchen.co.uk | Farmers Girl Kitchen, Farmer's Girl Kitchen, FarmersgirlKitchen |
 | Food Standards Agency | food.gov.uk | FSA |
@@ -1071,8 +1095,10 @@ The website names at the start of each line in **Sources**, before the colon.
 | Little Vienna | lilvienna.com | Lil Vienna, Li'l Vienna |
 | Love the Kitchen | lovethekitchen.co.uk | Love The Kitchen, LoveTheKitchen |
 | M&S | marksandspencer.com | Marks & Spencer, Marks and Spencer |
+| Mama a Ja | mamaaja.sk | MamaaJa, Mama a ja |
 | Maximum Fun | maximumfun.org | MaxFun |
 | McVitie's | mcvities.com | McVities, McVitie |
+| Morrisons | groceries.morrisons.com | Morrison's, Wm Morrison |
 | My Greek Dish | mygreekdish.com | MyGreekDish |
 | My Jewish Learning | myjewishlearning.com | The Nosher, MyJewishLearning |
 | National Center for Home Food Preservation | nchfp.uga.edu | NCHFP, National Centre for Home Food Preservation |
@@ -1101,7 +1127,9 @@ The website names at the start of each line in **Sources**, before the colon.
 | TODAY | today.com | Today, TODAY.com |
 | Tom Cannavan's wine-pages.com | wine-pages.com | wine-pages (on its own), Wine Pages |
 | Top With Cinnamon | topwithcinnamon.com | Top with Cinnamon, TopWithCinnamon |
+| Toprecepty.cz | toprecepty.cz | TopRecepty, Top recepty |
 | USDA FoodData Central | fdc.nal.usda.gov | FoodData Central (on its own), FDC, USDA (on its own) |
+| Varecha | varecha.pravda.sk | Varecha.sk, Pravda Varecha |
 | Vialii Gardens | vialiigardens.co.uk | Vialii (on its own), Viallii Gardens |
 | Vienna Tourist Board | wien.info | WienTourismus, Wien Tourismus |
 | Waitrose | waitrose.com | Waitrose & Partners |
