@@ -25,19 +25,19 @@ A whole gammon joint simmered for hours in Coca-Cola with vegetables and spices,
 #### For the ham
 
 - 1 mild-cure gammon joint (about 4 kg)
-- 5 L Coca-Cola Original Taste (used in Steps 1 and 2)
-- 2 medium carrots, peeled and roughly chopped
-- 2 celery sticks, roughly chopped
+- 10 L Coca-Cola Original Taste (used in Steps 1 and 2)
+- 4 medium carrots, peeled and roughly chopped
+- 1 bunch celery sticks, roughly chopped
 - 2 onions, peeled
 - 2 cinnamon sticks
-- 2 bay leaves
+- 5 bay leaves
 - 1 tbsp black peppercorns
 
 #### For the glaze
 
-- 3 tbsp black treacle
-- 4 tsp English mustard powder
-- 4 tbsp demerara sugar
+- 130 g black treacle (about 6 tbsp)
+- 8 tsp English mustard powder
+- 110 g demerara sugar (about 8 tbsp)
 - About 270 whole cloves
 
 ## 🍳 Directions
@@ -48,7 +48,7 @@ Put the gammon in the pot, skin side down, and pour in enough of the Coca-Cola t
 
 Peel and roughly chop the carrots, roughly chop the celery, and peel the onions. Add to the pot with the cinnamon sticks, bay leaves and peppercorns.
 
-> **Tip:** The more snugly the gammon fits in the pot, the less Coca-Cola it takes to cover it, so in a wide pot, 5 L may not be enough.
+> **Tip:** The more snugly the gammon fits in the pot, the less Coca-Cola it takes to cover it, so in a narrow pot, you may not need all 10 L.
 
 #### Step 2: Simmer the gammon.
 
@@ -66,11 +66,11 @@ Carefully lift the ham out of the pot, and put it on a chopping board, skin side
 
 Score the fat with a knife in two directions, with lines about 1.5 cm apart, so they cross to make diamond shapes. Don't cut into the meat.
 
-#### Step 4: Massage in the glaze.
+#### Step 4: Drip on the glaze.
 
 Lift the ham into the roasting tray. Mix the treacle, mustard powder and sugar in a small bowl, until there are no lumps.
 
-Carefully massage the glaze into the scored fat and over the rest of the ham.
+Drip the glaze over the ham, starting at the top, until the ham is fully covered with the glaze.
 
 #### Step 5: Stud the ham with cloves.
 
