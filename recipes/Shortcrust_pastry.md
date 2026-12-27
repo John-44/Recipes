@@ -19,7 +19,7 @@ A rich, crumbly pastry of plain flour and butter, bound with an egg yolk and ice
 - ½ tsp fine sea salt
 - 100 g unsalted butter
 - 1 medium egg yolk
-- 1 tbsp ice water, plus 1 tbsp extra (only if needed, see Step 3)
+- 2 tbsp ice water
 
 ## 🍳 Directions
 
@@ -41,15 +41,15 @@ Put the flour and salt in the cold Twister jar, then add the butter. Put the lid
 
 #### Step 3: Blend in the egg yolk.
 
-Add the yolk and 1 tbsp of the ice water to the jar. Put the lid back on and pulse until it starts to clump together, about 8–10 times, turning the lid anticlockwise as before. Don't blend it any more than that.
+Add the yolk and 2 tbsp of the ice water to the jar. Put the lid back on and pulse only 3–4 times, turning the lid anticlockwise as before. Be careful not to stall the blender: if the blades slow down, stop straight away.
 
-Press a handful of the pastry together in your hand: it should hold together. If it's too dry and crumbly to hold together, add the extra 1 tbsp of ice water and pulse 2–3 times more.
+Scrape the pastry out of the jar onto a work surface, and squidge it together by hand until the mix is homogeneous, with no dry bits or streaks of yolk left.
 
 > **Tip:** Too much water, or blending for too long once it's in, makes the pastry tough and makes it shrink in the oven. Too little, and it cracks when you roll it out.
 
 #### Step 4: Refrigerate the pastry.
 
-Scrape the pastry out of the jar onto a work surface, and press it together with your hands into a smooth ball, handling it as little as you can. Flatten it into a disc about 2 cm thick, wrap it tightly in cling film and refrigerate it for at least 2 hours.
+Press the pastry together with your hands into a smooth ball, handling it as little as you can. Flatten it into a disc about 2 cm thick, wrap it tightly in cling film and refrigerate it for at least 2 hours.
 
 > **Tip:** Time in the fridge lets the gluten in the flour relax, so the pastry doesn't shrink in the oven, and firms the butter so it's easier to roll out.
 
@@ -89,8 +89,8 @@ Shortcrust pastry grew out of the paste of flour, oil and water that the Romans 
 
 ## 📚 Sources
 
-- Blendtec: [Pie Crust Recipe](https://www.blendtec.com/blogs/recipes/twister-pie-crust). Making it in the Twister jar: refrigerating the jar first, using very cold butter, pulsing the flour, salt and butter 10–12 times, then 8–10 times once the liquid is in, turning the lid anticlockwise while it blends, not overblending, pressing the pastry into a smooth disc and wrapping it in cling film, and refrigerating it for at least 2 hours.
-- Top With Cinnamon: [Shortcrust Pastry Recipe](https://topwithcinnamon.com/shortcrust-pastry-recipe/). The amounts of flour, butter and salt, putting the mixture in the freezer if it gets too warm as you mix it, using just the egg yolk for a richer, more crumbly pastry, adding it with 1 tbsp ice water and 1 tbsp more only if the pastry won't hold together when pressed, refrigerating it so the gluten relaxes and it doesn't shrink, letting it soften until it's pliable but still cool before rolling it out, that it cracks if it's too cold, wrapping it tightly so it doesn't turn grey, and freezing it for up to 3 months.
+- Blendtec: [Pie Crust Recipe](https://www.blendtec.com/blogs/recipes/twister-pie-crust). Making it in the Twister jar: refrigerating the jar first, using very cold butter, pulsing the flour, salt and butter 10–12 times, turning the lid anticlockwise while it blends, not overblending, pressing the pastry into a smooth disc and wrapping it in cling film, and refrigerating it for at least 2 hours.
+- Top With Cinnamon: [Shortcrust Pastry Recipe](https://topwithcinnamon.com/shortcrust-pastry-recipe/). The amounts of flour, butter and salt, putting the mixture in the freezer if it gets too warm as you mix it, using just the egg yolk for a richer, more crumbly pastry, adding it with up to 2 tbsp ice water, bringing the pastry together by hand on the work surface, refrigerating it so the gluten relaxes and it doesn't shrink, letting it soften until it's pliable but still cool before rolling it out, that it cracks if it's too cold, wrapping it tightly so it doesn't turn grey, and freezing it for up to 3 months.
 - Katy Carr: [my grandma's shortcrust pastry recipe](https://katycarr.com/2009/08/01/how-to-make-the-perfect-shortcrust-pastry/). Sifting the flour with the salt, keeping everything cold, using twice as much flour as butter, an egg yolk for a richer pastry, ice water, and that too much water makes the pastry sticky while too little makes it crumble.
 - Good Food: [How to make shortcrust pastry](https://www.bbcgoodfood.com/videos/techniques/how-make-shortcrust-pastry-video). Pulsing the flour and butter until they look like fine breadcrumbs, pressing the pastry into a disc, keeping it for up to 2 days in the fridge, and that warm butter makes the pastry greasy, too much liquid stops it being light and crumbly, and overworking it makes it tough.
 - Great British Chefs: [The history of pastry](https://www.greatbritishchefs.com/features/history-of-pastry). The Romans' paste of flour, oil and water, which wasn't meant to be eaten, medieval cooks adding egg yolks to their pastry, and the pastry cases in *The Forme of Cury*, the earliest known cookbook in English, for the **Origin**.
