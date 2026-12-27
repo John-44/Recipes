@@ -15,17 +15,17 @@ A creamy salad of potatoes, carrots and peas, hard-boiled eggs, sweet-sour gherk
 ## 🥕 Ingredients
 
 - 600 g Charlotte or other waxy potatoes, unpeeled (about 8 of a similar size)
-- 1½ tsp fine sea salt (used in Steps 1 and 6), plus extra to taste
+- 2 tsp fine sea salt (used in Steps 1 and 6), plus extra to taste
 - 4 medium eggs
 - 300 g frozen carrots and peas (or frozen mixed vegetables)
 - 150 g frozen peas
-- 200 g sweet-sour gherkins, cut into 1 cm chunks
+- 250 g sweet-sour gherkins, cut into 1 cm chunks
 - 1 small sweet onion (about 100 g), finely chopped
 - 10 g dill, finely chopped (about 50 sprigs) (used in Steps 6 and 10)
-- 3 tbsp gherkin brine, plus extra to taste
+- 4 tbsp gherkin brine, plus extra to taste
 - ¼ tsp English mustard powder
 - 300 g smetana (or 200 g soured cream and 100 ml double cream), plus extra to taste
-- ½ tsp freshly ground black pepper, plus extra to taste
+- 1 tsp freshly ground black pepper, plus extra to taste
 
 ## 🍳 Directions
 
@@ -65,7 +65,7 @@ Peel the potatoes: the skins should rub off with your fingers, or use a small kn
 
 #### Step 6: Make the dressing.
 
-While the potatoes cool, put the gherkin brine in a large bowl, and stir in the mustard powder until there are no lumps. Stir in the smetana (or the soured cream and double cream), the pepper, the rest of the salt (½ tsp) and the chopped dill, apart from the 1 tbsp you kept back.
+While the potatoes cool, put the gherkin brine in a large bowl, and stir in the mustard powder until there are no lumps. Stir in the smetana (or the soured cream and double cream), the pepper, the rest of the salt (1 tsp) and the chopped dill, apart from the 1 tbsp you kept back.
 
 #### Step 7: Dress the salad.
 
@@ -88,7 +88,7 @@ Spoon the salad into a serving bowl, and scatter with the dill you kept back. Se
 ## 📝 Notes and substitutions
 
 - **Sweet-sour gherkins:** Packs may say sweet, or sweet and sour, so check the ingredients for sugar. Large cucumbers pickled in sweetened vinegar work just as well.
-- **Smetana:** Larger supermarkets sell Polish smetana, often labelled "sour cream", with 18% fat. If you can't find it, the mix of soured cream and double cream is richer than soured cream alone, and closer to smetana.
+- **Smetana:** Larger supermarkets sell Polish smetana, often labelled "sour cream", with 18% fat, and specialist Russian shops sell smetana with 30% fat. If you can't find it, the mix of soured cream and double cream is richer than soured cream alone, and closer to smetana.
 
 ## 🫙 Storage and make-ahead
 
