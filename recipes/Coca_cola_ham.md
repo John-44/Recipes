@@ -2,7 +2,7 @@
 
 ![Oil painting of a glazed ham studded with cloves, with slices cut from it, beside a bottle of Coca-Cola on the porch of a Southern house overlooking a river](../images/Coca_cola_ham.webp)
 
-A whole gammon joint simmered for hours in Coca-Cola with vegetables and spices, then skinned, coated in a glaze of black treacle, English mustard powder and demerara sugar, studded with cloves and roasted until sticky. The long simmer makes the ham tender and juicy, and the Coca-Cola gives it a gentle sweetness. The glaze is dark and sweet, with a kick of mustard and the warmth of cloves. Serve it hot in slices, or cold in sandwiches.
+A whole gammon joint simmered for hours in Coca-Cola with vegetables and spices, then skinned, studded with cloves, coated in a glaze of black treacle, English mustard powder and demerara sugar, and roasted until sticky. The long simmer makes the ham tender and juicy, and the Coca-Cola gives it a gentle sweetness. The glaze is dark and sweet, with a kick of mustard and the warmth of cloves. Serve it hot in slices, or cold in sandwiches.
 
 | Prep time | Cook time | Total time | Servings |
 | --- | --- | --- | --- |
@@ -35,10 +35,10 @@ A whole gammon joint simmered for hours in Coca-Cola with vegetables and spices,
 
 #### For the glaze
 
+- About 270 whole cloves
 - 130 g black treacle (about 6 tbsp)
 - 8 tsp English mustard powder
 - 110 g demerara sugar (about 8 tbsp)
-- About 270 whole cloves
 
 ## 🍳 Directions
 
@@ -66,15 +66,15 @@ Carefully lift the ham out of the pot, and put it on a chopping board, skin side
 
 Score the fat with a knife in two directions, with lines about 1.5 cm apart, so they cross to make diamond shapes. Don't cut into the meat.
 
-#### Step 4: Drip on the glaze.
+#### Step 4: Stud the ham with cloves.
+
+Stud every point where the score lines cross with a clove.
+
+#### Step 5: Drip on the glaze.
 
 Lift the ham into the roasting tray. Mix the treacle, mustard powder and sugar in a small bowl, until there are no lumps.
 
 Drip the glaze over the ham, starting at the top, until the ham is fully covered with the glaze.
-
-#### Step 5: Stud the ham with cloves.
-
-Stud every point where the score lines cross with a clove.
 
 #### Step 6: Roast the ham.
 

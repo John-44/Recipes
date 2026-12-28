@@ -608,8 +608,8 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Joints | skin side down | skin-side down, skin down | With the skin facing down, as in "Put the gammon in the pot, skin side down". Turned the other way up, it's skin side up. |
 | Joints | cut off the skin | remove the skin, cut away the skin, skin (as a verb) | For a cooked ham: slice the skin away with a sharp knife, as in "Use a sharp knife to cut off the skin, leaving a layer of fat". |
 | Joints | score | slash | Cut lines into fat or skin, without cutting into the meat, as in "Score the fat with a knife in two directions". |
-| Joints | drip | | Let a thick glaze fall slowly over food, so it runs down and covers it, as in "Drip the glaze over the ham, starting at the top". Not drizzle, which is pouring in a thin stream. |
 | Joints | stud | | Push whole cloves into meat or fat, as in "Stud every point where the score lines cross with a clove". |
+| Joints | drip | | Let a thick glaze fall slowly over food, so it runs down and covers it, as in "Drip the glaze over the ham, starting at the top". Not drizzle, which is pouring in a thin stream. |
 | Joints | baste | | Spoon the glaze or juices from the tray back over meat as it roasts. The first time, explain it in brackets, as in "basting it halfway through (spooning the glaze and juices from the roasting tray back over the ham)". |
 | Doneness | the raw {ingredient} smell has gone | no longer smells raw | For frying curry paste, as in "the raw shallot and garlic smell has gone", and boiling wine, as in "until the raw wine smell has gone". |
 | Doneness | until fragrant | until aromatic | |
@@ -832,8 +832,8 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Fill the pot | Fill the pan, Cover the gammon | Putting a joint of meat in the pot, covering it with liquid, and adding the vegetables and spices it simmers with. |
 | Simmer the gammon | Boil the gammon, Boil the ham, Poach the gammon | The long simmer, with the lid on, that cooks a gammon joint until it's tender. |
 | Skin and score the ham | Remove the skin, Score the ham | Cutting the skin off a cooked ham, leaving a layer of fat, then scoring the fat in a diamond pattern. |
-| Drip on the glaze | Glaze the ham, Drizzle on the glaze | Mixing a glaze and dripping it over a scored ham, starting at the top, until the ham is fully covered. |
 | Stud the ham with cloves | Add the cloves, Clove the ham | Pushing a whole clove into every point where the score lines cross. |
+| Drip on the glaze | Glaze the ham, Drizzle on the glaze | Mixing a glaze and dripping it over a scored ham, starting at the top, until the ham is fully covered. |
 | Roast the ham | Bake the ham, Cook the ham | Roasting a glazed ham, basting it halfway through, until the glaze is sticky and bubbling. |
 | Simmer the beef bones | Boil the bones | Simmering unroasted beef bones on their own, to draw out their gelatine before the rest of a stock goes in. |
 | Simmer the stock | Cook the stock, Boil the stock | |
