@@ -218,7 +218,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Seasonings | Worcestershire sauce | Worcestershire sauce | Worcester sauce, Worcestershire (on its own) | A tangy, savoury sauce made with vinegar, molasses, tamarind and anchovies. UK brands usually contain barley malt vinegar, so it isn't gluten-free, and the anchovies mean it isn't vegetarian. |
 | Seasonings | apple cider vinegar | cider vinegar | ACV | Vinegar made from apples. Packs may call it cider vinegar. |
 | Seasonings | balsamic vinegar | balsamic vinegar | balsamic (on its own), aceto balsamico | Sour and slightly sweet. Not balsamic glaze, which is thicker and sweeter. |
-| Seasonings | gherkin brine | brine | pickle water, pickle juice, gherkin juice, gherkin vinegar | The sweetened vinegar that sweet-sour gherkins are sold in, taken from their jar, as in "3 tbsp gherkin brine". |
+| Seasonings | gherkin brine | brine | pickle water, pickle juice, gherkin juice, gherkin vinegar | The sweetened vinegar that sweet-sour gherkins are sold in, taken from their jar, as in "4 tbsp gherkin brine". |
 | Seasonings | malt vinegar | vinegar | brown malt vinegar, brown vinegar, chip shop vinegar | Brown vinegar brewed from barley, which is one of the cereals containing gluten. Distilled malt vinegar is clear, and would need its own term. Not non-brewed condiment, a cheaper vinegar substitute for seasoning chips. |
 | Seasonings | mayonnaise | mayonnaise | mayo | Ready-made, sold in jars. It contains eggs. |
 | Seasonings | sherry vinegar | sherry vinegar | Jerez vinegar, vinagre de Jerez | Vinegar made from sherry, with a mellow, nutty flavour. |
@@ -243,7 +243,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Liquids | double cream | cream | | Cream with at least 48% fat, sold in pots. Richer than whipping cream. |
 | Liquids | whipping cream | cream | heavy cream, heavy whipping cream | Cream with at least 35% fat, sold in pots. It's the nearest UK match to US heavy cream. Double cream is richer. |
 | Liquids | coconut cream | coconut cream | | Thicker and richer than coconut milk, and sold in cartons and cans. Not the thick part from the top of a can of coconut milk, or creamed coconut, which is a hard block. |
-| Liquids | smetana | smetana | śmietana, smitana | Soured cream as it's made in Eastern Europe, sold in pots. Polish brands are sold in larger supermarkets, often labelled "sour cream", with 18% fat. In Czech and Slovak, smetana on its own can mean fresh cream, so look for *zakysaná smetana* or *kyslá smotana*. Soured cream mixed with double cream can stand in for it. |
+| Liquids | smetana | smetana | śmietana, smitana | Soured cream as it's made in Eastern Europe, sold in pots. Polish brands are sold in larger supermarkets, often labelled "sour cream", with 18% fat, and specialist Russian shops sell smetana with 30% fat. In Czech and Slovak, smetana on its own can mean fresh cream, so look for *zakysaná smetana* or *kyslá smotana*. Soured cream mixed with double cream can stand in for it. |
 | Liquids | soured cream | soured cream | sour cream | Thick, tangy cream, sold in pots. |
 | Liquids | Greek yogurt | yogurt | Greek yoghurt, strained yogurt | Thick, strained yogurt, made in Greece and sold in pots. Over 4 tbsp, weigh it, as in "100 g Greek yogurt". Yogurt from a Greek brand that's made elsewhere, and Greek-style yogurt, would need their own terms. |
 | Liquids | full-fat coconut milk | coconut milk | full fat coconut milk | The canned kind, not the coconut drinks sold in cartons. Reduced-fat (light) coconut milk won't crack. Coconut cream and creamed coconut are different products. Its thick top layer is "the thick part from the top of the can". |
@@ -932,6 +932,7 @@ Where to buy ingredients, as named in **Notes and substitutions**.
 | Greek delis | Greek shops, Greek grocers | For Greek ingredients, such as kefalotyri, as in "Buy kefalotyri from a Greek deli or online". |
 | Indian grocers | Indian shops, Indian supermarkets | For Indian ingredients, such as Kashmiri chillies. |
 | Ottolenghi | Ottolenghi shop | Ottolenghi's online shop, which sells other brands as well as its own, as in "Al Arz tahini, sold by Ottolenghi". |
+| specialist Russian shops | Russian delis, Russian grocers, Russian supermarkets | For Russian ingredients, such as smetana with 30% fat. |
 | supermarkets | grocery stores | Mainstream UK supermarkets, as in "sold in larger supermarkets and online". |
 | Waitrose | Waitrose & Partners | A UK supermarket, as in "sold at Waitrose". |
 | online | on the internet | As in "in Asian supermarkets or online". |
