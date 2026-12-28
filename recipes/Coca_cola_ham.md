@@ -10,7 +10,7 @@ A whole gammon joint simmered for hours in Coca-Cola with vegetables and spices,
 
 ## 📌 Before you start
 
-- Buy a mild-cure gammon joint. A saltier one may need soaking for 8–12 hours first (see **Mild-cure gammon joint**).
+- Buy a smoked mild-cure gammon joint. A saltier one may need soaking for 8–12 hours first (see **Smoked mild-cure gammon joint**).
 - Buy Coca-Cola Original Taste, not Diet Coke or Coca-Cola Zero Sugar (see **Coca-Cola Original Taste**).
 
 ## 🔪 Equipment
@@ -24,7 +24,7 @@ A whole gammon joint simmered for hours in Coca-Cola with vegetables and spices,
 
 #### For the ham
 
-- 1 mild-cure gammon joint (about 4 kg)
+- 1 smoked mild-cure gammon joint (about 4 kg)
 - 10 L Coca-Cola Original Taste (used in Steps 1 and 2)
 - 4 medium carrots, peeled and roughly chopped
 - 1 bunch celery sticks, roughly chopped
@@ -46,7 +46,7 @@ A whole gammon joint simmered for hours in Coca-Cola with vegetables and spices,
 
 Put the gammon in the pot, skin side down, and pour in enough of the Coca-Cola to cover it completely. Keep the rest for Step 2.
 
-Peel and roughly chop the carrots, roughly chop the celery, and peel the onions. Add to the pot with the cinnamon sticks, bay leaves and peppercorns.
+Peel the carrots, roughly chop the carrots and celery, and peel the onions. Add to the pot with the cinnamon sticks, bay leaves and peppercorns.
 
 > **Tip:** The more snugly the gammon fits in the pot, the less Coca-Cola it takes to cover it, so in a narrow pot, you may not need all 10 L.
 
@@ -86,7 +86,7 @@ Take the ham out of the oven and leave it to rest for 10 minutes. Then carve it 
 
 ## 📝 Notes and substitutions
 
-- **Mild-cure gammon joint:** It doesn't need soaking, but other gammon, such as from a butcher, can be much saltier. Fry a small slice for 2 minutes a side and taste it, and if it's very salty, soak the joint in cold water in the fridge for 8–12 hours before Step 1.
+- **Smoked mild-cure gammon joint:** It doesn't need soaking, but other gammon, such as from a butcher, can be much saltier. Fry a small slice for 2 minutes a side and taste it, and if it's very salty, soak the joint in cold water in the fridge for 8–12 hours before Step 1.
 - **Coca-Cola Original Taste:** It must be normal Coca-Cola, not Diet or Zero Sugar, because sweeteners can turn bitter when cooked.
 - **English mustard powder:** This recipe uses Colman's Mustard, sold in small yellow tins.
 
