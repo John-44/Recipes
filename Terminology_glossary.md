@@ -507,7 +507,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | --- | --- | --- |
 | Before cooking | Getting ingredients ready to cook, such as soaking | In the order you'd do them |
 | Blending and grinding | Blending, grinding and pounding | Electric first, then by hand; A to Z within each |
-| Mixing | Whisking and whipping | Gentlest to most vigorous |
+| Mixing | Whisking, whipping and squidging | With a whisk first, gentlest to most vigorous, then with only your hands, A to Z |
 | Pastry and baking | Rolling out pastry, lining a dish with it, filling and topping the dish, and baking it | In the order you'd do them |
 | Heat levels | How hot the hob is | Least heat to most |
 | Heating liquids | Simmering and boiling | Least heat to most |
@@ -551,12 +551,14 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Blending and grinding | grind | blitz, pulverise | Dry ingredients, such as toasted spices, to a powder, as in "grind to a fine powder". |
 | Blending and grinding | on the highest speed | on high, at full speed, on full power | For a high-speed blender, as in "Blend on the highest speed for 30 seconds". |
 | Blending and grinding | on the lowest speed | on low, at low speed, at the slowest speed | For a high-speed blender, when something should only be lightly blended, such as extra virgin olive oil, as in "blend on the lowest speed just until it's mixed in". |
-| Blending and grinding | pulse | | Run a blender in short bursts, using its pulse button, as in "pulse 2–3 times more". |
+| Blending and grinding | pulse | | Run a blender in short bursts, using its pulse button, as in "pulse only 3–4 times". |
 | Blending and grinding | scrape down the sides | | While blending, as in "then stop and scrape down the sides". |
+| Blending and grinding | stall | jam, seize up | What a blender does when the mixture is too stiff for its blades to turn, as in "Be careful not to stall the blender". |
 | Blending and grinding | turn the lid anticlockwise | twist the lid, turn the lid counter-clockwise | For a Blendtec Twister jar, whose lid scrapes the sides as it turns, as in "keep turning the lid anticlockwise the whole time it's blending". |
 | Blending and grinding | crush | bash, smash | Break dry food into crumbs by hitting it, as in "hit them repeatedly with the rubber mallet until the biscuits are fine crumbs". |
 | Mixing | whisk | beat | Stir briskly with a whisk, as in "whisk until smooth". For cream, use whip. |
 | Mixing | whip | whisk (for cream) | Work air into cream with a whisk until it thickens and holds its shape, as in "whip the cream until it holds soft peaks". |
+| Mixing | squidge | squish | Press and squeeze pastry together with only your hands, just until it's mixed, as in "squidge it together by hand until the mix is homogeneous". |
 | Pastry and baking | roll out | | Roll pastry flat with a rolling pin, as in "Roll out the pastry". |
 | Pastry and baking | dust | sprinkle with flour, flour (as a verb) | Scatter a thin layer of flour over pastry or a work surface, so the pastry doesn't stick, as in "Dust the top of the pastry with flour" or "a work surface dusted with flour". Also scatter flour over the layer of fat on top of a stew, then stir it in to thicken it, as in "dust the layer of fat with the flour". |
 | Pastry and baking | line | | Cover the inside of a dish with pastry, or of a pastry case with foil, as in "Line the pie dish". |
@@ -631,7 +633,6 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until it coats the back of a spoon | until nappe, until syrupy | For a reduced sauce, such as demi-glace. For a thick sauce, such as béchamel, write "thickly coats". The first time, explain it in brackets, as in "until it coats the back of a spoon (when you draw a finger through it, the line stays clear)". |
 | Doneness | until it darkens a shade | until it deepens in colour, a shade darker | For frying curry paste: its colour deepens slightly as it cooks. Also for toasting whole spices and dried chillies, as in "until they're fragrant and darken a shade". |
 | Doneness | until it holds soft peaks | to soft peaks, until soft peaks form | For whipped cream: when you lift out the whisk, the cream forms a peak that flops over at the tip. The first time, explain it in brackets. |
-| Doneness | until it starts to clump together | until it forms a dough, until it comes together | For pastry blended with its liquid: the crumbs start to stick together in small clumps, but haven't formed a ball. |
 | Doneness | until it starts to smoke | until smoking, smoking hot | For heating fat in a pan before searing. |
 | Doneness | until it steams | until steaming, until scalding | For heating milk without letting it boil: steam rises from it, with small bubbles at the edge, as in "until it steams, with small bubbles at the edge". |
 | Doneness | until it wilts | until wilted | For leaves stirred into hot food, such as Thai basil: they go soft and limp, as in "stir in the Thai basil until it wilts". |
@@ -643,7 +644,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until the fruit is bubbling in the centre | until bubbly, bubbling in the middle | For a baked fruit filling under a topping: the juices bubble up in the middle of the dish, not just at the edges. |
 | Doneness | until the glaze is sticky and bubbling | until caramelised, until burnished | For a sugary glaze roasted on meat: thick and tacky, and bubbling all over. |
 | Doneness | until the juices have been absorbed | until reduced, until the liquid has evaporated | For a meat sauce simmered uncovered until it's thick. The first time, explain it in brackets, as in "until the juices have been absorbed (when you drag a spoon across the bottom of the pan, no liquid runs into the gap)". |
-| Doneness | until the mix is homogeneous | until evenly mixed | For butter mixed into a crumble topping with your fingers: evenly mixed all through, with no lumps of butter left. |
+| Doneness | until the mix is homogeneous | until evenly mixed | For butter mixed into a crumble topping with your fingers: evenly mixed all through, with no lumps of butter left. Also for pastry squidged together by hand, with no dry bits or streaks of yolk left. |
 | Doneness | until the mushrooms have released all their liquid | | For mushrooms cooked with the lid on: their juices pool in the pan. |
 | Doneness | until the oil turns orange | | For frying prawn heads: their head fat colours the oil. |
 | Doneness | until the sauce stops bubbling | | For a sauce taken off the heat before the butter goes in, as in "wait until the sauce stops bubbling". A cast iron skillet holds its heat, so this can take a while. |
@@ -654,7 +655,6 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until a knife slides easily into the potatoes | until fork-tender | The test for cooked potatoes. |
 | Doneness | soft at the edges but still firm in the middle | half-cooked, part-cooked | The test for parboiled potatoes: a knife goes easily into the outside, but meets resistance in the middle, as in "until they're soft at the edges but still firm in the middle when you push in a knife". |
 | Doneness | cool enough to touch | cool enough to handle | For soaking water that started out boiling, as in "Soak until the water is cool enough to touch, at least 20 minutes", and for boiled potatoes before you peel them. |
-| Doneness | holds together when pressed | | For pastry blended with its liquid: a handful pressed together in your hand stays in one piece, rather than crumbling, as in "Press a handful of the pastry together in your hand: it should hold together". |
 | Doneness | pliable but still cool | | For pastry taken out of the fridge: soft enough to roll out without cracking, but still cool to the touch, as in "until it's pliable but still cool". |
 | Doneness | until cold | until chilled, until cool | For food cooled in ice water or cold water: cold all the way through, as in "leave it until cold, about 1 minute". |
 | Doneness | until crisp | until crispy | For dried chillies left to cool after they've been warmed in a microwave: they snap rather than bend, as in "Leave them to cool until crisp, about 1 minute". |
@@ -730,7 +730,7 @@ The short notes in brackets near the end of an ingredient line, after any prepar
 | (or store-bought, see Notes) | (or shop-bought), (or ready-made) | For a linked recipe that cooks can buy instead. Give the details in **Notes and substitutions**. |
 | (at room temperature) | (room temperature), (room temp) | For eggs and other ingredients from the fridge that should warm up before you use them. Say in a step when to take them out, as in "While it bakes, take the eggs out of the fridge". |
 | (not fresh) | | For a ground spice that's easy to confuse with its fresh form, as in "¾ tsp ground ginger (not fresh)". |
-| (only if needed, see Step {number}) | (optional), (just in case), (if needed) | For a fallback the cook only needs if something goes wrong, so they still have it to hand, as in "1 tbsp coconut oil (only if needed, see Step 3)". For a fallback on top of an amount the cook always uses, put "plus {amount} extra" before it, as in "1 tbsp ice water, plus 1 tbsp extra (only if needed, see Step 3)". |
+| (only if needed, see Step {number}) | (optional), (just in case), (if needed) | For a fallback the cook only needs if something goes wrong, so they still have it to hand, as in "1 tbsp coconut oil (only if needed, see Step 3)". |
 | (optional) | (if you like), (if using) | For something the cook can leave out. In the directions, it also goes after the title of a step the cook can leave out, and after what that step cooked when a later step adds it, as in "add the kidney beans and the mushrooms (optional)". An ingredient that's only used with an optional one doesn't get it: say what it's for after a comma instead, as in "30 g unsalted butter, for the mushrooms". |
 | (thawed) | (defrosted) | For an ingredient that's always frozen, thawed before you start, as in "1 portion Blanched Wild Garlic (thawed)". For one that may not be frozen, use (thawed if frozen). |
 | (thawed if frozen) | (defrosted if frozen) | |
@@ -780,7 +780,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Mix the dry ingredients | Combine the dry ingredients | |
 | Mix in the butter | Add the butter | Mixing very soft butter into a crumble topping with your fingers. Rubbing cold butter into flour would need its own title. |
 | Blend in the butter | Add the butter, Cut in the butter | Blending very cold butter into flour in a high-speed blender, until it looks like fine breadcrumbs. |
-| Blend in the egg yolk | Add the egg yolk, Add the liquid | Blending an egg yolk and ice water into flour and butter, until the pastry starts to clump together. |
+| Blend in the egg yolk | Add the egg yolk, Add the liquid | Briefly blending an egg yolk and ice water into flour and butter, then squidging the pastry together by hand until the mix is homogeneous. |
 | Line the pie dish | Line the tin, Line the dish | Rolling out pastry, lining a pie dish with it and crimping the edge. |
 | Blind bake the pastry case | Bake blind, Blind-bake the crust, Prebake the pastry | |
 | Make the filling | Mix the filling, Prepare the filling | |
