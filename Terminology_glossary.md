@@ -507,7 +507,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | --- | --- | --- |
 | Before cooking | Getting ingredients ready to cook, such as soaking | In the order you'd do them |
 | Blending and grinding | Blending, grinding and pounding | Electric first, then by hand; A to Z within each |
-| Mixing | Squidging, whisking and whipping | Gentlest to most vigorous |
+| Mixing | Whisking, whipping and squidging | With a whisk first, gentlest to most vigorous, then with only your hands, A to Z |
 | Pastry and baking | Rolling out pastry, lining a dish with it, filling and topping the dish, and baking it | In the order you'd do them |
 | Heat levels | How hot the hob is | Least heat to most |
 | Heating liquids | Simmering and boiling | Least heat to most |
@@ -556,9 +556,9 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Blending and grinding | stall | jam, seize up | What a blender does when the mixture is too stiff for its blades to turn, as in "Be careful not to stall the blender". |
 | Blending and grinding | turn the lid anticlockwise | twist the lid, turn the lid counter-clockwise | For a Blendtec Twister jar, whose lid scrapes the sides as it turns, as in "keep turning the lid anticlockwise the whole time it's blending". |
 | Blending and grinding | crush | bash, smash | Break dry food into crumbs by hitting it, as in "hit them repeatedly with the rubber mallet until the biscuits are fine crumbs". |
-| Mixing | squidge | squish | Press and squeeze pastry together with your hands, just until it's mixed, as in "squidge it together by hand until the mix is homogeneous". |
 | Mixing | whisk | beat | Stir briskly with a whisk, as in "whisk until smooth". For cream, use whip. |
 | Mixing | whip | whisk (for cream) | Work air into cream with a whisk until it thickens and holds its shape, as in "whip the cream until it holds soft peaks". |
+| Mixing | squidge | squish | Press and squeeze pastry together with only your hands, just until it's mixed, as in "squidge it together by hand until the mix is homogeneous". |
 | Pastry and baking | roll out | | Roll pastry flat with a rolling pin, as in "Roll out the pastry". |
 | Pastry and baking | dust | sprinkle with flour, flour (as a verb) | Scatter a thin layer of flour over pastry or a work surface, so the pastry doesn't stick, as in "Dust the top of the pastry with flour" or "a work surface dusted with flour". Also scatter flour over the layer of fat on top of a stew, then stir it in to thicken it, as in "dust the layer of fat with the flour". |
 | Pastry and baking | line | | Cover the inside of a dish with pastry, or of a pastry case with foil, as in "Line the pie dish". |
