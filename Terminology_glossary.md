@@ -100,6 +100,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Meat | boneless, skinless chicken thighs | chicken | chicken thigh fillets, skinless boneless chicken thighs | |
 | Meat | chicken carcasses | carcasses | chicken frames, chicken bones | Raw: what's left of a chicken once the breasts, legs and wings are cut off. Butchers sell them cheaply. |
 | Meat | meat trim | meat trim | meat trimmings, meat scraps, offcuts | Raw offcuts of any meat, such as the edges trimmed off steaks and joints. |
+| Fish | anchovy fillets in olive oil | anchovies | anchovies in oil, oil-packed anchovies, tinned anchovies | Small oily fish, cured in salt, filleted and packed in olive oil, sold in 50 g cans and small jars. Count in fillets, with a rough weight, as in "6 anchovy fillets in olive oil, drained and finely chopped (about 20 g once prepared)". Anchovies packed in salt taste stronger, and would need their own term. Not vegetarian. |
 | Seafood | head fat | head fat | tomalley, prawn fat, man goong | The prawn's hepatopancreas: the soft, orange organ in its head, which holds much of its flavour. The first time, write "the rich hepatopancreas (head fat)". |
 | Seafood | raw king prawns | prawns | shrimp, jumbo prawns | Raw, not cooked. "Shrimp" is right only in Thai fermented shrimp paste and dried shrimp paste. When the amount is their weight after peeling, write "peeled raw king prawns". For prawns bought whole, with their heads and shells on, write "whole head-on prawns", and for prawns with shells but no heads, "shell-on prawns". |
 | Eggs | egg yolks | yolks | | The yolks of hen's eggs, separated from the whites. Give the egg size, as in "3 medium egg yolks". |
@@ -111,6 +112,8 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Cheese | vegetarian Italian-style hard cheese | hard cheese | vegetarian Parmesan, vegetarian hard Italian style cheese | A hard cheese for grating, like Parmesan but made with vegetarian rennet. Check that the pack says it's suitable for vegetarians. |
 | Vegetables | aubergines | aubergines | eggplants, eggplant, brinjals | The large, dark purple kind. Give a rough count after the weight, as in "1.25 kg aubergines (about 4)". Not Thai aubergines, which are small, round and green. |
 | Vegetables | bamboo shoots | bamboo shoots | bamboo (on its own), bamboo sprouts | Canned in water, usually sliced or in strips. Cans vary in size, so give the size and the weight once drained, as in "1 can (540 g) bamboo shoots, drained (about 280 g once drained)". Fresh ones would need their own term. |
+| Vegetables | capers in brine | capers | pickled capers, capers in vinegar | Capers packed in salted water, usually with vinegar, and sold in jars. A swap for capers in salt, but don't soak them. |
+| Vegetables | capers in salt | capers | salted capers, salt-packed capers | The flower buds of the caper bush, cured and packed in dry salt. Soak them before they go in, as in "3 tbsp capers in salt, soaked and rinsed". Not capers in brine, which are sharper. |
 | Vegetables | carrots | carrots | | Give a size, as in "2 large carrots". |
 | Vegetables | celery heart | celery heart | inner celery, celery core | The pale yellow inner stalks and leaves from the middle of a head of celery, with a subtler flavour than celery sticks. |
 | Vegetables | celery sticks | celery | celery stalks, celery ribs | The darker green outer stalks of a head of celery. Count in sticks, as in "3 celery sticks", or in bunches as sold in shops, as in "1 bunch celery sticks". |
@@ -120,6 +123,8 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Vegetables | frozen carrots and peas | carrots and peas | peas and carrots, carrot and pea mix | A frozen mix of diced carrots and peas, sold in bags. Cook it before eating it, even in a cold salad. Not frozen mixed vegetables, which also have green beans and sweetcorn. |
 | Vegetables | frozen mixed vegetables | mixed vegetables | mixed veg, frozen vegetable mix | A frozen mix of diced carrots, peas, green beans and sweetcorn, sold in bags in supermarkets. Cook them before eating them, even in a cold salad. Not frozen carrots and peas. |
 | Vegetables | frozen peas | peas | green peas | Frozen garden peas, sold in bags. Packs may call them garden peas. Cook them before eating them, even in a cold salad. Petits pois and canned peas would need their own terms. |
+| Vegetables | Gaeta olives | olives | olive di Gaeta, Itrana olives, black olives (on its own) | Small, soft, purple-brown Italian olives, sold in brine with their stones in, so the weight includes the stones, as in "170 g Gaeta olives, pitted and halved". Some jars are labelled Itrana, the variety: use that name only to describe a label. They're named after Gaeta, a port in Lazio, so they take a capital G. |
+| Vegetables | Kalamata olives | olives | Greek olives, calamata olives, black olives (on its own) | Almond-shaped, dark purple Greek olives, sold in supermarkets, with their stones in or already pitted. Often packed in brine with wine vinegar. A swap for Gaeta olives. |
 | Vegetables | mangetout | mangetout | snow peas, mange tout | Flat, crisp pea pods, eaten whole. Not sugar snap peas, which are rounder and would need their own term. |
 | Vegetables | Maris Piper or other floury potatoes | potatoes | starchy potatoes, roasting potatoes | Floury potatoes turn soft and fluffy inside when cooked. Maris Piper is a variety, so it takes capitals, as does King Edward, another floury variety. Not Charlotte or other waxy potatoes, which hold their shape. |
 | Vegetables | pumpkin purée | pumpkin | pumpkin puree, canned pumpkin, puréed pumpkin | Canned and unsweetened, and sold in 425 g cans. Not pumpkin pie mix, which is already sweetened and spiced. |
@@ -129,6 +134,7 @@ Everything the recipes cook with, including swaps that appear only in **Notes an
 | Vegetables | Thai aubergines | aubergines | Thai eggplants, Thai apple eggplants, apple aubergines | Small, round, green aubergines, about the size of a golf ball, sold in Asian supermarkets. They're crisper and more bitter than aubergines, the large purple kind, and stay slightly crunchy when cooked. Once cut, they turn brown, so keep them in water until they go in. Tiny Thai pea aubergines would need their own term. |
 | Vegetables | tomato purée | tomato purée | tomato paste, tomato puree | Thick, concentrated tomato, sold in tubes and small cans. Over 4 tbsp, weigh it, as in "100 g tomato purée (about 6 tbsp)". Not passata. |
 | Vegetables | vine tomatoes | tomatoes | tomatoes on the vine, vine-ripened tomatoes | Fresh tomatoes, sold on the vine. Say "ripe" when they need to be, as in "750 g ripe vine tomatoes". Not canned tomatoes, such as finely chopped tomatoes. |
+| Vegetables | whole San Marzano tomatoes | tomatoes | San Marzano plum tomatoes, whole peeled tomatoes, pelati | Long, sweet Italian plum tomatoes, peeled and canned whole in their juice, and sold in 400 g and 800 g cans, as in "2 cans (400 g each) whole San Marzano tomatoes". Genuine ones say DOP on the can. San Marzano is a variety, so it takes capitals. Not finely chopped tomatoes. Other canned plum tomatoes would need their own term. |
 | Aromatics | garlic cloves | garlic | cloves of garlic | Count in cloves: "8 garlic cloves". |
 | Aromatics | Thai shallots | shallots | Asian shallots, red shallots, Thai red onions, hom daeng | Small red shallots, sold in Asian supermarkets. They're smaller than the shallots in UK supermarkets, which have their own term, shallots. Not crispy fried shallots. |
 | Aromatics | shallots | shallots | round shallots, French shallots, eschalots | The small, round shallots sold in UK supermarkets. Not Thai shallots, which are smaller, or a banana shallot, which is larger. |
@@ -403,6 +409,7 @@ Every recipe in this repository. When you mention one, write its title exactly, 
 | Roast Potatoes | [Roast_potatoes.md](recipes/Roast_potatoes.md) | potatoes |
 | Russian Salad | [Russian_salad.md](recipes/Russian_salad.md) | salad |
 | Shortcrust Pastry | [Shortcrust_pastry.md](recipes/Shortcrust_pastry.md) | pastry |
+| Spaghetti alla Puttanesca | [Spaghetti_alla_puttanesca.md](recipes/Spaghetti_alla_puttanesca.md) | spaghetti |
 | Tamarind Paste | [Tamarind_paste.md](recipes/Tamarind_paste.md) | paste |
 | Thai Green Chicken Curry | [Thai_green_chicken_curry.md](recipes/Thai_green_chicken_curry.md) | curry |
 | Thai Green Curry Paste | [Thai_green_curry_paste.md](recipes/Thai_green_curry_paste.md) | paste |
@@ -432,6 +439,7 @@ Dishes the recipes mention, from any cuisine, with their English names and their
 | German | | *Spätzle* | spaetzle, Spaetzle | Small, soft egg noodles, served as a side, as with Viennese goulash. |
 | Greek | moussaka | *mousakás* | mousaka, moussakas | Layers of fried aubergines and a meat sauce made with mince, topped with béchamel and baked. This repository's recipes are Greek Home-Cooked Moussaka and Elevated Greek Moussaka. |
 | Italian | | *spaghetti aglio, olio e peperoncino* | spaghetti aglio e olio, aglio e olio, aglio olio | Spaghetti with garlic, olive oil and chilli. |
+| Italian | | *spaghetti alla puttanesca* | spaghetti puttanesca, pasta puttanesca, puttanesca (on its own) | Spaghetti in a tomato sauce with olives, capers, garlic, chilli and, in many versions, anchovies. In Naples, it's also called *aulive e chiapparielle* (olives and capers). This repository's recipe is Spaghetti alla Puttanesca. |
 | Middle Eastern | hummus | *hummus bi tahina* | houmous, hommus, humus | Chickpeas blended with tahini, lemon juice and garlic. The full name means "chickpeas with tahini". The major UK supermarkets spell it houmous. This repository's recipe is Hummus. |
 | Middle Eastern | tahini sauce | | tahina sauce, tehina sauce | Tahini blended with lemon juice, garlic and ice water until thick and smooth, as for hummus. Not tahini, the plain paste of sesame seeds it's made from. |
 | Russian | Russian salad | *salat Olivye* | Olivier salad, salad Olivier, ensalada rusa | Diced boiled potatoes, carrots, peas, eggs and pickled cucumbers in a creamy dressing, usually mayonnaise, and often with meat. It was created in Moscow in the 1860s. This repository's recipe, Russian Salad, is vegetarian and dressed with smetana. |
@@ -466,12 +474,14 @@ How ingredients are prepared, mostly written after the comma in an ingredient li
 
 | Family | Term | Don't use | Notes |
 | --- | --- | --- | --- |
-| Cleaning | drained | | For canned vegetables: tipped into a colander so the liquid runs off, as in "1 can (540 g) bamboo shoots, drained (about 280 g once drained)". Not drained and rinsed, which is for canned beans. |
-| Cleaning | drained and rinsed | rinsed and drained | For canned beans: tipped into a colander, then rinsed under the cold tap, as in "4 cans (400 g each) red kidney beans, drained and rinsed". Not washed, which ends with patting dry. |
+| Cleaning | drained | | For canned vegetables: tipped into a colander so the liquid runs off, as in "1 can (540 g) bamboo shoots, drained (about 280 g once drained)". Also for anchovies lifted out of their oil, as in "6 anchovy fillets in olive oil, drained and finely chopped". Not drained and rinsed, which is for canned beans. |
+| Cleaning | drained and rinsed | rinsed and drained | For canned beans: tipped into a colander, then rinsed under the cold tap, as in "4 cans (400 g each) red kidney beans, drained and rinsed". Also for capers in brine. Not washed, which ends with patting dry. |
+| Cleaning | soaked and rinsed | desalted, rinsed and soaked | For capers in salt: soaked in cold water for 20 minutes, then rinsed, to take out most of their salt, as in "3 tbsp capers in salt, soaked and rinsed". |
 | Cleaning | washed | | Washed in cold water, then patted dry, as for coriander leaves and stalks. Not drained and rinsed, which is for canned beans. |
 | Cleaning | scrubbed | cleaned | Scrubbed under running water to get all the dirt out, as for coriander roots. |
 | Trimming | deveined | de-veined | The dark vein along the back removed, as in "Peel and devein the prawns". |
 | Trimming | stalks removed | stemmed, destemmed | For chillies, mangetout, shiitake mushrooms and Thai aubergines. |
+| Trimming | pitted | stoned, destoned, stones removed | For olives: the stone taken out, as in "170 g Gaeta olives, pitted and halved". The verb is "pit", as in "Pit the olives". |
 | Trimming | centre ribs removed | midribs removed, center ribs removed, stems removed | For kaffir lime leaves: the tough rib down the middle of each leaf pulled or cut out, as in "24 kaffir lime leaves, centre ribs removed, finely sliced". |
 | Trimming | cored | | With the core and seeds cut out. For apples, cut them into quarters, then cut the core out of each quarter. |
 | Trimming | top half and tough outer layers removed | white part only, trimmed | For lemongrass. |
@@ -488,6 +498,7 @@ How ingredients are prepared, mostly written after the comma in an ingredient li
 | Cutting | cut into thick wedges | sliced into wedges | For onions, so they hold their shape as they simmer. |
 | Cutting | cut into {size} cm chunks | cubed | As in "cut into 1 cm chunks". |
 | Cutting | cut into bite-size pieces | cut into bite-sized pieces | |
+| Cutting | halved | split in half | Cut into 2 equal pieces, as in "170 g Gaeta olives, pitted and halved". |
 | Grating | zest | rind, grated peel | Finely grated citrus peel, as in "the zest of 1 lime". |
 | Grating | finely grated | microplaned | Grated on the fine holes of a grater, as in "Finely grate the Parmesan". |
 | Grating | grated | | |
@@ -533,6 +544,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Before cooking | scrape out the seeds | deseed, remove the seeds | For chillies, once they're split open. For fresh chillies, scrape out the pith too, as in "scrape out the seeds and pith". |
 | Before cooking | snip | | Cut with scissors, as in "Snip the chillies into 2 cm pieces". |
 | Before cooking | rip | pull apart | Pull apart with your fingers, as in "Rip the tamarind into the smallest chunks you can". |
+| Before cooking | break up | crush (for tomatoes), squash | Squeeze whole canned tomatoes into smaller pieces with your hands, as in "break them up with your hands into pieces about 2 cm across". Not rip, which is pulling apart with your fingers. |
 | Before cooking | squeeze | juice (as a verb) | Press the juice out of something, as in "squeeze the limes". |
 | Before cooking | sift | sieve (as a verb) | Shake flour through a sieve, to break up any lumps and add air, as in "Sift the flour and salt through the fine-mesh sieve". Not strain, which is for liquids and wet mixtures. |
 | Before cooking | separate | | Divide eggs into yolks and whites, as in "separate the eggs, putting the yolks in a small heatproof bowl". Not separate out, which is what the oil does in cracked coconut milk. |
@@ -629,7 +641,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | no longer pink in the middle | | The test for cooked chicken pieces, as in "until the chicken is no longer pink in the middle when you cut the biggest piece open". |
 | Doneness | separate out | split | What the oil does when you crack coconut milk, as in "until it's thick and the oil separates out", and again when you fry curry paste in it. |
 | Doneness | until deep brown | until well browned, until dark brown | For searing meat or vegetables, and roasting meat or bones. |
-| Doneness | until it becomes thicker | | For a stew simmering uncovered, as in "Cook, stirring often, until it becomes thicker, about 30 minutes". |
+| Doneness | until it becomes thicker | | For a stew simmering uncovered, as in "Cook, stirring often, until it becomes thicker, about 30 minutes". Also for a tomato sauce. There, explain it in brackets the first time, as in "until the sauce becomes thicker (when you drag a spoon across the bottom of the pan, the trail closes slowly)". |
 | Doneness | until it coats the back of a spoon | until nappe, until syrupy | For a reduced sauce, such as demi-glace. For a thick sauce, such as béchamel, write "thickly coats". The first time, explain it in brackets, as in "until it coats the back of a spoon (when you draw a finger through it, the line stays clear)". |
 | Doneness | until it darkens a shade | until it deepens in colour, a shade darker | For frying curry paste: its colour deepens slightly as it cooks. Also for toasting whole spices and dried chillies, as in "until they're fragrant and darken a shade". |
 | Doneness | until it holds soft peaks | to soft peaks, until soft peaks form | For whipped cream: when you lift out the whisk, the cream forms a peak that flops over at the tip. The first time, explain it in brackets. |
@@ -640,6 +652,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until lightly golden | until pale golden, until light golden | For garlic, pine nuts and aubergines fried in oil: pale gold, well short of brown, as in "until the garlic is soft and the garlic and pine nuts are lightly golden". |
 | Doneness | until only the centre wobbles | until just set, until it jiggles | The test for a baked custard filling, such as in a pumpkin pie: when you gently shake the dish, the edge is set and only the middle still wobbles. |
 | Doneness | until smooth | until combined, until well combined | For a whisked mixture, such as a pie filling, or a dip blended with a stick blender, with no lumps or streaks. For a blended paste, use until very smooth. |
+| Doneness | until the anchovies have melted into the oil | until the anchovies dissolve, until the anchovies disintegrate | For finely chopped anchovies fried in oil: you can't see any pieces of them in the oil. |
 | Doneness | until the fat stops smoking | until the smoke dies down, until it's no longer smoking | For hot fat left to cool a little after searing, before something that burns easily goes in, such as tomato purée, as in "wait until the fat stops smoking". |
 | Doneness | until the fruit is bubbling in the centre | until bubbly, bubbling in the middle | For a baked fruit filling under a topping: the juices bubble up in the middle of the dish, not just at the edges. |
 | Doneness | until the glaze is sticky and bubbling | until caramelised, until burnished | For a sugary glaze roasted on meat: thick and tacky, and bubbling all over. |
@@ -647,6 +660,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Doneness | until the mix is homogeneous | until evenly mixed | For butter mixed into a crumble topping with your fingers: evenly mixed all through, with no lumps of butter left. Also for pastry squidged together by hand, with no dry bits or streaks of yolk left. |
 | Doneness | until the mushrooms have released all their liquid | | For mushrooms cooked with the lid on: their juices pool in the pan. |
 | Doneness | until the oil turns orange | | For frying prawn heads: their head fat colours the oil. |
+| Doneness | until the sauce clings to the spaghetti | until the sauce sticks to the spaghetti, until the spaghetti absorbs the sauce | For spaghetti finished in a tomato sauce, as in "until the sauce clings to the spaghetti, rather than pooling in the pan". For a sauce of oil and pasta water, use crema. |
 | Doneness | until the sauce stops bubbling | | For a sauce taken off the heat before the butter goes in, as in "wait until the sauce stops bubbling". A cast iron skillet holds its heat, so this can take a while. |
 | Doneness | until the sugar has dissolved | until the sugar melts | For sugar heated in a liquid, stirring: you can't see any grains of it on the back of the spoon. |
 | Doneness | until they turn pink and curl into a loose C | until opaque, until cooked through, curl into a C shape, C-shaped | The test for cooked prawns. If they curl into a tight O, they're overcooked. |
@@ -664,6 +678,7 @@ Words for the directions, tips, **Before you start** and storage sections. Write
 | Steak doneness | medium-rare | medium rare | Pink in the middle. |
 | Steak doneness | medium | | Pale pink in the middle. For the heat level, write medium heat. |
 | Texture problems | grainy | mealy | What potatoes go when frozen. |
+| Texture problems | mushy | soggy | What cooked spaghetti goes when frozen. |
 | Texture problems | rubbery | chewy | What prawns go when overcooked or frozen. |
 | Texture problems | tough | hard | What pastry goes when it's overworked, or made with warm butter or too much water, instead of crumbly. |
 | Cooling | flash cool | crash cool, rapid cool | Cool hot food fast by standing its containers in ice water, as in "flash cool by placing the containers in ice water". |
@@ -828,6 +843,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Slow cook the chilli | Simmer the chilli, Cook the chilli | The long, gentle simmer that makes chilli con carne tender and thick. |
 | Slow cook the goulash | Braise the goulash, Cook the goulash | The long, gentle cook in a low oven, with the lid on, that makes Viennese goulash tender and thick. |
 | Simmer the meat sauce | Cook the meat sauce, Reduce the meat sauce | Simmering a meat sauce, uncovered, until the juices have been absorbed and it's thick. |
+| Simmer the sauce | Cook the sauce, Reduce the tomatoes | Simmering a tomato sauce, uncovered, until it becomes thicker. |
 | Simmer the chutney | Cook the chutney, Boil the chutney, Reduce the chutney | Simmering a chutney, uncovered, until it's thick and jammy. |
 | Fill the pot | Fill the pan, Cover the gammon | Putting a joint of meat in the pot, covering it with liquid, and adding the vegetables and spices it simmers with. |
 | Simmer the gammon | Boil the gammon, Boil the ham, Poach the gammon | The long simmer, with the lid on, that cooks a gammon joint until it's tender. |
@@ -856,7 +872,7 @@ The level 4 (`####`) step headings in **Directions**. Reuse a title when a step 
 | Cook the vegetables | Add the vegetables | Simmering quick-cooking vegetables, such as Thai aubergines and mangetout, in a curry for the last few minutes. |
 | Dust the goulash | Thicken the goulash, Flour the goulash | Dusting the layer of fat on top of a stew with flour near the end of cooking, then stirring it in, to thicken the sauce. |
 | Finish the chilli | Final touches | Lifting out the whole spices, then stirring in fresh herbs and lime juice off the heat. |
-| Finish the spaghetti | Toss the spaghetti, Finish the pasta | Stirring drained spaghetti and pasta water into its sauce until the sauce is a crema. |
+| Finish the spaghetti | Toss the spaghetti, Finish the pasta | Stirring drained spaghetti and pasta water into its sauce until the sauce is a crema, or clings to the spaghetti. |
 | Make the dressing | Mix the dressing, Prepare the dressing | Stirring together a salad's dressing, such as smetana with gherkin brine and seasonings. |
 | Dress the salad | Toss the salad, Mix the salad | Tossing a salad's ingredients in its dressing until they're evenly coated. |
 | Cool the pie | Chill the pie, Let the pie cool | Leaving a baked pie to cool, then refrigerating it until it sets. |
@@ -929,9 +945,11 @@ Where to buy ingredients, as named in **Notes and substitutions**.
 | --- | --- | --- |
 | Asian supermarkets | Asian grocers, Asian stores, oriental supermarkets | Here "Asian" means East and Southeast Asian, for ingredients such as galangal. |
 | butchers | butcher's shops, butcher shops | For meat and bones, as in "Ask a butcher for the beef bones". |
+| Delicatezza | | A UK online shop for Italian food, as in "sold in 300 g jars by Delicatezza". |
 | Greek delis | Greek shops, Greek grocers | For Greek ingredients, such as kefalotyri, as in "Buy kefalotyri from a Greek deli or online". |
 | Indian grocers | Indian shops, Indian supermarkets | For Indian ingredients, such as Kashmiri chillies. |
 | Ottolenghi | Ottolenghi shop | Ottolenghi's online shop, which sells other brands as well as its own, as in "Al Arz tahini, sold by Ottolenghi". |
+| Sous Chef | SousChef, Souschef | A UK online shop for ingredients and cookware, as in "sold by Sous Chef in 400 g and 800 g cans". |
 | specialist Russian shops | Russian delis, Russian grocers, Russian supermarkets | For Russian ingredients, such as smetana with 30% fat. |
 | supermarkets | grocery stores | Mainstream UK supermarkets, as in "sold in larger supermarkets and online". |
 | Waitrose | Waitrose & Partners | A UK supermarket, as in "sold at Waitrose". |
@@ -952,20 +970,24 @@ Brands named in **Equipment** and **Notes and substitutions**. Write each one as
 | Chaokoh | Chao Koh, ChaoKoh | A Thai brand. Its coconut milk contains an emulsifier. |
 | Coca-Cola | Coca Cola, Coke (on its own) | A US brand of cola. Its full-sugar cola is sold in the UK as Coca-Cola Original Taste, and its sugar-free ones include Diet Coke and Coca-Cola Zero Sugar. |
 | Colman's | Colmans, Colman | A UK brand of English mustard. Its mustard powder comes in small yellow tins. |
+| D'Amico | D Amico, Damico | An Italian brand of olives and other preserved vegetables. Its Olive Itrana are Gaeta olives. |
 | La Molisana | Molisana (on its own), LaMolisana | An Italian brand of dried pasta. |
 | Libby's | Libbys, Libby | A US brand of canned pumpkin purée. |
 | M&S | Marks & Spencer, Marks and Spencer | A UK shop, whose own-label food is branded M&S, as in "M&S Concentrated Beef Stock". |
+| No.1 | No 1, No. 1, Number 1 | Waitrose's premium own-label range, as in "Waitrose No.1 Cantabrian Anchovy Fillets". |
 | Ottolenghi | | A UK brand of spice blends and condiments. Its Aleppo & Other Chillies is a blend of arbol, Aleppo and chipotle chilli flakes, with salt. |
 | Pyrex | PYREX, pyrex | A brand of heatproof glass bakeware. |
+| Rega | | An Italian brand of canned tomatoes, including whole San Marzano tomatoes. |
 
 ## Food labels
 
 Words from the labels on food packs, for saying what to look for, or avoid, when buying an ingredient.
 
-**Families**, from how the food is made and what it contains to what's added to it, then how it tastes:
+**Families**, from where the food comes from and how it's made, to what it contains and what's added to it, then how it tastes:
 
 | Family | What goes in it | Order within the family |
 | --- | --- | --- |
+| Origin | Labels that protect where a food comes from, such as DOP | A to Z |
 | Processing | What's done to the food, such as homogenising | A to Z |
 | Contents | How much of an ingredient a food contains, such as its cocoa solids | A to Z |
 | Additives | Kinds of additive, and named additives | Kinds first, then named additives; A to Z within each |
@@ -975,6 +997,7 @@ Words from the labels on food packs, for saying what to look for, or avoid, when
 
 | Family | Term | Don't use | Notes |
 | --- | --- | --- | --- |
+| Origin | DOP | D.O.P., PDO | Short for *Denominazione di Origine Protetta*, Italian for protected designation of origin. The food was grown and made in one place, to set rules, as for San Marzano tomatoes. UK shops sometimes write PDO. |
 | Processing | bronze-die | bronze die, bronze-cut, bronze-drawn | Pasta pushed through bronze dies, which leave it with a rough surface. Packs may say *trafilata al bronzo*. |
 | Processing | homogenised | homogenized | Processed so the fat stays evenly mixed in. Homogenised coconut milk may not separate in the can. |
 | Contents | cocoa solids | cocoa content, cacao | How much of a chocolate's weight comes from cocoa, as in "20 g dark chocolate (80% or 90% cocoa solids)". |
@@ -1016,7 +1039,10 @@ The values in **Origin**, and places mentioned elsewhere in a recipe.
 | Country | Region | Don't use | Notes |
 | --- | --- | --- | --- |
 | Austria | Vienna | Wien | The capital of Austria. |
+| Italy | Ischia | | An island off the coast near Naples, in Campania. |
+| Italy | Lazio | Latium | The region around Rome, in central Italy. |
 | Italy | Naples | Napoli | A city in Campania, in southern Italy. |
+| Italy | Rome | Roma | The capital of Italy, in Lazio. |
 | Russia | Moscow | Moskva | The capital of Russia. |
 | Thailand | Central Thailand | central Thailand, the central plains | A capital C, because it's the name of a region. It includes Bangkok. |
 | Thailand | Southern Thailand | southern Thailand, South Thailand, the south of Thailand | A capital S, because it's the name of a region. |
@@ -1061,6 +1087,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | --- | --- | --- |
 | A Canadian Foodie | acanadianfoodie.com | Canadian Foodie (on its own), ACanadianFoodie |
 | Alice Zaslavsky | alicezaslavsky.com | Alice (on its own), Zaslavsky (on its own) |
+| Alivini | alivini.com | Alivini Retail |
 | America's Test Kitchen | americastestkitchen.com | Americas Test Kitchen, ATK |
 | Ana's Baking Chronicles | anasbakingchronicles.com | Anas Baking Chronicles |
 | Argiro Barbarigou | argiro.gr | Argiro (on its own), Argiro.gr |
@@ -1073,6 +1100,7 @@ The website names at the start of each line in **Sources**, before the colon.
 | ckbk | ckbk.com | CKBK, Ckbk |
 | Costco UK | costco.co.uk | Costco (on its own) |
 | Delia Smith Recipes | deliasmithcooks.co.uk | Delia Smith (on its own), Delia Smith Cooks |
+| Delicatezza | delicatezza.co.uk | Delicatezza UK |
 | Don't Go Bacon My Heart | dontgobaconmyheart.co.uk | Dont Go Bacon My Heart |
 | Eating European | eatingeuropean.com | EatingEuropean |
 | Family recipe | | Handwritten recipe, Family's recipe |
@@ -1082,15 +1110,20 @@ The website names at the start of each line in **Sources**, before the colon.
 | From The Larder | fromthelarder.co.uk | From the Larder, FromTheLarder |
 | Gambero Rosso International | gamberorossointernational.com | Gambero Rosso (on its own), GamberoRosso |
 | German Federal Institute for Risk Assessment | bfr.bund.de | BfR, Bundesinstitut für Risikobewertung |
+| GialloZafferano | giallozafferano.it | Giallo Zafferano, Giallozafferano |
 | Good Food | bbcgoodfood.com | BBC Good Food |
 | Gordon Ramsay Restaurants | gordonramsayrestaurants.com | Gordon Ramsay (on its own), Gordon Ramsay Restaurant |
 | Grantourismo Travels | grantourismotravels.com | Grantourismo (on its own) |
 | Great British Chefs | greatbritishchefs.com | GBC |
+| Great Italian Chefs | greatitalianchefs.com | GreatItalianChefs |
 | Hairy Bikers | hairybikers.com | The Hairy Bikers, HairyBikers.com |
 | Hot Thai Kitchen | hot-thai-kitchen.com | HotThaiKitchen, Hot-Thai-Kitchen |
+| Il Cucchiaio d'Argento | cucchiaio.it | Cucchiaio d'Argento (on its own), The Silver Spoon |
+| Italian Kitchen Confessions | italiankitchenconfessions.com | ItalianKitchenConfessions |
 | Jamie Oliver Cookery School | jamieolivercookeryschool.com | Jamie Oliver (on its own), Jamie Oliver's Cookery School |
 | Katy Carr | katycarr.com | KatyCarr, Katy Carr's blog |
 | King Arthur Baking | kingarthurbaking.com | King Arthur Flour, King Arthur (on its own) |
+| La Cucina Italiana | lacucinaitaliana.com | Cucina Italiana (on its own) |
 | Larder Love | larderlove.com | LarderLove |
 | Library of Congress | loc.gov | LOC, LoC |
 | Little Vienna | lilvienna.com | Lil Vienna, Li'l Vienna |
@@ -1121,8 +1154,10 @@ The website names at the start of each line in **Sources**, before the colon.
 | Souldeliciouz Kitchen | souldeliciouz.com | SOULDELICIOUZ KITCHEN, Soul Deliciouz |
 | Sous Chef | souschef.co.uk | SousChef, Souschef |
 | Swasthi's Recipes | indianhealthyrecipes.com | Indian Healthy Recipes, Swasthis Recipes |
+| Tavolartegusto | tavolartegusto.it | TavolArteGusto, Tavolarte Gusto |
 | The Delectable Garden | thedelectablegarden.co.uk | Delectable Garden (on its own), The Delectable Garden Food Blog |
 | The Floured Table | theflouredtable.com | Floured Table (on its own) |
+| The Guardian | theguardian.com | Guardian (on its own) |
 | The Takeout | thetakeout.com | Takeout (on its own), TheTakeout |
 | The Vintage Cookbook Trials | vintagecookbooktrials.wordpress.com | Vintage Cookbook Trials (on its own), VintageCookbookTrials |
 | TODAY | today.com | Today, TODAY.com |
