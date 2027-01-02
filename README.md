@@ -62,6 +62,7 @@ Every recipe is a Markdown file in [`recipes/`](recipes/).
 | 🥔 | [Roast Potatoes](recipes/Roast_potatoes.md) | Sides | Roasts |
 | 🥗 | [Russian Salad](recipes/Russian_salad.md) | Starters, Sides | Salads |
 | 🥧 | [Shortcrust Pastry](recipes/Shortcrust_pastry.md) | Ingredient | Pastry |
+| 🍝 | [Spaghetti alla Puttanesca](recipes/Spaghetti_alla_puttanesca.md) | Mains | Pasta dishes |
 | 🫙 | [Tamarind Paste](recipes/Tamarind_paste.md) | Ingredient | Pastes |
 | 🍗 | [Thai Green Chicken Curry](recipes/Thai_green_chicken_curry.md) | Mains | Curries |
 | 🍃 | [Thai Green Curry Paste](recipes/Thai_green_curry_paste.md) | Ingredient | Pastes |
